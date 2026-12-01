@@ -249,7 +249,17 @@
 			ig:ig_landowners ?= {
 				set_interest_group_name = ig_southern_planters
 				remove_ideology = ideology_paternalistic
-				add_ideology = ideology_republican_paternalistic
+			}
+			if = { # the NAU's planters back the dominion settlement under the Crown
+				limit = { c:USA ?= this }
+				ig:ig_landowners ?= {
+					add_ideology = ideology_mfk_crown_planter
+				}
+			}
+			else = {
+				ig:ig_landowners ?= {
+					add_ideology = ideology_republican_paternalistic
+				}
 			}
 		}
 		else_if = { # South American Caudillos/republicans

@@ -16,12 +16,7 @@ GLOBAL = {
 		limit = {
 			has_dlc_feature = ip5_content
 		}
-		c:POL ?= {
-			trigger_event = {
-				id = congress_poland.1000
-				days = 14 # 15 January
-			}
-		}
+		add_contextless_journal_entry = je_congress_poland
 	}
 
 	every_country = {
@@ -34,6 +29,20 @@ GLOBAL = {
 		}
 		else = {
 			ig:ig_landowners ?= { add_ideology = ideology_pro_slavery }
+		}
+	}
+
+	every_country = {
+		limit = {
+			country_has_monarchy_law = no
+			NOT = { c:USA ?= this } # the NAU's planters take the Crown Planter ideology instead
+			ig:ig_landowners ?= {
+				has_ideology = ideology:ideology_paternalistic
+			}
+		}
+		ig:ig_landowners ?= {
+			remove_ideology = ideology_paternalistic
+			add_ideology = ideology_republican_paternalistic
 		}
 	}
 
@@ -67,6 +76,44 @@ GLOBAL = {
 			}
 			add_journal_entry = {
 				type = je_spanish_american_independence
+			}
+		}
+	}
+
+	every_country = { # Republican ideology for Intelligentsia
+		limit = {
+			NOT = { c:USA ?= this }
+			OR = {
+				is_in_geographic_region = geographic_region_french_revolution_zone
+				AND = {
+					country_has_monarchy_law = no
+					NOT = {
+						c:BIC ?= this
+					}
+				}
+			}
+		}
+		ig:ig_intelligentsia ?= {
+			remove_ideology = ideology_constitutionalist
+			add_ideology = ideology_republican
+		}
+	}
+
+	c:USA ?= { # the NAU's Intelligentsia defend the Compact of Union
+		ig:ig_intelligentsia ?= {
+			if = {
+				limit = { has_ideology = ideology:ideology_constitutionalist }
+				remove_ideology = ideology_constitutionalist
+			}
+			if = {
+				limit = { has_ideology = ideology:ideology_republican }
+				remove_ideology = ideology_republican
+			}
+			if = {
+				limit = {
+					NOT = { has_ideology = ideology:ideology_mfk_compact_unionist }
+				}
+				add_ideology = ideology_mfk_compact_unionist
 			}
 		}
 	}
@@ -924,7 +971,10 @@ GLOBAL = {
 	#Not Yet Lost
 	every_country = {
 		limit = {
-			c:KRA ?= this
+			OR = {
+				c:KRA ?= this
+				c:POL ?= this
+			}
 		}
 		set_variable = not_yet_lost_ach_possible
 	}
@@ -984,6 +1034,24 @@ GLOBAL = {
 		trigger_event = {
 			id = garibaldi_events.1
 			days = 6
+		}
+		every_scope_state = {
+			add_modifier = {
+				name = separatist_arms_caches
+				days = normal_modifier_time
+			}
+		}
+	}
+
+	c:PRA ?= {
+		every_scope_state = {
+			limit = {
+				state_region = s:STATE_PARA
+			}
+			add_modifier = {
+				name = separatist_arms_caches
+				days = normal_modifier_time
+			}
 		}
 	}
 

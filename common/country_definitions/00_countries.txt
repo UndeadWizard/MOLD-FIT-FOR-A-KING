@@ -20,6 +20,21 @@ GBR = {
 
 	cultures = { british scottish }
 	capital = STATE_HOME_COUNTIES
+
+	regnal_numbers = {
+		Anne = 2
+		Charles = 3
+		Edward = 7 # the six post-Conquest Edwards; Edward the Confessor is not numbered
+		Elizabeth = 2
+		George = 5
+		Henry = 9
+		James = 3 # English numbering, as the British crown uses
+		John = 2
+		Mary = 3 # Mary I and Mary II
+		Richard = 4
+		Stephen = 2
+		William = 4 # William IV reigns at the start and is numbered from here
+	}
 }
 
 SCA = {
@@ -72,6 +87,15 @@ FRA = {
 
 	cultures = { french }
 	capital = STATE_ILE_DE_FRANCE
+
+	regnal_numbers = {
+		Charles = 10 # counting Charlemagne as Charles I, through Charles IX; Louis XVII's restoration left no Charles X
+		Francois = 3
+		Henri = 5
+		Jean = 3
+		Louis = 17 # Louis XVII reigns at the start; there was never a Louis XVIII
+		Philippe = 7
+	}
 }
 
 PRU = {
@@ -83,6 +107,11 @@ PRU = {
 
 	cultures = { north_german }
 	capital = STATE_BRANDENBURG
+
+	regnal_numbers = {
+		Friedrich = 3 # Friedrich I and Friedrich the Great, as kings in and of Prussia
+		Friedrich_Wilhelm = 3
+	}
 }
 
 WES = {
@@ -238,6 +267,13 @@ DEN = {
 
 	cultures = { danish }
 	capital = STATE_ZEALAND
+
+	regnal_numbers = {
+		Christian = 8 # his heir Christian VIII is next
+		Erik = 8 # up to Erik VII of Pomerania
+		Frederik = 6 # Frederik VI reigns at the start
+		Valdemar = 5
+	}
 }
 
 FIN = {
@@ -271,6 +307,18 @@ SWE = {
 
 	cultures = { swedish }
 	capital = STATE_SVEALAND
+
+	regnal_numbers = {
+		# Swedish rulers are named Carl, while one historical template spells the same name Charles.
+		# Both carry the count, which stands at Karl XIV John, the reigning king.
+		Carl = 15
+		Charles = 15
+		Erik = 15 # the traditional count, ending at Erik XIV
+		Fredrik = 2
+		Gustaf = 5
+		Johan = 4
+		Karl_Johan = 14
+	}
 }
 
 SCN = {
@@ -376,6 +424,25 @@ SCO = {
 
 	cultures = { scottish scottish_gaelic }
 	capital = STATE_LOWLANDS
+
+	regnal_numbers = {
+		Alexander = 4
+		Charles = 3
+		David = 3
+		Donald = 4
+		Duncan = 3
+		Edgar = 2
+		Edward = 2
+		James = 9
+		John = 2
+		Kenneth = 4
+		Macbeth = 2
+		Malcolm = 5
+		Margaret = 2
+		Mary = 3
+		Robert = 4
+		William = 3
+	}
 }
 
 ALA = {
@@ -450,6 +517,18 @@ SPA = {
 
 	cultures = { spanish }
 	capital = STATE_NEW_CASTILE
+
+	regnal_numbers = {
+		Alfonso = 12 # the Asturian, Leonese and Castilian Alfonsos, up to Alfonso XI
+		Carlos = 5
+		Enrique = 5
+		Felipe = 6
+		Fernando = 8
+		Isabel = 2 # Isabel II reigns at the start under a regency
+		Juan = 3
+		Luis = 2 # Luis I, who reigned for seven months in 1724
+		Pedro = 2
+	}
 }
 
 WLL = {
@@ -474,6 +553,10 @@ ANH = {
 	cultures = { north_german }
 	capital = STATE_ANHALT
 	is_named_from_capital = yes
+
+	regnal_numbers = {
+		Leopold = 4
+	}
 }
 
 BAD = {
@@ -486,6 +569,10 @@ BAD = {
 	cultures = { south_german }
 	capital = STATE_BADEN
 	is_named_from_capital = yes
+
+	regnal_numbers = {
+		Ludwig = 2
+	}
 }
 
 BAV = {
@@ -498,6 +585,10 @@ BAV = {
 	cultures = { south_german }
 	capital = STATE_BAVARIA
 	is_named_from_capital = yes
+
+	regnal_numbers = {
+		Maximilian = 2 # Maximilian I Joseph, first King of Bavaria
+	}
 }
 
 BRA = {
@@ -566,6 +657,10 @@ HAN = {
 	cultures = { north_german }
 	capital = STATE_HANNOVER
 	is_named_from_capital = yes
+
+	regnal_numbers = {
+		Georg = 5 # Hanover shared Britain's Georges up to George IV
+	}
 }
 
 HES = {
@@ -578,6 +673,10 @@ HES = {
 	cultures = { north_german }
 	capital = STATE_HESSE
 	is_named_from_capital = yes
+
+	regnal_numbers = {
+		Ludwig = 2
+	}
 }
 
 HOL = {
@@ -646,6 +745,10 @@ OLD = {
 
 	cultures = { north_german }
 	capital = STATE_HANNOVER
+
+	regnal_numbers = {
+		Peter = 2
+	}
 }
 
 SAX = {
@@ -658,6 +761,10 @@ SAX = {
 	cultures = { north_german }
 	capital = STATE_SAXONY
 	is_named_from_capital = yes
+
+	regnal_numbers = {
+		Friedrich_August = 2
+	}
 }
 
 WUR = {
@@ -671,6 +778,10 @@ WUR = {
 	religion = protestant
 	capital = STATE_WURTTEMBERG
 	is_named_from_capital = yes
+
+	regnal_numbers = {
+		Friedrich = 2 # Friedrich I, first King of Wurttemberg
+	}
 }
 
 LOM = {
@@ -1152,6 +1263,20 @@ TUR = {
 
 	cultures = { turkish }
 	capital = STATE_EASTERN_THRACE
+
+	regnal_numbers = {
+		Abdulhamid = 2
+		Ahmet = 4
+		Bayezid = 3
+		Ibrahim = 2
+		Mahmut = 2 # Mahmud II reigns at the start
+		Mehmet = 5 # the four Mehmeds before 1836; the Ottomans went on to a Mehmed V
+		Murad = 5
+		Mustafa = 5
+		Osman = 4
+		Selim = 4
+		Suleyman = 3
+	}
 }
 
 WAL = {
@@ -1330,6 +1455,11 @@ MUG = {
 	cultures = { hindustani }
 	religion = sunni
 	capital = STATE_DELHI
+
+	regnal_numbers = {
+		Akbar = 2
+		Bahadur = 2
+	}
 }
 
 NEJ = {
@@ -1499,6 +1629,10 @@ BER = {
 
 	cultures = { gujarati marathi }
 	capital = STATE_GUJARAT
+
+	regnal_numbers = {
+		Sayaji_Rao = 2
+	}
 }
 
 BHO = {
@@ -1546,6 +1680,10 @@ GWA = {
 
 	cultures = { marathi bundeli }
 	capital = STATE_MALWA
+
+	regnal_numbers = {
+		Jankoji_Rao = 2
+	}
 }
 
 HYD = {
@@ -1582,6 +1720,10 @@ IND = {
 
 	cultures = { marathi }
 	capital = STATE_MALWA
+
+	regnal_numbers = {
+		Khande_Rao = 2
+	}
 }
 
 JAI = {
@@ -1703,6 +1845,10 @@ NAG = {
 	cultures = { marathi }
 	capital = STATE_CENTRAL_PROVINCES
 	is_named_from_capital = yes
+
+	regnal_numbers = {
+		Raghuji = 3
+	}
 }
 
 NEP = {
@@ -1774,6 +1920,10 @@ TRA = {
 	capital = STATE_TRAVANCORE
 	cultures = { malayalam }
 	is_named_from_capital = yes
+
+	regnal_numbers = {
+		Rama_Varma = 3
+	}
 }
 
 ACE = {
@@ -3531,6 +3681,10 @@ MEI = {
 
 	cultures = { north_german }
 	capital = STATE_SAXONY
+
+	regnal_numbers = {
+		Bernhard = 2
+	}
 }
 
 # Saxe-Weimar
@@ -3567,6 +3721,10 @@ HEK = {
 
 	cultures = { north_german }
 	capital = STATE_HESSE
+
+	regnal_numbers = {
+		William = 2
+	}
 }
 
 # Lippe-Detmold
@@ -3579,6 +3737,10 @@ LIP = {
 
 	cultures = { north_german }
 	capital = STATE_WESTPHALIA
+
+	regnal_numbers = {
+		Leopold = 2 # Leopold II reigns at the start
+	}
 }
 
 # Schaumburg-Lippe
@@ -3627,6 +3789,10 @@ WLD = {
 
 	cultures = { north_german }
 	capital = STATE_HESSE
+
+	regnal_numbers = {
+		George = 2
+	}
 }
 
 # India
@@ -4545,6 +4711,10 @@ JHN = { # Jhansi
 
 	cultures = { bundeli }
 	capital = STATE_BUNDELKHAND
+
+	regnal_numbers = {
+		Raghunath = 2
+	}
 }
 
 PUD = { # Pudukottai
@@ -4567,6 +4737,10 @@ KOT = { # Kotah
 
 	cultures = { rajput }
 	capital = STATE_RAJPUTANA
+
+	regnal_numbers = {
+		Ram_Singh = 2
+	}
 }
 
 IDA = { # Idar
@@ -4589,6 +4763,11 @@ NAW = { # Nawanagar
 
 	cultures = { gujarati }
 	capital = STATE_GUJARAT
+
+	regnal_numbers = {
+		Ranmalji_Sataji = 2
+		Vibhoji_Ranmalji = 2
+	}
 }
 
 DHA = { # Dharmpur
@@ -4599,6 +4778,10 @@ DHA = { # Dharmpur
 
 	cultures = { gujarati }
 	capital = STATE_GUJARAT
+
+	regnal_numbers = {
+		Ramdevji = 3
+	}
 }
 
 JUN = { # Junagadh
@@ -4622,6 +4805,10 @@ BHV = { # Bhavnagar
 
 	cultures = { gujarati }
 	capital = STATE_GUJARAT
+
+	regnal_numbers = {
+		Akherajji_Bhavsimhji = 4
+	}
 }
 
 PLP = { # Palanpur
@@ -4645,6 +4832,10 @@ SAT = { # Satara
 
 	cultures = { marathi }
 	capital = STATE_BOMBAY
+
+	regnal_numbers = {
+		Baji_Rao = 2
+	}
 }
 
 KHP = { # Kolhapur
@@ -4702,6 +4893,11 @@ JEY = { # Jeypore
 
 	cultures = { oriya }
 	capital = STATE_ORISSA
+
+	regnal_numbers = {
+		Ramchandra = 3
+		Vikram = 2
+	}
 }
 
 MYB = { # Mayurbhanj
@@ -4846,6 +5042,10 @@ COC = { # Cochin
 
 	cultures = { malayalam }
 	capital = STATE_TRAVANCORE
+
+	regnal_numbers = {
+		Rama_Varma = 11
+	}
 }
 
 ALK = { # Alaska - Russian-American Company at start
@@ -4893,6 +5093,10 @@ MLD = { # Maldives
 
 	capital = STATE_CEYLON
 	cultures = { sinhala }
+
+	regnal_numbers = {
+		Muhammad_Imaaduddeen = 4
+	}
 }
 
 BIH = {
@@ -5023,6 +5227,10 @@ SPC = {
 
 	cultures = { spanish }
 	capital = STATE_BASQUE_COUNTRY
+
+	regnal_numbers = {
+		Carlos = 5 # the Carlist claimant Carlos V
+	}
 }
 
 ARN = {

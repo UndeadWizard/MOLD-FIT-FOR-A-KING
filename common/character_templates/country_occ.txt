@@ -4,7 +4,7 @@
 
 FRA_louis_xvii= {
 	# Louis XVII, King of France
-	first_name = "Louis_XVII"
+	first_name = "Louis"
 	last_name = "de_Bourbon"
 	historical = yes
 	ruler = yes
