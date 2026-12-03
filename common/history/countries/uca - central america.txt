@@ -1,5 +1,8 @@
 ﻿COUNTRIES = {
 	c:UCA ?= {
+		add_primary_culture = cu:spanish
+		remove_primary_culture = cu:central_american
+
 		set_next_election_date = 1837.4.9
 		
 		effect_starting_technology_tier_3_tech = yes

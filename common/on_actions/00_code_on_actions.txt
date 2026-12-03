@@ -4746,6 +4746,74 @@ on_become_independent = {
 		every_scope_state = {
 			evaluate_and_assign_state_hub_dynamic_names = yes # All dynamic naming is handled by this scripted effect
 		}
+		# Spanish American colonies stop treating Spain's culture as primary once independent
+		if = {
+			limit = {
+				country_has_primary_culture = cu:spanish
+				OR = {
+					c:SC1 ?= this
+					c:SC2 ?= this
+					c:SC3 ?= this
+					c:SC4 ?= this
+					c:VNZ ?= this
+					c:CHL ?= this
+					c:UCA ?= this
+					c:CUB ?= this
+					c:PCO ?= this
+					c:DOM ?= this
+				}
+			}
+			add_primary_culture = cu:criollo
+			if = {
+				limit = { c:SC1 ?= this }
+				add_primary_culture = cu:mexican
+			}
+			else_if = {
+				limit = { OR = { c:SC2 ?= this c:VNZ ?= this } }
+				add_primary_culture = cu:north_andean
+			}
+			else_if = {
+				limit = { OR = { c:SC3 ?= this c:CHL ?= this } }
+				add_primary_culture = cu:south_andean
+			}
+			else_if = {
+				limit = { c:SC4 ?= this }
+				add_primary_culture = cu:platinean
+			}
+			else_if = {
+				limit = { c:UCA ?= this }
+				add_primary_culture = cu:central_american
+			}
+			else_if = {
+				limit = { c:DOM ?= this }
+				add_primary_culture = cu:caribeno
+				add_primary_culture = cu:afro_caribeno
+			}
+			else = {
+				add_primary_culture = cu:caribeno
+			}
+			remove_primary_culture = cu:spanish
+			# the age of caudillos follows independence on the mainland
+			if = {
+				limit = {
+					NOR = {
+						c:CUB ?= this
+						c:PCO ?= this
+						c:DOM ?= this
+					}
+				}
+				if = {
+					limit = { NOT = { has_modifier = age_of_caudillos_modifier } }
+					add_modifier = age_of_caudillos_modifier
+				}
+				ig:ig_armed_forces ?= {
+					if = {
+						limit = { NOT = { has_ideology = ideology:ideology_caudillismo } }
+						add_ideology = ideology_caudillismo
+					}
+				}
+			}
+		}
 		if = {
 			limit = {
 				c:BCE ?= this

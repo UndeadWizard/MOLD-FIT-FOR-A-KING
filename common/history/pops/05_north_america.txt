@@ -2753,15 +2753,27 @@
 		region_state:UCA = {
 			create_pop = {
 				culture = mexican
-				size = 63408
+				size = 59972
 			}
 			create_pop = {
 				culture = central_american
-				size = 1854
+				size = 1754
 			}
 			create_pop = {
 				culture = mayan
-				size = 81415
+				size = 84672
+			}
+			create_pop = {
+				culture = spanish
+				size = 1000
+			}
+			create_pop = {
+				culture = basque
+				size = 500
+			}
+			create_pop = {
+				culture = criollo
+				size = 4646
 			}
 		}
 	}

@@ -1,5 +1,8 @@
 ﻿COUNTRIES = {
 	c:VNZ ?= {
+		add_primary_culture = cu:spanish
+		remove_primary_culture = cu:north_andean
+
 		effect_starting_technology_tier_3_tech = yes
 		effect_starting_politics_conservative = yes
 		

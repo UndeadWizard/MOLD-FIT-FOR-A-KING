@@ -3,7 +3,19 @@
 		region_state:UCA = {
 			create_pop = {
 				culture = central_american
-				size = 428204
+				size = 267219
+			}
+			create_pop = {
+				culture = nahua
+				size = 156000
+			}
+			create_pop = {
+				culture = spanish
+				size = 2000
+			}
+			create_pop = {
+				culture = criollo
+				size = 20113
 			}
 		}
 	}
@@ -11,11 +23,27 @@
 		region_state:UCA = {
 			create_pop = {
 				culture = central_american
-				size = 164404
+				size = 146331
 			}
 			create_pop = {
 				culture = mayan
-				size = 312000
+				size = 324480
+			}
+			create_pop = {
+				culture = spanish
+				size = 7000
+			}
+			create_pop = {
+				culture = basque
+				size = 2500
+			}
+			create_pop = {
+				culture = catalan
+				size = 500
+			}
+			create_pop = {
+				culture = criollo
+				size = 14649
 			}
 		}
 	}
@@ -23,11 +51,23 @@
 		region_state:UCA = {
 			create_pop = {
 				culture = central_american
-				size = 385204
+				size = 352574
 			}
 			create_pop = {
 				culture = miskito # Cape of Gracias a Dios Miskito
-				size = 3000
+				size = 3120
+			}
+			create_pop = {
+				culture = afro_caribeno
+				size = 20000
+			}
+			create_pop = {
+				culture = spanish
+				size = 1500
+			}
+			create_pop = {
+				culture = criollo
+				size = 26538
 			}
 		}
 	}
@@ -35,11 +75,31 @@
 		region_state:UCA = {
 			create_pop = {
 				culture = central_american
-				size = 284000
+				size = 239345
 			}
 			create_pop = {
 				culture = miskito # Miskito pop. across the 'borders'
-				size = 4000
+				size = 4160
+			}
+			create_pop = {
+				culture = nahua
+				size = 24000
+			}
+			create_pop = {
+				culture = afro_caribeno
+				size = 12000
+			}
+			create_pop = {
+				culture = spanish
+				size = 1500
+			}
+			create_pop = {
+				culture = galician
+				size = 500
+			}
+			create_pop = {
+				culture = criollo
+				size = 18015
 			}
 		}
 		region_state:MKT = {
@@ -75,7 +135,19 @@
 		region_state:UCA = {
 			create_pop = {
 				culture = central_american
-				size = 83992
+				size = 77889
+			}
+			create_pop = {
+				culture = afro_caribeno
+				size = 2600
+			}
+			create_pop = {
+				culture = spanish
+				size = 1000
+			}
+			create_pop = {
+				culture = criollo
+				size = 5863
 			}
 		}
 	}
@@ -83,24 +155,40 @@
 		region_state:SC2 = {
 			create_pop = {
 				culture = central_american
-				size = 87792
+				size = 55413
 			}
 			create_pop = {
 				culture = afro_caribeno
-				size = 28300
+				size = 29432
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = afro_caribeno
-				size = 4100
+				size = 4264
 			}
 			create_pop = {
 				culture = north_andean
-				size = 4000
+				size = 2524
 			}
 			create_pop = {
 				culture = cariban
-				size = 4000
+				size = 4160
+			}
+			create_pop = {
+				culture = spanish
+				size = 2500
+			}
+			create_pop = {
+				culture = catalan
+				size = 500
+			}
+			create_pop = {
+				culture = galician
+				size = 500
+			}
+			create_pop = {
+				culture = criollo
+				size = 34027
 			}
 		}
 	}
@@ -145,7 +233,7 @@
 			}
 			create_pop = { # Mulatto.
 				culture = caribeno
-				size = 84126
+				size = 51317
 			}
 			create_pop = { # Mulatto.
 				culture = caribeno
@@ -209,13 +297,17 @@
 				culture = afro_american
 				size = 2154
 			}
+			create_pop = {
+				culture = criollo
+				size = 32809
+			}
 		}
 	}
 	s:STATE_PUERTO_RICO = {
 		region_state:PCO = {
 			create_pop = {
 				culture = caribeno
-				size = 136653
+				size = 83358
 			}
 			create_pop = {
 				culture = afro_caribeno
@@ -229,6 +321,10 @@
 				pop_type = slaves
 				culture = afro_caribeno
 				size = 32002
+			}
+			create_pop = {
+				culture = criollo
+				size = 53295
 			}
 		}
 	}
@@ -300,19 +396,22 @@
 			}
 		}
 		region_state:VNZ = {
-			# Very rough backwards calculation of Nueva Esparta's population in 1921
 			create_pop = {
 				culture = north_andean
-				size = 17123
+				size = 12822
 			}
 			create_pop = {
 				culture = afro_caribeno
-				size = 1310
+				size = 1362
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = afro_caribeno
-				size = 1012
+				size = 1052
+			}
+			create_pop = {
+				culture = criollo
+				size = 4986
 			}
 		}
 	}
@@ -330,10 +429,9 @@
 	}
 	s:STATE_WESTERN_CUBA = { # TODO Here, Caribeño = White. Revise spanish/caribeno ratio to account for mainlanders. Possibly include sepoarate Catalans/Galicians etc.
 		region_state:CUB = {
-			# 896400
 			create_pop = {
 				culture = caribeno
-				size = 159612
+				size = 55864
 			}
 			create_pop = {
 				culture = afro_caribeno
@@ -344,7 +442,6 @@
 				culture = afro_caribeno
 				size = 179536
 			}
-			##Adding these for now to help with diversity and migration
 			create_pop = {
 				culture = spanish
 				size = 15000
@@ -365,14 +462,17 @@
 				culture = han
 				size = 1200
 			}
+			create_pop = {
+				culture = criollo
+				size = 103748
+			}
 		}
 	}
 	s:STATE_EASTERN_CUBA = { # TODO Here, Caribeño = White. Revise spanish/caribeno ratio to account for mainlanders. Possibly include sepoarate Catalans/Galicians etc.
 		region_state:CUB = {
-			# 896400
 			create_pop = {
 				culture = caribeno
-				size = 78491
+				size = 39245
 			}
 			create_pop = {
 				culture = afro_caribeno
@@ -387,14 +487,17 @@
 				culture = spanish
 				size = 8000
 			}
+			create_pop = {
+				culture = criollo
+				size = 39246
+			}
 		}
 	}
 	s:STATE_CENTRAL_CUBA = { # TODO Here, Caribeño = White. Revise spanish/caribeno ratio to account for mainlanders. Possibly include sepoarate Catalans/Galicians etc.
 		region_state:CUB = {
-			# 896400
 			create_pop = {
 				culture = caribeno
-				size = 100616
+				size = 50308
 			}
 			create_pop = {
 				culture = afro_caribeno
@@ -408,6 +511,10 @@
 			create_pop = {
 				culture = spanish
 				size = 12000
+			}
+			create_pop = {
+				culture = criollo
+				size = 50308
 			}
 		}
 	}

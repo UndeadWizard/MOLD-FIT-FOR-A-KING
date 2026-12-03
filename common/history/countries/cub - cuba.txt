@@ -1,5 +1,8 @@
 ﻿COUNTRIES = {
 	c:CUB ?= {
+		add_primary_culture = cu:spanish
+		remove_primary_culture = cu:caribeno
+
 		# set_next_election_date = ???
 		
 		effect_starting_technology_tier_3_tech = yes

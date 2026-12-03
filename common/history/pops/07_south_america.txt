@@ -5,24 +5,36 @@ POPS = {
 		region_state:SC2 = {
 			create_pop = {
 				culture = north_andean
-				size = 332100
+				size = 211922
 			}
 			create_pop = {
 				culture = afro_caribeno
-				size = 72600
+				size = 75504
 			}
 			create_pop = {
 				culture = quechua
-				size = 427596
+				size = 444700
 			}
 			create_pop = {
 				culture = amazonian
-				size = 12000
+				size = 12480
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = afro_caribeno
-				size = 84429
+				size = 87806
+			}
+			create_pop = {
+				culture = spanish
+				size = 8000
+			}
+			create_pop = {
+				culture = basque
+				size = 1000
+			}
+			create_pop = {
+				culture = criollo
+				size = 124462
 			}
 		}
 	}
@@ -65,48 +77,79 @@ POPS = {
 		region_state:VNZ = {
 			create_pop = {
 				culture = north_andean
-				size = 325608
+				size = 226895
 			}
 			create_pop = {
 				culture = cariban
 				religion = catholic
-				size = 4004
+				size = 4164
 			}
 			create_pop = {
 				culture = afro_caribeno
-				size = 72200
+				size = 75088
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = afro_caribeno
-				size = 25300
+				size = 26312
 			}
 			create_pop = {
 				culture = guajiro
-				size = 4004
+				size = 24164
 			}
-
+			create_pop = {
+				culture = spanish
+				size = 3000
+			}
+			create_pop = {
+				culture = basque
+				size = 500
+			}
+			create_pop = {
+				culture = criollo
+				size = 88237
+			}
 		}
 	}
 	s:STATE_MIRANDA = {
 		region_state:VNZ = {
 			create_pop = {
 				culture = north_andean
-				size = 266908
+				size = 163187
 			}
 			create_pop = {
 				culture = cariban
 				religion = catholic
-				size = 8004
+				size = 8324
 			}
 			create_pop = {
 				culture = afro_caribeno
-				size = 60208
+				size = 62616
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = afro_caribeno
-				size = 24004
+				size = 24964
+			}
+			create_pop = {
+				culture = cariban
+				size = 10000
+			}
+			create_pop = {
+				culture = spanish
+				size = 7000
+			}
+			create_pop = {
+				culture = basque
+				size = 3000
+			}
+			create_pop = {
+				culture = catalan
+				size = 1000
+			}
+			create_pop = {
+				culture = criollo
+				size = 93397
 			}
 		}
 	}
@@ -114,21 +157,33 @@ POPS = {
 		region_state:VNZ = {
 			create_pop = {
 				culture = north_andean
-				size = 144392
+				size = 78241
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = afro_caribeno
-				size = 21140
+				size = 21986
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = afro_caribeno
-				size = 4630
+				size = 4815
 			}
 			create_pop = {
 				culture = amazonian
-				size = 28000
+				size = 59120
+			}
+			create_pop = {
+				culture = cariban
+				size = 10000
+			}
+			create_pop = {
+				culture = spanish
+				size = 1500
+			}
+			create_pop = {
+				culture = criollo
+				size = 30427
 			}
 		}
 	}
@@ -136,25 +191,37 @@ POPS = {
 		region_state:SC2 = {
 			create_pop = {
 				culture = north_andean
-				size = 269804
+				size = 172995
 			}
 			create_pop = {
 				culture = guajiro
-				size = 12000
+				size = 12480
 			}
 			create_pop = {
 				culture = afro_caribeno
-				size = 162004
+				size = 168484
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = afro_caribeno
-				size = 62000
+				size = 64480
 			}
 			create_pop = {
 				culture = muisca
 				religion = catholic
-				size = 32004
+				size = 33284
+			}
+			create_pop = {
+				culture = spanish
+				size = 3000
+			}
+			create_pop = {
+				culture = basque
+				size = 3000
+			}
+			create_pop = {
+				culture = criollo
+				size = 101601
 			}
 		}
 	}
@@ -162,20 +229,28 @@ POPS = {
 		region_state:SC2 = {
 			create_pop = {
 				culture = amazonian
-				size = 88000
+				size = 91520
 			}
 			create_pop = {
 				culture = afro_caribeno
-				size = 9996
+				size = 10396
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = afro_caribeno
-				size = 2400
+				size = 2496
 			}
 			create_pop = {
 				culture = north_andean
-				size = 27996
+				size = 18154
+			}
+			create_pop = {
+				culture = spanish
+				size = 300
+			}
+			create_pop = {
+				culture = criollo
+				size = 10662
 			}
 		}
 	}
@@ -183,21 +258,37 @@ POPS = {
 		region_state:SC2 = {
 			create_pop = {
 				culture = north_andean
-				size = 463396
+				size = 242338
 			}
 			create_pop = {
 				culture = afro_caribeno
-				size = 17000
+				size = 17680
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = afro_caribeno
-				size = 3000
+				size = 3120
 			}
 			create_pop = {
 				culture = muisca
 				religion = catholic
-				size = 44204
+				size = 45972
+			}
+			create_pop = {
+				culture = spanish
+				size = 12000
+			}
+			create_pop = {
+				culture = basque
+				size = 2000
+			}
+			create_pop = {
+				culture = catalan
+				size = 1000
+			}
+			create_pop = {
+				culture = criollo
+				size = 224594
 			}
 		}
 	}
@@ -205,24 +296,32 @@ POPS = {
 		region_state:SC2 = {
 			create_pop = {
 				culture = north_andean
-				size = 164400
+				size = 105195
 			}
 			create_pop = {
 				culture = muisca
-				size = 12000
+				size = 12480
 			}
 			create_pop = {
 				culture = quechua
-				size = 68000
+				size = 70720
 			}
 			create_pop = {
 				culture = afro_caribeno
-				size = 32000
+				size = 33280
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = afro_caribeno
-				size = 8000
+				size = 8320
+			}
+			create_pop = {
+				culture = spanish
+				size = 4000
+			}
+			create_pop = {
+				culture = criollo
+				size = 61781
 			}
 		}
 	}
@@ -230,29 +329,37 @@ POPS = {
 		region_state:SC3 = {
 			create_pop = {
 				culture = amazonian
-				size = 40000
+				size = 41600
 			}
 			create_pop = {
 				culture = south_andean
-				size = 11996
+				size = 7735
 			}
 			create_pop = {
 				culture = quechua
-				size = 4004
+				size = 4164
+			}
+			create_pop = {
+				culture = criollo
+				size = 4741
 			}
 		}
 		region_state:SC2 = {
 			create_pop = {
 				culture = amazonian
-				size = 32000
+				size = 33280
 			}
 			create_pop = {
 				culture = south_andean
-				size = 1700
+				size = 1114
 			}
 			create_pop = {
 				culture = quechua
-				size = 3200
+				size = 3328
+			}
+			create_pop = {
+				culture = criollo
+				size = 654
 			}
 		}
 	}
@@ -260,20 +367,28 @@ POPS = {
 		region_state:SC3 = {
 			create_pop = {
 				culture = south_andean
-				size = 12000
+				size = 7428
 			}
 			create_pop = {
 				culture = aimara
-				size = 38500
+				size = 40040
 			}
 			create_pop = {
 				culture = afro_caribeno
-				size = 1200
+				size = 1248
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = afro_caribeno
-				size = 300
+				size = 312
+			}
+			create_pop = {
+				culture = spanish
+				size = 500
+			}
+			create_pop = {
+				culture = criollo
+				size = 4552
 			}
 		}
 	}
@@ -281,19 +396,27 @@ POPS = {
 		region_state:CHL = {
 			create_pop = {
 				culture = south_andean
-				size = 43996
+				size = 30706
 			}
 			create_pop = {
 				culture = aimara
-				size = 64200
+				size = 66768
 			}
 			create_pop = {
 				culture = afro_caribeno
-				size = 600
+				size = 624
 			}
 			create_pop = {
 				culture = quechua
-				size = 3400
+				size = 3536
+			}
+			create_pop = {
+				culture = spanish
+				size = 600
+			}
+			create_pop = {
+				culture = criollo
+				size = 14450
 			}
 		}
 	}
@@ -301,19 +424,27 @@ POPS = {
 		region_state:SC4 = {
 			create_pop = {
 				culture = south_andean
-				size = 28200
+				size = 24334
 			}
 			create_pop = {
 				culture = amazonian
-				size = 8000
+				size = 8320
 			}
 			create_pop = {
 				culture = quechua
-				size = 102800
+				size = 106912
 			}
 			create_pop = {
 				culture = guarani
-				size = 32000
+				size = 33280
+			}
+			create_pop = {
+				culture = spanish
+				size = 700
+			}
+			create_pop = {
+				culture = criollo
+				size = 4294
 			}
 		}
 	}
@@ -321,23 +452,35 @@ POPS = {
 		region_state:SC4 = {
 			create_pop = {
 				culture = south_andean
-				size = 220792
+				size = 190930
 			}
 			create_pop = {
 				culture = quechua
-				size = 318000
+				size = 330720
 			}
 			create_pop = {
 				culture = aimara
-				size = 268004
+				size = 278724
 			}
 			create_pop = {
 				culture = amazonian
-				size = 47000
+				size = 48880
 			}
 			create_pop = {
 				culture = afro_caribeno	# Yungas Afro-Bolivians
-				size = 3200
+				size = 3328
+			}
+			create_pop = {
+				culture = spanish
+				size = 4000
+			}
+			create_pop = {
+				culture = basque
+				size = 1000
+			}
+			create_pop = {
+				culture = criollo
+				size = 33694
 			}
 		}
 	}
@@ -345,15 +488,27 @@ POPS = {
 		region_state:SC4 = {
 			create_pop = {
 				culture = south_andean
-				size = 24000
+				size = 18241
 			}
 			create_pop = {
 				culture = aimara
-				size = 121996
+				size = 126876
 			}
 			create_pop = {
 				culture = quechua
-				size = 14000
+				size = 14560
+			}
+			create_pop = {
+				culture = spanish
+				size = 1500
+			}
+			create_pop = {
+				culture = basque
+				size = 2000
+			}
+			create_pop = {
+				culture = criollo
+				size = 3219
 			}
 		}
 	}
@@ -361,24 +516,32 @@ POPS = {
 		region_state:SC3 = {
 			create_pop = {
 				culture = south_andean
-				size = 91804
+				size = 50825
 			}
 			create_pop = {
 				culture = afro_caribeno
-				size = 12000
+				size = 24480
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = afro_caribeno
-				size = 4000
+				size = 4160
 			}
 			create_pop = {
 				culture = amazonian
-				size = 12000
+				size = 12480
 			}
 			create_pop = {
 				culture = quechua
-				size = 186696
+				size = 194164
+			}
+			create_pop = {
+				culture = spanish
+				size = 1500
+			}
+			create_pop = {
+				culture = criollo
+				size = 31151
 			}
 		}
 	}
@@ -386,24 +549,44 @@ POPS = {
 		region_state:SC3 = {
 			create_pop = {
 				culture = south_andean
-				size = 248000
+				size = 100148
 			}
 			create_pop = {
 				culture = quechua
-				size = 212000
+				size = 220480
 			}
 			create_pop = {
 				culture = afro_caribeno
-				size = 21900
+				size = 62776
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = afro_caribeno
-				size = 6200
+				size = 6448
 			}
 			create_pop = {
 				culture = amazonian
-				size = 16000
+				size = 16640
+			}
+			create_pop = {
+				culture = spanish
+				size = 14000
+			}
+			create_pop = {
+				culture = basque
+				size = 4000
+			}
+			create_pop = {
+				culture = catalan
+				size = 1000
+			}
+			create_pop = {
+				culture = galician
+				size = 1000
+			}
+			create_pop = {
+				culture = criollo
+				size = 97772
 			}
 		}
 	}
@@ -411,30 +594,38 @@ POPS = {
 		region_state:SC3 = {
 			create_pop = {
 				culture = south_andean
-				size = 92904
+				size = 49984
 			}
 			create_pop = {
 				culture = afro_caribeno
-				size = 3350
+				size = 18484
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = afro_caribeno
-				size = 650
+				size = 676
 			}
 			create_pop = {
 				culture = quechua
-				size = 242804
+				size = 252516
 			}
 			create_pop = {
 				culture = amazonian
-				size = 12000
+				size = 12480
+			}
+			create_pop = {
+				culture = spanish
+				size = 1000
+			}
+			create_pop = {
+				culture = criollo
+				size = 30636
 			}
 		}
 		region_state:SC3 = {
 			create_pop = {
 				culture = quechua
-				size = 55000
+				size = 57200
 			}
 		}
 	}
@@ -442,24 +633,36 @@ POPS = {
 		region_state:SC3 = {
 			create_pop = {
 				culture = south_andean
-				size = 48000
+				size = 27230
 			}
 			create_pop = {
 				culture = aimara
-				size = 80400
+				size = 83616
 			}
 			create_pop = {
 				culture = quechua
-				size = 146500
+				size = 152360
 			}
 			create_pop = {
 				culture = afro_caribeno
-				size = 2000
+				size = 5080
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = afro_caribeno
+				size = 520
+			}
+			create_pop = {
+				culture = spanish
+				size = 2500
+			}
+			create_pop = {
+				culture = basque
 				size = 500
+			}
+			create_pop = {
+				culture = criollo
+				size = 16690
 			}
 		}
 	}
@@ -467,20 +670,36 @@ POPS = {
 		region_state:SC4 = {
 			create_pop = {
 				culture = platinean
-				size = 95192
+				size = 51700
 			}
 			create_pop = {
 				culture = afro_caribeno
-				size = 19996
+				size = 20796
 			}
 			create_pop = {
 				culture = brazilian
-				size = 16000
+				size = 16640
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = afro_caribeno
-				size = 8678
+				size = 9025
+			}
+			create_pop = {
+				culture = spanish
+				size = 3500
+			}
+			create_pop = {
+				culture = galician
+				size = 1000
+			}
+			create_pop = {
+				culture = catalan
+				size = 500
+			}
+			create_pop = {
+				culture = criollo
+				size = 42300
 			}
 		}
 	}
@@ -488,25 +707,37 @@ POPS = {
 		region_state:SC4 = {
 			create_pop = {
 				culture = south_andean
-				size = 4000
+				size = 3536
 			}
 			create_pop = {
 				culture = quechua
-				size = 51000
+				size = 53040
 			}
 			create_pop = {
 				culture = platinean
-				size = 4000
+				size = 2288
+			}
+			create_pop = {
+				culture = criollo
+				size = 2496
 			}
 		}
 		region_state:SC4 = {
 			create_pop = {
 				culture = platinean
-				size = 12304
+				size = 6763
 			}
 			create_pop = {
 				culture = quechua
-				size = 1100
+				size = 1144
+			}
+			create_pop = {
+				culture = spanish
+				size = 500
+			}
+			create_pop = {
+				culture = criollo
+				size = 5533
 			}
 		}
 
@@ -528,34 +759,38 @@ POPS = {
 		region_state:SC4 = {
 			create_pop = { # Creoles + Mixed (~3/4)
 				culture = platinean
-				size = 125764
+				size = 70837
 			}
 			create_pop = {
 				culture = spanish
-				size = 807
+				size = 2839
 			}
 			create_pop = { # Creoles (~1/4)
 				culture = guarani
 				religion = catholic
-				size = 48588
+				size = 50532
 			}
 			create_pop = { # Indians
 				culture = guarani
 				religion = catholic
-				size = 22050
+				size = 22932
 			}
 			create_pop = { # Black (enslaved)
 				pop_type = slaves
 				culture = afro_caribeno
-				size = 11814
+				size = 12287
 			}
 			create_pop = { # Black (free)
 				culture = afro_caribeno
-				size = 16851
+				size = 17525
 			}
 			create_pop = { # Indians (non census)
 				culture = guarani
-				size = 24012
+				size = 24972
+			}
+			create_pop = {
+				culture = criollo
+				size = 57958
 			}
 		}
 	}
@@ -563,20 +798,40 @@ POPS = {
 		region_state:SC4 = {
 			create_pop = {
 				culture = platinean
-				size = 206600
+				size = 82321
 			}
 			create_pop = {
 				culture = afro_caribeno
-				size = 20800
+				size = 21632
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = afro_caribeno
-				size = 13200
+				size = 13728
 			}
 			create_pop = {
 				culture = patagonian
+				size = 2080
+			}
+			create_pop = {
+				culture = spanish
+				size = 9000
+			}
+			create_pop = {
+				culture = catalan
+				size = 3000
+			}
+			create_pop = {
+				culture = galician
+				size = 2500
+			}
+			create_pop = {
+				culture = basque
 				size = 2000
+			}
+			create_pop = {
+				culture = criollo
+				size = 116043
 			}
 		}
 		region_state:PAT = {
@@ -608,20 +863,24 @@ POPS = {
 		region_state:SC4 = {
 			create_pop = {
 				culture = patagonian
-				size = 6880
+				size = 7155
 			}
 			create_pop = {
 				culture = platinean
-				size = 6096
+				size = 3487
 			}
 			create_pop = {
 				culture = afro_caribeno
-				size = 100
+				size = 104
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = afro_caribeno
-				size = 20
+				size = 21
+			}
+			create_pop = {
+				culture = criollo
+				size = 2853
 			}
 		}
 		region_state:PAT = {
@@ -639,20 +898,24 @@ POPS = {
 		region_state:SC4 = {
 			create_pop = {
 				culture = platinean
-				size = 159740
+				size = 91372
 			}
 			create_pop = {
 				culture = afro_caribeno
-				size = 200
+				size = 208
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = afro_caribeno
-				size = 60
+				size = 62
 			}
 			create_pop = {
 				culture = patagonian
-				size = 16000
+				size = 16640
+			}
+			create_pop = {
+				culture = criollo
+				size = 74758
 			}
 		}
 	}
@@ -660,16 +923,24 @@ POPS = {
 		region_state:SC4 = {
 			create_pop = {
 				culture = platinean
-				size = 94658
+				size = 53594
 			}
 			create_pop = {
 				culture = afro_caribeno
-				size = 900
+				size = 936
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = afro_caribeno
-				size = 450
+				size = 468
+			}
+			create_pop = {
+				culture = spanish
+				size = 1000
+			}
+			create_pop = {
+				culture = criollo
+				size = 43850
 			}
 		}
 		region_state:GNI = {
@@ -683,24 +954,32 @@ POPS = {
 		region_state:SC4 = {
 			create_pop = {
 				culture = platinean
-				size = 101462
+				size = 57596
 			}
 			create_pop = {
 				culture = brazilian
-				size = 16004
+				size = 16644
 			}
 			create_pop = {
 				culture = guarani
-				size = 35996
+				size = 37436
 			}
 			create_pop = {
 				culture = afro_caribeno
-				size = 2100
+				size = 2184
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = afro_caribeno
-				size = 630
+				size = 655
+			}
+			create_pop = {
+				culture = spanish
+				size = 800
+			}
+			create_pop = {
+				culture = criollo
+				size = 47124
 			}
 		}
 	}
@@ -708,20 +987,28 @@ POPS = {
 		region_state:SC4 = {
 			create_pop = {
 				culture = platinean
-				size = 76078
+				size = 42692
 			}
 			create_pop = {
 				culture = afro_caribeno
-				size = 250
+				size = 260
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = afro_caribeno
-				size = 80
+				size = 83
 			}
 			create_pop = {
 				culture = quechua
-				size = 2600
+				size = 2704
+			}
+			create_pop = {
+				culture = spanish
+				size = 1500
+			}
+			create_pop = {
+				culture = criollo
+				size = 34929
 			}
 		}
 	}
@@ -739,15 +1026,19 @@ POPS = {
 		region_state:SC4 = {
 			create_pop = {
 				culture = platinean
-				size = 34804
+				size = 19908
 			}
 			create_pop = {
 				culture = guarani
-				size = 1500
+				size = 1560
 			}
 			create_pop = {
 				culture = quechua # Santiagueño Quechua
-				size = 1200
+				size = 1248
+			}
+			create_pop = {
+				culture = criollo
+				size = 16288
 			}
 		}
 	}
@@ -755,11 +1046,31 @@ POPS = {
 		region_state:CHL = {
 			create_pop = {
 				culture = south_andean
-				size = 655608
+				size = 390014
 			}
 			create_pop = {
 				culture = afro_caribeno	# Afro Chileans
-				size = 1200
+				size = 1248
+			}
+			create_pop = {
+				culture = spanish
+				size = 7000
+			}
+			create_pop = {
+				culture = basque
+				size = 6000
+			}
+			create_pop = {
+				culture = catalan
+				size = 500
+			}
+			create_pop = {
+				culture = galician
+				size = 500
+			}
+			create_pop = {
+				culture = criollo
+				size = 277818
 			}
 		}
 	}
@@ -767,11 +1078,23 @@ POPS = {
 		region_state:CHL = {
 			create_pop = {
 				culture = south_andean
-				size = 204892
+				size = 143540
 			}
 			create_pop = {
 				culture = patagonian
-				size = 48000
+				size = 49920
+			}
+			create_pop = {
+				culture = spanish
+				size = 1500
+			}
+			create_pop = {
+				culture = basque
+				size = 500
+			}
+			create_pop = {
+				culture = criollo
+				size = 67548
 			}
 		}
 	}
@@ -779,11 +1102,19 @@ POPS = {
 		region_state:CHL = {
 			create_pop = {
 				culture = south_andean
-				size = 52004
+				size = 36505
 			}
 			create_pop = {
 				culture = patagonian
-				size = 3200
+				size = 3328
+			}
+			create_pop = {
+				culture = spanish
+				size = 400
+			}
+			create_pop = {
+				culture = criollo
+				size = 17179
 			}
 		}
 		region_state:THL = {
@@ -808,18 +1139,22 @@ POPS = {
 		}
 	}
 	s:STATE_ACRE={
-		region_state:SC3 = { # sources indicate existence of small numbers of both peruvians and brazilians
+		region_state:SC3 = {
 			create_pop = {
 				culture = amazonian
-				size = 16100
+				size = 16744
 			}
 			create_pop = {
 				culture = south_andean
-				size = 160
+				size = 103
 			}
 			create_pop = {
 				culture = amazonic
-				size = 90
+				size = 94
+			}
+			create_pop = {
+				culture = criollo
+				size = 63
 			}
 		}
 	}
@@ -827,11 +1162,15 @@ POPS = {
 		region_state:SC2 = {
 			create_pop = {
 				culture = amazonian
-				size = 12000
+				size = 12480
 			}
 			create_pop = {
 				culture = north_andean
-				size = 210
+				size = 137
+			}
+			create_pop = {
+				culture = criollo
+				size = 81
 			}
 		}
 		region_state:BRZ = {
@@ -853,10 +1192,10 @@ POPS = {
 				size = 1980 # 1840 Amazonas Census
 			}
 		}
-		region_state:SC3 = { # I have literally no idea what number to put here.
+		region_state:SC3 = {
 			create_pop = {
 				culture = amazonian
-				size = 11000
+				size = 11440
 			}
 		}
 	}
@@ -864,28 +1203,32 @@ POPS = {
 		region_state:SC4 = {
 			create_pop = {
 				culture = guarani
-				size = 22500
+				size = 23400
 			}
 			create_pop = {
 				culture = guarani
 				religion = catholic
-				size = 6700
+				size = 6968
 			}
 			create_pop = {
 				culture = platinean
-				size = 4000
+				size = 2288
 			}
 			create_pop = {
 				culture = quechua
-				size = 2300
+				size = 2392
 			}
 			create_pop = {
 				culture = south_andean
-				size = 500
+				size = 442
 			}
 			create_pop = {
 				culture = amazonian
-				size = 2560
+				size = 2662
+			}
+			create_pop = {
+				culture = criollo
+				size = 1950
 			}
 		}
 		region_state:BRZ = {

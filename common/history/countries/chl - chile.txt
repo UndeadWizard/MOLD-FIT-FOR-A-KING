@@ -1,5 +1,8 @@
 ﻿COUNTRIES = {
 	c:CHL ?= {
+		add_primary_culture = cu:spanish
+		remove_primary_culture = cu:south_andean
+
 		# presidential election did occur around this date but only uncomment if giving Chile a voting franchise
 		# set_next_election_date = 1836.3.15
 		

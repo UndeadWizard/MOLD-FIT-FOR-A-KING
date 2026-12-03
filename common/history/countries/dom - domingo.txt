@@ -1,5 +1,9 @@
 ﻿COUNTRIES = {
 	c:DOM ?= {
+		add_primary_culture = cu:spanish
+		remove_primary_culture = cu:caribeno
+		remove_primary_culture = cu:afro_caribeno
+
 		effect_starting_technology_tier_3_tech = yes
 		effect_starting_politics_conservative = yes
 		

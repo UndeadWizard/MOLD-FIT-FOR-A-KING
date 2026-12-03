@@ -1011,6 +1011,7 @@ STATES = {
 		add_homeland = cu:mexican
 		add_homeland = cu:comanche
 		add_homeland = cu:caddoan
+		add_homeland = cu:criollo
 		add_claim = c:SC1
 		add_claim = c:LOU
 	}
@@ -1721,6 +1722,7 @@ STATES = {
 		}
 		add_homeland = cu:mayan
 		add_homeland = cu:central_american
+		add_homeland = cu:criollo
 	}
 	s:STATE_HONDURAS = {
 		create_state = {
@@ -1728,6 +1730,7 @@ STATES = {
 			owned_provinces = { x3C64D6 x9A0C09 x964591 x90EF40 xFA595E xE521E1 x52914C x907040 xC77E76 x5C25CB x55B06A xC27057 xE2A108 xD08FCB x63D186 xEF5C1F x0E5459 x98E7D7 x3D20D1 x10EF40 x600AC6 x907080 x528F3B }
 		}
 		add_homeland = cu:central_american
+		add_homeland = cu:criollo
 	}
 	s:STATE_NICARAGUA = {
 		create_state = {
@@ -1740,6 +1743,7 @@ STATES = {
 		}
 		add_homeland = cu:central_american
 		add_homeland = cu:miskito
+		add_homeland = cu:criollo
 	}
 	s:STATE_COSTA_RICA = {
 		create_state = {
@@ -1747,6 +1751,7 @@ STATES = {
 			owned_provinces = { x1A076A x32AA32 x10EF80 x4D3411 x478109 x535AE8 xD88369 x8342D1 x395FB6 xB0243F xEF90DC }
 		}
 		add_homeland = cu:central_american
+		add_homeland = cu:criollo
 	}
 	s:STATE_PANAMA = {
 		create_state = {
@@ -1756,6 +1761,7 @@ STATES = {
 
 		add_homeland = cu:central_american
 		add_homeland = cu:afro_caribeno
+		add_homeland = cu:criollo
 	}
 	s:STATE_WESTERN_CUBA = {
 		create_state = {
@@ -1763,6 +1769,7 @@ STATES = {
 			owned_provinces = { x4DD008 x61FC10 xB325C7 xDCAB5D xF3F2C9 xFCDEED }
 		}
 		add_homeland = cu:caribeno
+		add_homeland = cu:criollo
 	}
 	s:STATE_EASTERN_CUBA = {
 		create_state = {
@@ -1770,6 +1777,7 @@ STATES = {
 			owned_provinces = { x0DA38C x30B001 x519343 x69C041 xB48FF1 xE70FA4 }
 		}
 		add_homeland = cu:caribeno
+		add_homeland = cu:criollo
 	}
 	s:STATE_CENTRAL_CUBA = {
 		create_state = {
@@ -1777,6 +1785,7 @@ STATES = {
 			owned_provinces = { x152D1C x20EFEA x58C211 x9957D8 xA70607 xC3EB7D xC464AE xD810EC xEBE1C7 xFE4123 }
 		}
 		add_homeland = cu:caribeno
+		add_homeland = cu:criollo
 	}
 	s:STATE_URUGUAY = {
 		create_state = {
@@ -1784,6 +1793,7 @@ STATES = {
 			owned_provinces = { x302DDA x490187 x4934E2 xA46ED2 xE69F06 x46C43D x4E1442 xABC305 xE2BE85 x8136C4 x08CCA6 x9C6453 x65E74D x02C6DE xE25670 x104529 x3D3A57 xDD1206 xEE9484 x7764E0 x466506 x3F05CB xA7EB2E xC2A28B xA282BC x061EE6 xC53004 x3AF263 xC707C7 xE2D434 xCB8D8C x449F06 x754BF8 x3588C8 x139DC8 xD8A185 xD5325F x49D0F9 xFEBAD0 xD45E0C xD8A44F x3EA75C x44A7CD x7AADBF }
 		}
 		add_homeland = cu:platinean
+		add_homeland = cu:criollo
 	}
 	s:STATE_ECUADOR = {
 		create_state = {
@@ -1792,6 +1802,7 @@ STATES = {
 		}
 		add_homeland = cu:north_andean
 		add_homeland = cu:quechua
+		add_homeland = cu:criollo
 	}
 	s:STATE_SANTO_DOMINGO = {
 		create_state = {
@@ -1802,6 +1813,7 @@ STATES = {
 
 		add_homeland = cu:afro_caribeno
 		add_homeland = cu:caribeno
+		add_homeland = cu:criollo
 	}
 	s:STATE_HAITI = {
 		create_state = {
@@ -1832,6 +1844,7 @@ STATES = {
 		add_homeland = cu:oodham
 		add_homeland = cu:apache
 		add_homeland = cu:pueblo
+		add_homeland = cu:criollo
 	}
 	s:STATE_NEW_MEXICO = {
 		create_state = {
@@ -1856,6 +1869,7 @@ STATES = {
 		add_homeland = cu:pueblo
 		add_homeland = cu:comanche
 		add_homeland = cu:apache
+		add_homeland = cu:criollo
 		add_claim = c:TEX
 		add_claim = c:SC1
 	}
@@ -1962,6 +1976,7 @@ STATES = {
 		}
 		add_homeland = cu:mexican
 		add_homeland = cu:oodham
+		add_homeland = cu:criollo
 	}
 	s:STATE_CHIHUAHUA = {
 		create_state = {
@@ -1986,6 +2001,7 @@ STATES = {
 		add_homeland = cu:mexican
 		add_homeland = cu:oodham
 		add_homeland = cu:apache
+		add_homeland = cu:criollo
 	}
 	s:STATE_RIO_GRANDE = {
 		create_state = {
@@ -1996,6 +2012,7 @@ STATES = {
 		}
 
 		add_homeland = cu:mexican
+		add_homeland = cu:criollo
 	}
 	s:STATE_DURANGO = {
 		create_state = {
@@ -2006,6 +2023,7 @@ STATES = {
 		}
 
 		add_homeland = cu:mexican
+		add_homeland = cu:criollo
 	}
 	s:STATE_SINALOA = {
 		create_state = {
@@ -2016,6 +2034,7 @@ STATES = {
 		}
 
 		add_homeland = cu:mexican
+		add_homeland = cu:criollo
 	}
 	s:STATE_BAJIO = {
 		create_state = {
@@ -2026,6 +2045,7 @@ STATES = {
 		}
 		add_homeland = cu:nahua
 		add_homeland = cu:mexican
+		add_homeland = cu:criollo
 	}
 	s:STATE_YUCATAN = {
 		create_state = {
@@ -2037,6 +2057,7 @@ STATES = {
 
 		add_homeland = cu:mexican
 		add_homeland = cu:mayan
+		add_homeland = cu:criollo
 	}
 	s:STATE_MEXICO = {
 		create_state = {
@@ -2050,6 +2071,7 @@ STATES = {
 		add_homeland = cu:nahua
 		add_homeland = cu:zapotec
 		add_homeland = cu:mixtec
+		add_homeland = cu:criollo
 	}
 	s:STATE_VERACRUZ = {
 		create_state = {
@@ -2061,6 +2083,7 @@ STATES = {
 
 		add_homeland = cu:mexican
 		add_homeland = cu:nahua
+		add_homeland = cu:criollo
 	}
 	s:STATE_GUERRERO = {
 		create_state = {
@@ -2073,6 +2096,7 @@ STATES = {
 		add_homeland = cu:mexican
 		add_homeland = cu:nahua
 		add_homeland = cu:zapotec
+		add_homeland = cu:criollo
 	}
 	s:STATE_OAXACA = {
 		create_state = {
@@ -2085,6 +2109,7 @@ STATES = {
 		add_homeland = cu:mexican
 		add_homeland = cu:zapotec
 		add_homeland = cu:mixtec
+		add_homeland = cu:criollo
 	}
 	s:STATE_JALISCO = {
 		create_state = {
@@ -2095,6 +2120,7 @@ STATES = {
 		}
 
 		add_homeland = cu:mexican
+		add_homeland = cu:criollo
 	}
 	s:STATE_ZACATECAS = {
 		create_state = {
@@ -2106,6 +2132,7 @@ STATES = {
 
 		add_homeland = cu:mexican
 		add_homeland = cu:nahua
+		add_homeland = cu:criollo
 	}
 	s:STATE_GUAYANA = {
 		create_state = {
@@ -2138,6 +2165,7 @@ STATES = {
 		add_homeland = cu:afro_caribeno
 		add_homeland = cu:guajiro
 		add_homeland = cu:cariban
+		add_homeland = cu:criollo
 	}
 	s:STATE_MIRANDA = {
 		create_state = {
@@ -2148,6 +2176,7 @@ STATES = {
 		add_homeland = cu:north_andean
 		add_homeland = cu:afro_caribeno
 		add_homeland = cu:cariban
+		add_homeland = cu:criollo
 	}
 	s:STATE_BOLIVAR = {
 		create_state = {
@@ -2159,6 +2188,7 @@ STATES = {
 		add_homeland = cu:afro_caribeno
 		add_homeland = cu:amazonian
 		add_homeland = cu:cariban
+		add_homeland = cu:criollo
 	}
 	s:STATE_ANTIOQUIA = {
 		create_state = {
@@ -2170,6 +2200,7 @@ STATES = {
 		add_homeland = cu:afro_caribeno
 		add_homeland = cu:guajiro
 		add_homeland = cu:cariban
+		add_homeland = cu:criollo
 	}
 	s:STATE_GUAVIARE = {
 		create_state = {
@@ -2180,6 +2211,7 @@ STATES = {
 		add_homeland = cu:north_andean
 		add_homeland = cu:afro_caribeno
 		add_homeland = cu:amazonian
+		add_homeland = cu:criollo
 	}
 	s:STATE_CUNDINAMARCA = {
 		create_state = {
@@ -2190,6 +2222,7 @@ STATES = {
 		add_homeland = cu:north_andean
 		add_homeland = cu:afro_caribeno
 		add_homeland = cu:muisca
+		add_homeland = cu:criollo
 	}
 	s:STATE_CAUCA = {
 		create_state = {
@@ -2200,6 +2233,7 @@ STATES = {
 		add_homeland = cu:north_andean
 		add_homeland = cu:afro_caribeno
 		add_homeland = cu:quechua
+		add_homeland = cu:criollo
 	}
 	s:STATE_PASTAZA = {
 		create_state = {
@@ -2211,6 +2245,7 @@ STATES = {
 			owned_provinces = { x804050 x439628 x6675F2 x0EA863 x9110AC x8A1A0D x2521E8 x01CA2C xEB5ADD xD18F33 xD21383 xA29A00 x9FEB80 x7AC512 x8080D0 x63ED6E x6B096B x8FE675 x60DC96 x3DBF3C x598DEB x248E5D xFB499C xE043D2 xE85DC6 x667AE7 xE05359 xB7C18D xFD054C xDF9283 x917883 x7FE0D2 xC5B9B8 xD37CBF x877BF7 x9B0B43 x27EF71 x38C3BD x9EAA88 x8CD643 xA28606 x97F39F xC778AE x0080D0 x272E8C xDCA8CF xCF5C7B xF2735E x6DCE38 x7E3539 xD0D212 }
 		}
 		add_homeland = cu:amazonian
+		add_homeland = cu:criollo
 	}
 	s:STATE_CAJAMARCA = {
 		create_state = {
@@ -2220,6 +2255,7 @@ STATES = {
 
 		add_homeland = cu:south_andean
 		add_homeland = cu:quechua
+		add_homeland = cu:criollo
 	}
 	s:STATE_LIMA = {
 		create_state = {
@@ -2229,6 +2265,7 @@ STATES = {
 
 		add_homeland = cu:south_andean
 		add_homeland = cu:quechua
+		add_homeland = cu:criollo
 	}
 	s:STATE_ICA = {
 		create_state = {
@@ -2240,6 +2277,7 @@ STATES = {
 
 		add_homeland = cu:south_andean
 		add_homeland = cu:quechua
+		add_homeland = cu:criollo
 	}
 	s:STATE_AREQUIPA = {
 		create_state = {
@@ -2250,6 +2288,7 @@ STATES = {
 		add_homeland = cu:south_andean
 		add_homeland = cu:quechua
 		add_homeland = cu:aimara
+		add_homeland = cu:criollo
 	}
 	s:STATE_PARA = {
 		create_state = {
@@ -2365,6 +2404,7 @@ STATES = {
 		add_homeland = cu:paulista
 		add_homeland = cu:amazonian
 		add_homeland = cu:guarani
+		add_homeland = cu:criollo
 	}
 	s:STATE_RIO_GRANDE_DO_SUL = {
 		create_state = {
@@ -2522,6 +2562,7 @@ STATES = {
 
 		add_homeland = cu:platinean
 		add_homeland = cu:guarani
+		add_homeland = cu:criollo
 	}
 	s:STATE_BUENOS_AIRES = {
 		create_state = {
@@ -2539,6 +2580,7 @@ STATES = {
 
 		add_homeland = cu:platinean
 		add_homeland = cu:patagonian
+		add_homeland = cu:criollo
 		add_claim = c:SC4
 	}
 	s:STATE_PATAGONIA = {
@@ -2579,6 +2621,7 @@ STATES = {
 
 		add_homeland = cu:platinean
 		add_homeland = cu:patagonian
+		add_homeland = cu:criollo
 		add_claim = c:SC4
 	}
 	s:STATE_LA_PAMPA = {
@@ -2589,6 +2632,7 @@ STATES = {
 
 		add_homeland = cu:platinean
 		add_homeland = cu:patagonian
+		add_homeland = cu:criollo
 	}
 	s:STATE_SANTA_FE = {
 		create_state = {
@@ -2605,6 +2649,7 @@ STATES = {
 		}
 
 		add_homeland = cu:platinean
+		add_homeland = cu:criollo
 	}
 	s:STATE_CORRIENTES = {
 		create_state = {
@@ -2615,6 +2660,7 @@ STATES = {
 		add_homeland = cu:platinean
 		add_homeland = cu:sulista
 		add_homeland = cu:guarani
+		add_homeland = cu:criollo
 	}
 	s:STATE_TUCUMAN = {
 		create_state = {
@@ -2624,6 +2670,7 @@ STATES = {
 		}
 
 		add_homeland = cu:platinean
+		add_homeland = cu:criollo
 	}
 	s:STATE_CHACO = {
 		create_state = {
@@ -2642,6 +2689,7 @@ STATES = {
 
 		add_homeland = cu:platinean
 		add_homeland = cu:guarani
+		add_homeland = cu:criollo
 	}
 	s:STATE_JUJUY = {
 		create_state = {
@@ -2653,6 +2701,7 @@ STATES = {
 			owned_provinces = { x204070 x2080F0 x256EF2 x5CCB77 x5F3E39 x702282 x8C37BE x92E924 xA3EF4A xAB66CC xC0183E xC11533 xE6D25C xEAB107 }
 		}
 		add_homeland = cu:platinean
+		add_homeland = cu:criollo
 		add_claim = c:SC4
 	}
 	s:STATE_SANTA_CRUZ = {
@@ -2664,6 +2713,7 @@ STATES = {
 		add_homeland = cu:south_andean
 		add_homeland = cu:guarani
 		add_homeland = cu:quechua
+		add_homeland = cu:criollo
 	}
 	s:STATE_LA_PAZ = {
 		# SPU - x0A51AC x1A8BA1 x20F378 x2410B7 x32FA5C x49B0BF x4C4D63 x7B4D37 xB5966F xF79A14
@@ -2677,6 +2727,7 @@ STATES = {
 		add_homeland = cu:aimara
 		add_homeland = cu:quechua
 		add_homeland = cu:amazonian
+		add_homeland = cu:criollo
 	}
 	s:STATE_POTOSI = {
 		create_state = {
@@ -2686,6 +2737,7 @@ STATES = {
 
 		add_homeland = cu:south_andean
 		add_homeland = cu:aimara
+		add_homeland = cu:criollo
 	}
 	s:STATE_SANTIAGO = {
 		create_state = {
@@ -2694,6 +2746,7 @@ STATES = {
 		}
 
 		add_homeland = cu:south_andean
+		add_homeland = cu:criollo
 	}
 	s:STATE_LOS_RIOS = {
 		create_state = {
@@ -2703,6 +2756,7 @@ STATES = {
 
 		add_homeland = cu:south_andean
 		add_homeland = cu:patagonian
+		add_homeland = cu:criollo
 	}
 	s:STATE_ARAUCANIA = {
 		create_state = {
@@ -2724,6 +2778,7 @@ STATES = {
 		}
 
 		add_homeland = cu:patagonian
+		add_homeland = cu:criollo
 		add_claim = c:SC3
 		add_claim = c:SC4
 	}
@@ -2745,6 +2800,7 @@ STATES = {
 
 		add_homeland = cu:caribeno
 		add_homeland = cu:afro_caribeno
+		add_homeland = cu:criollo
 	}
 	s:STATE_BAHAMAS = {
 		create_state = {
@@ -2793,6 +2849,7 @@ STATES = {
 
 		add_homeland = cu:afro_antillean
 		add_homeland = cu:afro_caribbean
+		add_homeland = cu:criollo
 	}
 	s:STATE_JAMAICA = {
 		create_state = {
@@ -2812,6 +2869,7 @@ STATES = {
 
 		add_homeland = cu:south_andean
 		add_homeland = cu:aimara
+		add_homeland = cu:criollo
 	}
 	
 	s:STATE_ANTOFAGASTA = {
@@ -2822,6 +2880,7 @@ STATES = {
 
 		add_homeland = cu:south_andean
 		add_homeland = cu:aimara
+		add_homeland = cu:criollo
 		add_claim = c:CHL
 	}
 
@@ -2934,6 +2993,7 @@ STATES = {
 
 		add_homeland = cu:mexican
 		add_homeland = cu:mayan
+		add_homeland = cu:criollo
 		add_claim = c:SC1
 	}
 	s:STATE_SAN_SALVADOR = {
@@ -2943,6 +3003,7 @@ STATES = {
 		}
 
 		add_homeland = cu:central_american
+		add_homeland = cu:criollo
 	}
 	s:STATE_BAJA_CALIFORNIA = {
 		create_state = {
@@ -2956,6 +3017,7 @@ STATES = {
 
 		add_homeland = cu:californio
 		add_homeland = cu:oodham
+		add_homeland = cu:criollo
 	}
 	s:STATE_NEW_BRUNSWICK = {
 		create_state = {
