@@ -1388,12 +1388,16 @@
 		}
 		region_state:SC1 = {
 			create_pop = {
-				culture = mexican
-				size = 2269
+				culture = pueblo
+				size = 1900
 			}
 			create_pop = {
-				culture = pueblo
-				size = 1469
+				culture = mexican
+				size = 2400
+			}
+			create_pop = {
+				culture = criollo
+				size = 500
 			}
 		}
 	}
@@ -1410,12 +1414,16 @@
 		}
 		region_state:SC1 = {
 			create_pop = {
-				culture = mexican
-				size = 3404
+				culture = pueblo
+				size = 2800
 			}
 			create_pop = {
-				culture = pueblo
-				size = 2204
+				culture = mexican
+				size = 3600
+			}
+			create_pop = {
+				culture = criollo
+				size = 900
 			}
 		}
 	}
@@ -1971,12 +1979,24 @@
 		}
 		region_state:SC1 = {
 			create_pop = {
-				culture = oodham
-				size = 12000
+				culture = apache
+				size = 5000
+			}
+			create_pop = {
+				culture = pueblo
+				size = 2000
 			}
 			create_pop = {
 				culture = mexican
-				size = 3000
+				size = 8000
+			}
+			create_pop = {
+				culture = criollo
+				size = 2000
+			}
+			create_pop = {
+				culture = spanish
+				size = 200
 			}
 		}
 		region_state:COM = {
@@ -2043,15 +2063,23 @@
 		region_state:SC1 = {
 			create_pop = {
 				culture = oodham
-				size = 7850
-			}
-			create_pop = {
-				culture = mexican
-				size = 7100
+				size = 9000
 			}
 			create_pop = {
 				culture = pueblo
 				size = 3000
+			}
+			create_pop = {
+				culture = criollo
+				size = 3000
+			}
+			create_pop = {
+				culture = mexican
+				size = 7000
+			}
+			create_pop = {
+				culture = spanish
+				size = 300
 			}
 		}
 		region_state:APC = {
@@ -2068,12 +2096,20 @@
 	s:STATE_NEW_MEXICO = {
 		region_state:SC1 = {
 			create_pop = {
-				culture = mexican
-				size = 22123
+				culture = pueblo
+				size = 15000
 			}
 			create_pop = {
-				culture = pueblo
-				size = 14327
+				culture = criollo
+				size = 6000
+			}
+			create_pop = {
+				culture = mexican
+				size = 25000
+			}
+			create_pop = {
+				culture = spanish
+				size = 500
 			}
 		}
 		region_state:COM = {
@@ -2198,28 +2234,64 @@
 	s:STATE_SONORA = {
 		region_state:SC1 = {
 			create_pop = {
-				culture = mexican
-				size = 62991
+				culture = oodham
+				size = 50000
 			}
 			create_pop = {
-				culture = oodham
-				size = 39787
+				culture = criollo
+				size = 20000
+			}
+			create_pop = {
+				culture = mexican
+				size = 50000
+			}
+			create_pop = {
+				culture = spanish
+				size = 1000
+			}
+			create_pop = {
+				culture = basque
+				size = 1000
+			}
+			create_pop = {
+				culture = afro_caribeno
+				size = 1000
 			}
 		}
 	}
 	s:STATE_CHIHUAHUA = { # total population: 132189 (1830), 147600 (1840)
 		region_state:SC1 = {
 			create_pop = {
-				culture = mexican
-				size = 139895
-			}
-			create_pop = {
 				culture = oodham
-				size = 8000
+				size = 25000
 			}
 			create_pop = {
 				culture = apache
 				size = 16000
+			}
+			create_pop = {
+				culture = criollo
+				size = 47000
+			}
+			create_pop = {
+				culture = mexican
+				size = 105000
+			}
+			create_pop = {
+				culture = spanish
+				size = 2500
+			}
+			create_pop = {
+				culture = basque
+				size = 4000
+			}
+			create_pop = {
+				culture = galician
+				size = 500
+			}
+			create_pop = {
+				culture = afro_caribeno
+				size = 3000
 			}
 		}
 		region_state:APC = {
@@ -2232,61 +2304,141 @@
 	s:STATE_RIO_GRANDE = { # Coahuila, Nuevo Leon and Tamaulipas. est. pop 182352 in 1830, 266647 in 1840
 		region_state:SC1 = {
 			create_pop = {
+				culture = nahua
+				size = 35000
+			}
+			create_pop = {
+				culture = apache
+				size = 8000
+			}
+			create_pop = {
+				culture = criollo
+				size = 56500
+			}
+			create_pop = {
 				culture = mexican
-				size = 121499
+				size = 140000
 			}
 			create_pop = {
-				culture = oodham
-				size = 27000
+				culture = spanish
+				size = 3000
 			}
 			create_pop = {
-				culture = oodham
-				religion = catholic
-				size = 70004
+				culture = basque
+				size = 2500
+			}
+			create_pop = {
+				culture = galician
+				size = 1000
 			}
 			create_pop = {
 				culture = afro_caribeno
-				size = 6000
+				size = 12000
 			}
 		}
 	}
 	s:STATE_VERACRUZ = { # 242658 in 1830, 259463 in 1840
 		region_state:SC1 = {
 			create_pop = {
+				culture = nahua
+				size = 140000
+			}
+			create_pop = {
+				culture = criollo
+				size = 44000
+			}
+			create_pop = {
 				culture = mexican
-				size = 251061
+				size = 30000
+			}
+			create_pop = {
+				culture = spanish
+				size = 7000
+			}
+			create_pop = {
+				culture = catalan
+				size = 3000
+			}
+			create_pop = {
+				culture = galician
+				size = 2500
+			}
+			create_pop = {
+				culture = basque
+				size = 1500
+			}
+			create_pop = {
+				culture = afro_caribeno
+				size = 35000
 			}
 		}
 	}
 	s:STATE_DURANGO = { # est. total of 156999. 153810 in 1830, 160187 in 1840
 		region_state:SC1 = {
 			create_pop = {
-				culture = mexican
-				size = 136199
+				culture = oodham
+				size = 30000
 			}
 			create_pop = {
-				culture = oodham
-				size = 20000
+				culture = criollo
+				size = 41000
+			}
+			create_pop = {
+				culture = mexican
+				size = 108000
+			}
+			create_pop = {
+				culture = spanish
+				size = 2000
+			}
+			create_pop = {
+				culture = basque
+				size = 3500
+			}
+			create_pop = {
+				culture = galician
+				size = 500
 			}
 			create_pop = {
 				culture = afro_caribeno
-				size = 800
+				size = 3000
 			}
 		}
 	}
 	s:STATE_SINALOA = { # est. total of 134941. 122285 in 1830, 147596 in 1840
 		region_state:SC1 = {
 			create_pop = {
-				culture = mexican
-				size = 113841
+				culture = oodham
+				size = 30000
 			}
 			create_pop = {
-				culture = oodham
-				size = 20000
+				culture = criollo
+				size = 27500
+			}
+			create_pop = {
+				culture = mexican
+				size = 88000
+			}
+			create_pop = {
+				culture = spanish
+				size = 1500
+			}
+			create_pop = {
+				culture = basque
+				size = 1000
 			}
 			create_pop = {
 				culture = afro_caribeno
-				size = 1100
+				size = 3000
+			}
+			create_pop = {
+				culture = filipino
+				size = 2000
+			}
+			create_pop = {
+				culture = yue
+				religion = catholic
+				size = 2000
 			}
 		}
 	}
@@ -2297,20 +2449,40 @@
 	s:STATE_BAJIO = {
 		region_state:SC1 = {
 			create_pop = {
-				culture = mexican
-				size = 594909
+				culture = tarascan
+				size = 190000
 			}
 			create_pop = {
 				culture = nahua
-				size = 266461
+				size = 215000
 			}
 			create_pop = {
-				culture = tarascan
-				size = 85162
+				culture = criollo
+				size = 190000
+			}
+			create_pop = {
+				culture = mexican
+				size = 270000
+			}
+			create_pop = {
+				culture = spanish
+				size = 7000
+			}
+			create_pop = {
+				culture = basque
+				size = 5000
+			}
+			create_pop = {
+				culture = catalan
+				size = 1500
+			}
+			create_pop = {
+				culture = galician
+				size = 1500
 			}
 			create_pop = {
 				culture = afro_caribeno
-				size = 3801
+				size = 20000
 			}
 		}
 	}
@@ -2321,16 +2493,32 @@
 	s:STATE_YUCATAN = {
 		region_state:SC1 = {
 			create_pop = {
-				culture = mexican
-				size = 226764
+				culture = mayan
+				size = 470000
 			}
 			create_pop = {
-				culture = mayan
-				size = 388804
+				culture = criollo
+				size = 75000
+			}
+			create_pop = {
+				culture = mexican
+				size = 90000
+			}
+			create_pop = {
+				culture = spanish
+				size = 3000
+			}
+			create_pop = {
+				culture = catalan
+				size = 1500
+			}
+			create_pop = {
+				culture = galician
+				size = 500
 			}
 			create_pop = {
 				culture = afro_caribeno
-				size = 1400
+				size = 6000
 			}
 		}
 	}
@@ -2341,25 +2529,50 @@
 	s:STATE_MEXICO = {
 		region_state:SC1 = {
 			create_pop = {
-				culture = mexican
-				size = 763486
+				culture = nahua
+				size = 1080000
 			}
 			create_pop = {
 				culture = mixtec
 				religion = catholic
-				size = 39996
+				size = 40000
 			}
 			create_pop = {
-				culture = nahua
-				size = 689604
+				culture = criollo
+				size = 342500
 			}
 			create_pop = {
-				culture = zapotec
-				size = 264004
+				culture = mexican
+				size = 265000
+			}
+			create_pop = {
+				culture = spanish
+				size = 15000
+			}
+			create_pop = {
+				culture = catalan
+				size = 3000
+			}
+			create_pop = {
+				culture = galician
+				size = 2500
+			}
+			create_pop = {
+				culture = basque
+				size = 2000
 			}
 			create_pop = {
 				culture = afro_caribeno
 				size = 54000
+			}
+			create_pop = {
+				culture = filipino
+				size = 1000
+			}
+			create_pop = {
+				culture = yue
+				religion = catholic
+				size = 1000
 			}
 		}
 	}
@@ -2369,48 +2582,83 @@
 	s:STATE_GUERRERO = {
 		region_state:SC1 = {
 			create_pop = {
-				culture = mexican
-				size = 114874
+				culture = nahua
+				size = 80000
 			}
 			create_pop = {
-				culture = zapotec
-				size = 13183
+				culture = mixtec
+				religion = catholic
+				size = 20000
 			}
 			create_pop = {
 				culture = tarascan
-				size = 60846
+				size = 30000
 			}
 			create_pop = {
-				culture = nahua
-				size = 27381
+				culture = criollo
+				size = 17500
+			}
+			create_pop = {
+				culture = mexican
+				size = 48000
+			}
+			create_pop = {
+				culture = spanish
+				size = 2000
+			}
+			create_pop = {
+				culture = galician
+				size = 500
 			}
 			create_pop = {
 				culture = afro_caribeno
-				size = 15036
+				size = 30000
+			}
+			create_pop = {
+				culture = filipino
+				size = 10000
+			}
+			create_pop = {
+				culture = yue
+				religion = catholic
+				size = 5000
 			}
 		}
 	}
 	s:STATE_OAXACA = { # approx 479674. 457504 in 1830, 501844 in 1840.
 		region_state:SC1 = {
 			create_pop = {
-				culture = mexican
-				size = 143903
-			}
-			create_pop = {
 				culture = zapotec
-				size = 40532
+				size = 250000
 			}
 			create_pop = {
-				culture = tarascan
-				size = 187073
+				culture = mixtec
+				religion = catholic
+				size = 100000
 			}
 			create_pop = {
 				culture = nahua
-				size = 84182
+				size = 40000
+			}
+			create_pop = {
+				culture = criollo
+				size = 32500
+			}
+			create_pop = {
+				culture = mexican
+				size = 50000
+			}
+			create_pop = {
+				culture = spanish
+				size = 2000
+			}
+			create_pop = {
+				culture = galician
+				size = 500
 			}
 			create_pop = {
 				culture = afro_caribeno
-				size = 23984
+				size = 30000
 			}
 		}
 	}
@@ -2422,17 +2670,45 @@
 	s:STATE_JALISCO = {
 		region_state:SC1 = {
 			create_pop = {
+				culture = nahua
+				size = 380000
+			}
+			create_pop = {
+				culture = criollo
+				size = 295500
+			}
+			create_pop = {
 				culture = mexican
-				size = 1011710
+				size = 515000
 			}
 			create_pop = {
-				culture = oodham
+				culture = spanish
+				size = 9000
+			}
+			create_pop = {
+				culture = basque
+				size = 3000
+			}
+			create_pop = {
+				culture = catalan
+				size = 2000
+			}
+			create_pop = {
+				culture = galician
+				size = 1500
+			}
+			create_pop = {
+				culture = afro_caribeno
+				size = 20000
+			}
+			create_pop = {
+				culture = filipino
+				size = 6000
+			}
+			create_pop = {
+				culture = yue
 				religion = catholic
-				size = 152078
-			}
-			create_pop = {
-				culture = oodham
-				size = 26373
+				size = 4000
 			}
 		}
 	}
@@ -2442,12 +2718,32 @@
 	s:STATE_ZACATECAS = {
 		region_state:SC1 = {
 			create_pop = {
-				culture = mexican
-				size = 137347
+				culture = nahua
+				size = 120000
 			}
 			create_pop = {
-				culture = nahua
-				size = 175961
+				culture = criollo
+				size = 81000
+			}
+			create_pop = {
+				culture = mexican
+				size = 140000
+			}
+			create_pop = {
+				culture = spanish
+				size = 4000
+			}
+			create_pop = {
+				culture = basque
+				size = 6000
+			}
+			create_pop = {
+				culture = galician
+				size = 1000
+			}
+			create_pop = {
+				culture = afro_caribeno
+				size = 8000
 			}
 		}
 	}
@@ -2472,16 +2768,24 @@
 	s:STATE_BAJA_CALIFORNIA = {
 		region_state:SC1 = {
 			create_pop = {
-				culture = mexican
-				size = 8264
+				culture = hokan
+				size = 12000
 			}
 			create_pop = {
-				culture = oodham
-				size = 13300
+				culture = criollo
+				size = 2000
+			}
+			create_pop = {
+				culture = mexican
+				size = 8500
+			}
+			create_pop = {
+				culture = spanish
+				size = 300
 			}
 			create_pop = {
 				culture = afro_caribeno
-				size = 1300
+				size = 1200
 			}
 		}
 	}
