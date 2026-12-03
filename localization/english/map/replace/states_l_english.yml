@@ -25,4 +25,7 @@
  region_great_lakes:0 "$STATE_GREAT_LAKES$"
  STATE_NORTHERN_CALIFORNIA:0 "Northern California"
  STATE_SOUTHERN_CALIFORNIA:0 "Southern California"
- STATE_WASHOE:0 "Washoe"
+ STATE_RIO_COLORADO:0 "Río Colorado"
+ STATE_DINE:0 "Diné Bikéyah"
+ STATE_APACHERIA:0 "Gran Apachería"
+ STATE_ARIZONA:0 "Pimería Alta"

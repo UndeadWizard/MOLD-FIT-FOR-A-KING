@@ -307,21 +307,16 @@ STATES = {
 		create_state = {
 			country = c:ARP
 			owned_provinces = {
-				x1BE078 xC5CFEF x1DAD86 x25C53C x26A01D xBBFA06 x8C51FE xD07052 x0B9901 x4B60B0 x820130 x52080F xE86EE3 x348ACD x32230C x8C7A20 xA69111 xEB212F x017E79 x7854CE xAB4C21 x307992 xA90729 x812CF7 x719099
-                x704257 x61CB37
+				x1BE078 xC5CFEF x1DAD86 x25C53C x26A01D xBBFA06 x8C51FE xD07052 x0B9901 x4B60B0 x820130 x52080F
+				xE86EE3 x348ACD x32230C x8C7A20 xA69111 xEB212F x017E79 x7854CE xAB4C21 x307992 xA90729 x812CF7
+				x719099 x704257 x61CB37
 			}
 		}
 		create_state = {
 			country = c:UTE
 			owned_provinces = {
-				x724089 x125FB0 x63F85D x86F203 x50C000 x72823F xDE4C96 x52EB7C x15CB9B x5AE64F x34EDA2 x4E209F xC8FA49 xEBAEAA x22BFC4 x669059 x07E17F xF642DA x31580F
-				xB1E3F4 xD0C000 x150652 xD5F00A
-			}
-		}
-		create_state = {
-			country = c:NVJ
-			owned_provinces = {
-				xBF0C47 x4F6919 xF2C402
+				x724089 x125FB0 x63F85D x86F203 x50C000 x72823F xDE4C96 x52EB7C x15CB9B x5AE64F x34EDA2 x4E209F
+				xC8FA49 xEBAEAA x22BFC4 x669059 x07E17F xF642DA x31580F xB1E3F4 xD0C000 x150652 xD5F00A
 			}
 		}
 		create_state = {
@@ -1822,26 +1817,19 @@ STATES = {
 			owned_provinces = {
 				x2FD5DD x1B31B7 x900E30 x911882 xC6C267 xDCBAE1 xD29C90 x8F17E5 xAB6EDB x8C162F x093F42 x1A5AE7
 				xD08000 x48A4E7 x52AD57 xBF471B xC28CA0 x1BDEB7 xBB6368 x44CC50 x1A06C1 x2392B7 x8755F3 x022AE2
-				xD331E1 x949C3F xC96399 x39AEE1 x8737CC
+				xD331E1 x949C3F xC96399 x39AEE1 x8737CC x9A8A72 x9FBBA9 xBB07D6
 			}
 			state_type = unincorporated
 		}
 		create_state = {
 			country = c:APC
 			owned_provinces = {
-				x104080 xC98675 x90C000 x5BB5D7 xE8DCD0 x078B25 x77EF15 xA8531A xCAFA82 xF88E91 xA13A4D xE857ED x585CA2 xE5287A
-				x67A8BE
-			}
-		}
-		create_state = {
-			country = c:YUM
-			owned_provinces = {
-				xF38C8A x3B1B46
+				xA8531A x67A8BE
 			}
 		}
 		add_claim = c:SC1
 
-		add_homeland = cu:navajo
+		add_homeland = cu:oodham
 		add_homeland = cu:apache
 		add_homeland = cu:pueblo
 	}
@@ -1849,8 +1837,8 @@ STATES = {
 		create_state = {
 			country = c:SC1
 			owned_provinces = {
-				xDF1965 x3385DD x1B611D x0B1E97 x23E585 x00E2A7 xB6EC9A xA84AFD xA156C7 x940839 x851687 x3CC82C
-				x0DAC3E x46C455 x67B298 x79844B x90EA7D x5DA018 xB0BB90 x99C48C xB636E0 xD3611A x0E8A94 x8C6FA5
+				xDF1965 x3385DD x1B611D x0B1E97 x23E585 x00E2A7
+				x67B298 x79844B xB0BB90 x99C48C xB636E0 xD3611A x0E8A94 x8C6FA5
 				xA858F4 xCAEC7A xAE76ED x8A526A xFD2B9D xD78928 xDBA81D x5967A1 x5E769A x50DED9 x504080 xC32AF4
 				xE9C718 x0957D1 x7EA360 xC50565 x4BBEE7 xF59F44 x3CD2D7 x59E5C4 x7D2451 x7C809B x38BB61 xAE2568
 				xEED52D
@@ -1858,24 +1846,11 @@ STATES = {
 			state_type = unincorporated
 		}
 		create_state = {
-			country = c:NVJ
-			owned_provinces = {
-				x808AB5 x17E6C3 xBD8033 x2DF849 x168663 xEF029F x9C0FED xAA2075
-			}
-		}
-		create_state = {
 			country = c:COM
 			owned_provinces = {
 				xC03297 x256AEE x810C1A x74C317 x9660D3 xE27DFB x40B080 x418B71 x92D597 x2EE19C xB7D6F2 xF9F60A
 			}
 		}
-		create_state = {
-			country = c:APC
-			owned_provinces = {
-				x37B6CF x4025EE x84CE0F xFB0FA8 x650434 x53F9F0 x9C15D3 x17660E xB566BA xC03080
-			}
-		}
-
 		add_homeland = cu:navajo
 		add_homeland = cu:mexican
 		add_homeland = cu:pueblo
@@ -1938,31 +1913,25 @@ STATES = {
 	s:STATE_SOUTHERN_CALIFORNIA = {
 		create_state = {
 			country = c:SC1
-			owned_provinces = { x0898A3 x0E8D26 x2A2B04 x2D1B0B x2F8F36 x3117AA x4160C1 x4AB8EE x4C2D30 x508000 x76A57D x8A35D2 x8CC57E x8F1372 x908080 xA45ACA xC2E1AA xCD0B47 xD00000 xEBF5A0 xFD4509 }
-		}
-		create_state = {
-			country = c:SPI
-			owned_provinces = { x5EAA35 xF49BCD }
+			owned_provinces = {
+				x0898A3 x0E8D26 x2A2B04 x2D1B0B x2F8F36 x3117AA x4160C1 x4AB8EE x4C2D30 x508000 x76A57D x8A35D2
+				x8CC57E x8F1372 x908080 xA45ACA xC2E1AA xCD0B47 xD00000 xEBF5A0 xFD4509
+			}
 		}
 		create_state = {
 			country = c:SRO
-			owned_provinces = { x032BE2 x25842F x2B1204 x5625EF x6CCFDB x6E6D40 x7BCC6D x864B45 x914E48 x995E0F xB21AB9 xB881EE xC5390E xCA5813 xCC07D4 xD507FA xF16E88 }
+			owned_provinces = {
+				x032BE2 x25842F x2B1204 x5625EF x6CCFDB x6E6D40 x7BCC6D x864B45 x914E48 x995E0F xB21AB9 xB881EE
+				xC5390E xCA5813 xCC07D4 xD507FA xF16E88
+			}
 		}
-
 		add_homeland = cu:hokan
 		add_homeland = cu:californio
 		add_homeland = cu:paiute
 		add_claim = c:SC1
 	}
 
-	s:STATE_WASHOE = {
-		create_state = {
-			country = c:SPI
-			owned_provinces = {
-				x1741A2 x7DE699 x8B17C5 xB8C75E xCCDB4C xE076DB x374A87 xAF4B58 x005C93 xCC1818 xA4D6D1 x80FCE4
-				x10C000 x832FF7
-			}
-		}
+	s:STATE_NEVADA = {
 		create_state = {
 			country = c:NPI
 			owned_provinces = {
@@ -1979,7 +1948,6 @@ STATES = {
 				x227FEB x163861 x4736B3 x1B4789 x68B95E xAEE311 xEC5DC5 x2D6DBC x25439E x7F60DB xB2CC01
 			}
 		}
-
 		add_homeland = cu:paiute
 		add_claim = c:SC1
 	}
@@ -1987,10 +1955,11 @@ STATES = {
 		create_state = {
 			country = c:SC1
 			owned_provinces = {
-				x01D099 x03709A x0A3CB6 x0E6844 x0F641B x12D3FB x14EE17 x1A4988 x27B5D7 x2DAABF x421F6A x4271A2 x5238CD x54B1CE x575437 x60D0C0 x6DA277 x7036C3 x7D0279 x81A80B x8646F0 x8BD05C x9A8A72 x9FBBA9 xA2A7AB xAF76BB xBB07D6 xC699E3 xCC0672 xDF50C0 xE51C65 xE8078D xE9BBD3 xF03A69
+				x01D099 x03709A x0A3CB6 x0E6844 x0F641B x12D3FB x14EE17 x1A4988 x27B5D7 x2DAABF x421F6A x4271A2
+				x5238CD x54B1CE x575437 x60D0C0 x6DA277 x7036C3 x7D0279 x81A80B x8646F0 x8BD05C xA2A7AB xAF76BB
+				xC699E3 xCC0672 xDF50C0 xE51C65 xE8078D xE9BBD3 xF03A69
 			}
 		}
-
 		add_homeland = cu:mexican
 		add_homeland = cu:oodham
 	}
@@ -2858,23 +2827,11 @@ STATES = {
 
 	s:STATE_UTAH = {
 		create_state = {
-			country = c:SPI
-			owned_provinces = {
-				xF10601 xEC4FF4 xA3BC1C xCBA4C1 xA54D29 xB3AE0B x567651
-			}
-		}
-		create_state = {
 			country = c:UTE
 			owned_provinces = {
 				x9271BC x904000 xF441CF x3E927D x2C62ED x53E828 x1AFAE8 xB6B187 x9FC5C3 x24D112 xC71490 x75E9AD
 				xD13E4A x9B34F6 xAF38BD x54A0C5 x901FD6 x9BA0EB x4D739A x8E2C1A xFC38F6 xADCDE9 x174B8E x13DF28
 				xB33EEF x9E50CC xC2D850 xBC1C92 xE49638 xAB025B x044448 xA7E6DC xD52E98
-			}
-		}
-		create_state = {
-			country = c:NVJ
-			owned_provinces = {
-				xD08080 xA73DE5 x38A656
 			}
 		}
 		create_state = {
@@ -2889,35 +2846,73 @@ STATES = {
 		add_homeland = cu:paiute
 	}
 
-	s:STATE_NEVADA = {
+	s:STATE_RIO_COLORADO = {
 		create_state = {
 			country = c:YUM
 			owned_provinces = {
-				x40437B x428B93 x4FDFA6 x6685A7 x8C8183 xF31ACC
-			}
-		}
-		create_state = {
-			country = c:APC
-			owned_provinces = {
-				x2F5740 xF9F480
-			}
-		}
-		create_state = {
-			country = c:NVJ
-			owned_provinces = {
-				x0340EA x177225 x2838B0 x34B00A x557C77 x6F049A x7629AB x780DE4 x894997 xABB8E6 xB03D4F xB3DEA9
-				xC94B0F xCE729F xF259D7 xFDBD34
+				xF38C8A x3B1B46 x40437B x428B93 x4FDFA6 x6685A7 x8C8183 xF31ACC
 			}
 		}
 		create_state = {
 			country = c:SPI
 			owned_provinces = {
-				x1546DA x2E93C4 x4DA90F x5B065E xA615B6 xA721D9 xC79CD0
+				xF10601 xEC4FF4 xA3BC1C xCBA4C1 xA54D29 xB3AE0B x567651 x1546DA x2E93C4 x4DA90F x5B065E xA615B6
+				xA721D9 xC79CD0 x1741A2 x7DE699 x8B17C5 xB8C75E xCCDB4C xE076DB x374A87 xAF4B58 x005C93 xCC1818
+				xA4D6D1 x80FCE4 x10C000 x832FF7 x5EAA35 xF49BCD
 			}
 		}
-
+		add_homeland = cu:hokan
 		add_homeland = cu:paiute
 		add_claim = c:SC1
+	}
+	s:STATE_DINE = {
+		create_state = {
+			country = c:SC1
+			owned_provinces = {
+				x0DAC3E
+				xA84AFD
+				x3CC82C
+				xA156C7
+			}
+			state_type = unincorporated
+		}
+		create_state = {
+			country = c:NVJ
+			owned_provinces = {
+				x808AB5 x17E6C3 xBD8033 x2DF849 x168663 xEF029F x9C0FED xAA2075 xBF0C47 x4F6919 xF2C402 xD08080
+				xA73DE5 x38A656 x0340EA x177225 x2838B0 x34B00A x557C77 x6F049A x7629AB x780DE4 x894997 xABB8E6
+				xB03D4F xB3DEA9 xC94B0F xCE729F xF259D7 xFDBD34
+			}
+		}
+		add_claim = c:SC1
+
+		add_homeland = cu:navajo
+	}
+	s:STATE_APACHERIA = {
+		create_state = {
+			country = c:SC1
+			owned_provinces = {
+				x851687
+				x90EA7D
+				x5DA018
+				x940839
+				xB6EC9A
+				x46C455
+			}
+			state_type = unincorporated
+		}
+		create_state = {
+			country = c:APC
+			owned_provinces = {
+				x104080 xC98675 x90C000 x5BB5D7 xE8DCD0 x078B25 x77EF15 xCAFA82 xF88E91 xA13A4D xE857ED x585CA2
+				xE5287A x37B6CF x4025EE x84CE0F xFB0FA8 x650434 x53F9F0 x9C15D3 x17660E x2F5740 xF9F480
+				xB566BA
+				xC03080
+			}
+		}
+		add_claim = c:SC1
+
+		add_homeland = cu:apache
 	}
 	s:STATE_SOUTH_CAROLINA = {
 		create_state = {

@@ -257,7 +257,7 @@ NVJ = {
 	tier = principality
 
 	cultures = { navajo }
-	capital = STATE_ARIZONA
+	capital = STATE_DINE
 }
 
 TIS = {
@@ -312,7 +312,7 @@ NPI = { #North Paiute
 	
 	tier = principality
 	
-	capital = STATE_WASHOE	
+	capital = STATE_NEVADA	
 	cultures = { paiute }
 }
 
@@ -323,7 +323,7 @@ SPI = { #South Paiute
 	
 	tier = principality
 	
-	capital = STATE_SOUTHERN_CALIFORNIA	
+	capital = STATE_RIO_COLORADO	
 	cultures = { paiute }
 }
 
@@ -334,7 +334,7 @@ SHO = {
 	
 	tier = principality
 	
-	capital = STATE_WASHOE	
+	capital = STATE_NEVADA	
 	cultures = { paiute }
 }
 
@@ -389,7 +389,7 @@ YUM = { # Yuman
 	
 	tier = principality
 
-	capital = STATE_UTAH	
+	capital = STATE_RIO_COLORADO	
 	cultures = { hokan }
 }
 

@@ -17,9 +17,11 @@
 			owns_entire_state_region_uncontested = STATE_CALIFORNIA
 			owns_entire_state_region_uncontested = STATE_NORTHERN_CALIFORNIA
 			owns_entire_state_region_uncontested = STATE_SOUTHERN_CALIFORNIA
-			owns_entire_state_region_uncontested = STATE_WASHOE
-			owns_entire_state_region_uncontested = STATE_UTAH
 			owns_entire_state_region_uncontested = STATE_NEVADA
+			owns_entire_state_region_uncontested = STATE_UTAH
+			owns_entire_state_region_uncontested = STATE_RIO_COLORADO
+			owns_entire_state_region_uncontested = STATE_DINE
+			owns_entire_state_region_uncontested = STATE_APACHERIA
 			owns_entire_state_region_uncontested = STATE_ARIZONA
 			owns_entire_state_region_uncontested = STATE_NEW_MEXICO
 			owns_entire_state_region_uncontested = STATE_TEXAS

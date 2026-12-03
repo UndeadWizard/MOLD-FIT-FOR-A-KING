@@ -30,10 +30,12 @@
 				owns_entire_state_region = STATE_CALIFORNIA
 				owns_entire_state_region = STATE_NORTHERN_CALIFORNIA
 				owns_entire_state_region = STATE_SOUTHERN_CALIFORNIA
-				owns_entire_state_region = STATE_WASHOE
+				owns_entire_state_region = STATE_NEVADA
 				owns_entire_state_region = STATE_BAJA_CALIFORNIA
 				owns_entire_state_region = STATE_UTAH
-				owns_entire_state_region = STATE_NEVADA
+				owns_entire_state_region = STATE_RIO_COLORADO
+				owns_entire_state_region = STATE_DINE
+				owns_entire_state_region = STATE_APACHERIA
 				owns_entire_state_region = STATE_ARIZONA
 				owns_entire_state_region = STATE_NEW_MEXICO
 				owns_entire_state_region = STATE_TEXAS
@@ -121,7 +123,7 @@
 				add_claim = ROOT
 			}
 		}
-		s:STATE_WASHOE = {
+		s:STATE_NEVADA = {
 			if = {
 				limit = {
 					any_scope_state = {
@@ -157,7 +159,31 @@
 				add_claim = ROOT
 			}
 		}
-		s:STATE_NEVADA = {
+		s:STATE_RIO_COLORADO = {
+			if = {
+				limit = {
+					any_scope_state = {
+						NOT = {
+							owner = ROOT
+						}
+					}
+				}
+				add_claim = ROOT
+			}
+		}
+		s:STATE_DINE = {
+			if = {
+				limit = {
+					any_scope_state = {
+						NOT = {
+							owner = ROOT
+						}
+					}
+				}
+				add_claim = ROOT
+			}
+		}
+		s:STATE_APACHERIA = {
 			if = {
 				limit = {
 					any_scope_state = {

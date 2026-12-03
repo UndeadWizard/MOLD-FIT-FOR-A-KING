@@ -270,10 +270,10 @@ REPLACE:assign_state_name_region_pacific_coast = { # region_pacific_coast
     else_if = {
         limit = {
             state_region = {
-                s:STATE_WASHOE ?= this
+                s:STATE_NEVADA ?= this
             }
         }
-        STATE_WASHOE_state_name_assign = yes
+        STATE_NEVADA_state_name_assign = yes
     }
 }
 
@@ -388,7 +388,7 @@ STATE_SOUTHERN_CALIFORNIA_state_name_assign = {
     }
 }
 
-STATE_WASHOE_state_name_assign = {
+STATE_NEVADA_state_name_assign = {
     if = {
         limit = {
             owner = {
@@ -399,21 +399,21 @@ STATE_WASHOE_state_name_assign = {
         }
         set_hub_name = {
             type = city
-            name = HUB_NAME_STATE_WASHOE_city_spa
+            name = HUB_NAME_STATE_NEVADA_city_spa
         }
         set_hub_name = {
             type = farm
-            name = HUB_NAME_STATE_WASHOE_farm_spa
+            name = HUB_NAME_STATE_NEVADA_farm_spa
         }
         set_hub_name = {
             type = wood
-            name = HUB_NAME_STATE_WASHOE_wood_spa
+            name = HUB_NAME_STATE_NEVADA_wood_spa
         }
         set_hub_name = {
             type = mine
-            name = HUB_NAME_STATE_WASHOE_mine_spa
+            name = HUB_NAME_STATE_NEVADA_mine_spa
         }
-        set_state_name = STATE_WASHOE_spa
+        set_state_name = STATE_NEVADA_spa
     }
     else = { # switch back to defaults
         reset_state_name = yes

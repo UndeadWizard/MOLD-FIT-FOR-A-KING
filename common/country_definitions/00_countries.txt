@@ -3290,7 +3290,7 @@ APC = { # Apacheria
 
 	tier = principality
 
-	capital = STATE_NEW_MEXICO
+	capital = STATE_APACHERIA
 }
 
 BLF = { # Niitsitapi / Blackfoot Confederacy

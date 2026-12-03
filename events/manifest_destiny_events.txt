@@ -34,7 +34,7 @@ manifest_destiny.1 = {
 		s:STATE_SOUTHERN_CALIFORNIA = {
 			add_homeland = cu:yankee
 		}
-		s:STATE_WASHOE = {
+		s:STATE_NEVADA = {
 			add_homeland = cu:yankee
 		}
 		s:STATE_BAJA_CALIFORNIA = {
@@ -43,7 +43,13 @@ manifest_destiny.1 = {
 		s:STATE_UTAH = {
 			add_homeland = cu:yankee
 		}
-		s:STATE_NEVADA = {
+		s:STATE_RIO_COLORADO = {
+			add_homeland = cu:yankee
+		}
+		s:STATE_DINE = {
+			add_homeland = cu:yankee
+		}
+		s:STATE_APACHERIA = {
 			add_homeland = cu:yankee
 		}
 		s:STATE_LOUISIANA = {

@@ -353,12 +353,6 @@
 				size = 800
 			}
 		}
-		region_state:NVJ = {
-			create_pop = {
-				culture = navajo
-				size = 11212
-			}
-		}
 		region_state:UTE = {
 			create_pop = {
 				culture = paiute
@@ -1350,16 +1344,6 @@
 		}
 	}
 	s:STATE_UTAH = {
-		region_state:NVJ = {
-			create_pop = {
-				culture = paiute
-				size = 715
-			}
-			create_pop = {
-				culture = navajo
-				size = 4174
-			}
-		}
 		region_state:UTE = {
 			create_pop = {
 				culture = paiute
@@ -1370,12 +1354,6 @@
 				size = 4141
 			}
 		}
-		region_state:SPI = {
-			create_pop = {
-				culture = paiute
-				size = 5785
-			}
-		}
 		region_state:SHO = {
 			create_pop = {
 				culture = paiute
@@ -1383,37 +1361,61 @@
 			}
 		}
 	}
-	s:STATE_NEVADA = {
-		region_state:SPI = {
-			create_pop = {
-				culture = paiute
-				size = 3085
-			}
-			create_pop = {
-				culture = paiute
-				size = 2700
-			}
-		}
-		region_state:NVJ = {
-			create_pop = {
-				culture = paiute
-				size = 3816
-			}
-			create_pop = {
-				culture = navajo
-				size = 22262
-			}
-		}
-		region_state:APC = {
-			create_pop = {
-				culture = apache
-				size = 531
-			}
-		}
+	s:STATE_RIO_COLORADO = {
 		region_state:YUM = {
 			create_pop = {
 				culture = hokan
-				size = 8985
+				size = 12197
+			}
+		}
+		region_state:SPI = {
+			create_pop = {
+				culture = paiute
+				size = 24382
+			}
+		}
+	}
+	s:STATE_DINE = {
+		region_state:NVJ = {
+			create_pop = {
+				culture = navajo
+				size = 43648
+			}
+			create_pop = {
+				culture = paiute
+				size = 6531
+			}
+		}
+		region_state:SC1 = {
+			create_pop = {
+				culture = mexican
+				size = 2269
+			}
+			create_pop = {
+				culture = pueblo
+				size = 1469
+			}
+		}
+	}
+	s:STATE_APACHERIA = {
+		region_state:APC = {
+			create_pop = {
+				culture = apache
+				size = 21064
+			}
+			create_pop = {
+				culture = pueblo
+				size = 1733
+			}
+		}
+		region_state:SC1 = {
+			create_pop = {
+				culture = mexican
+				size = 3404
+			}
+			create_pop = {
+				culture = pueblo
+				size = 2204
 			}
 		}
 	}
@@ -2041,31 +2043,25 @@
 		region_state:SC1 = {
 			create_pop = {
 				culture = oodham
-				size = 4000
+				size = 7850
 			}
 			create_pop = {
 				culture = mexican
-				size = 1004
+				size = 7100
 			}
 			create_pop = {
 				culture = pueblo
 				size = 3000
 			}
 		}
-		region_state:YUM = {
-			create_pop = {
-				culture = hokan
-				size = 3212
-			}
-		}
 		region_state:APC = {
 			create_pop = {
 				culture = apache
-				size = 11000
+				size = 1467
 			}
 			create_pop = {
 				culture = pueblo
-				size = 2000
+				size = 267
 			}
 		}
 	}
@@ -2073,33 +2069,17 @@
 		region_state:SC1 = {
 			create_pop = {
 				culture = mexican
-				size = 27796
+				size = 22123
 			}
 			create_pop = {
 				culture = pueblo
-				size = 18000
-			}
-		}
-		region_state:NVJ = {
-			create_pop = {
-				culture = navajo
-				size = 6000
-			}
-			create_pop = {
-				culture = paiute
-				size = 2000
+				size = 14327
 			}
 		}
 		region_state:COM = {
 			create_pop = {
 				culture = siouan
 				size = 3000
-			}
-		}
-		region_state:APC = {
-			create_pop = {
-				culture = apache
-				size = 11000
 			}
 		}
 	}
@@ -2198,38 +2178,18 @@
 				size = 25105
 			}
 		}
-		region_state:SPI = {
-			create_pop = {
-				culture = paiute
-				size = 1241
-			}
-		}
 	}
-	s:STATE_WASHOE = {
+	s:STATE_NEVADA = {
 		region_state:NPI = {
 			create_pop = {
 				culture = paiute
-				size = 29846
-			}
-			create_pop = {
-				culture = paiute
-				size = 8482
+				size = 38328
 			}
 		}
 		region_state:SHO = {
 			create_pop = {
 				culture = paiute
-				size = 19279
-			}
-			create_pop = {
-				culture = paiute
-				size = 2892
-			}
-		}
-		region_state:SPI = {
-			create_pop = {
-				culture = paiute
-				size = 11571
+				size = 22171
 			}
 		}
 	}
@@ -2239,11 +2199,11 @@
 		region_state:SC1 = {
 			create_pop = {
 				culture = mexican
-				size = 69087
+				size = 62991
 			}
 			create_pop = {
 				culture = oodham
-				size = 43637
+				size = 39787
 			}
 		}
 	}
