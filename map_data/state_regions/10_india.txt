@@ -178,6 +178,10 @@ STATE_GUJARAT = {
     naval_exit_id = 3048
     min_cold_effect = 0.00
     max_cold_effect = 0.02
+    resource = {
+        type = "building_saika_mine"
+        undiscovered_amount = 3
+    }
 }
 
 STATE_BUNDELKHAND = {
@@ -266,6 +270,10 @@ STATE_PUNJAB = {
     }
     min_cold_effect = 0.00
     max_cold_effect = 0.10
+    resource = {
+        type = "building_saika_mine"
+        undiscovered_amount = 2
+    }
 }
 
 STATE_HILL_PUNJAB = {
@@ -329,6 +337,11 @@ STATE_SINDH = {
     naval_exit_id = 3048
     min_cold_effect = 0.00
     max_cold_effect = 0.05
+    resource = {
+        type = "building_saika_mine"
+        undiscovered_amount = 4
+        discovered_amount = 2
+    }
 }
 
 STATE_RAJPUTANA = {
@@ -351,6 +364,11 @@ STATE_RAJPUTANA = {
     }
     min_cold_effect = 0.00
     max_cold_effect = 0.06
+    resource = {
+        type = "building_saika_mine"
+        undiscovered_amount = 6
+        discovered_amount = 2
+    }
 }
 
 STATE_CEYLON = {

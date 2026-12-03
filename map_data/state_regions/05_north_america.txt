@@ -234,6 +234,10 @@ STATE_COLORADO = {
     }
     min_cold_effect = 0.06
     max_cold_effect = 0.62
+    resource = {
+        type = "building_saika_mine"
+        undiscovered_amount = 2
+    }
 }
 
 STATE_WYOMING = {
@@ -308,6 +312,10 @@ STATE_COMANCHE = {
     resource = {
         type = "building_oil_rig"
         undiscovered_amount = 60
+    }
+    resource = {
+        type = "building_saika_mine"
+        undiscovered_amount = 2
     }
 }
 
@@ -1066,6 +1074,10 @@ STATE_UTAH = {
     }
     min_cold_effect = 0.02
     max_cold_effect = 0.45
+    resource = {
+        type = "building_saika_mine"
+        undiscovered_amount = 4
+    }
 }
 
 STATE_NEVADA = {
@@ -1084,6 +1096,10 @@ STATE_NEVADA = {
     }
     min_cold_effect = 0.00
     max_cold_effect = 0.25
+    resource = {
+        type = "building_saika_mine"
+        undiscovered_amount = 6
+    }
 }
 
 STATE_SOUTH_CAROLINA = {
@@ -1486,6 +1502,10 @@ STATE_TEXAS = {
     naval_exit_id = 3060
     min_cold_effect = 0.00
     max_cold_effect = 0.11
+    resource = {
+        type = "building_saika_mine"
+        undiscovered_amount = 2
+    }
 }
 
 STATE_GALVESTON = {
@@ -1535,6 +1555,10 @@ STATE_ARIZONA = {
     }
     min_cold_effect = 0.00
     max_cold_effect = 0.15
+    resource = {
+        type = "building_saika_mine"
+        undiscovered_amount = 6
+    }
 }
 
 STATE_NEW_MEXICO = {
@@ -1555,6 +1579,10 @@ STATE_NEW_MEXICO = {
     }
     min_cold_effect = 0.00
     max_cold_effect = 0.15
+    resource = {
+        type = "building_saika_mine"
+        undiscovered_amount = 4
+    }
 }
 
 STATE_CALIFORNIA = {
@@ -1641,6 +1669,10 @@ STATE_SOUTHERN_CALIFORNIA = {
     naval_exit_id = 3153
     min_cold_effect = 0.00
     max_cold_effect = 0.10
+    resource = {
+        type = "building_saika_mine"
+        undiscovered_amount = 4
+    }
 }
 
 STATE_WASHOE = {
@@ -1666,6 +1698,10 @@ STATE_WASHOE = {
     }
     min_cold_effect = 0.00
     max_cold_effect = 0.25
+    resource = {
+        type = "building_saika_mine"
+        undiscovered_amount = 3
+    }
 }
 STATE_SONORA = {
     id = 327
@@ -1693,6 +1729,10 @@ STATE_SONORA = {
     naval_exit_id = 3153
     min_cold_effect = 0.00
     max_cold_effect = 0.08
+    resource = {
+        type = "building_saika_mine"
+        undiscovered_amount = 5
+    }
 }
 
 STATE_CHIHUAHUA = {
@@ -1712,6 +1752,11 @@ STATE_CHIHUAHUA = {
     }
     min_cold_effect = 0.00
     max_cold_effect = 0.07
+    resource = {
+        type = "building_saika_mine"
+        undiscovered_amount = 5
+        discovered_amount = 1
+    }
 }
 
 STATE_RIO_GRANDE = {
@@ -1737,6 +1782,10 @@ STATE_RIO_GRANDE = {
     naval_exit_id = 3060
     min_cold_effect = 0.00
     max_cold_effect = 0.05
+    resource = {
+        type = "building_saika_mine"
+        undiscovered_amount = 2
+    }
 }
 
 STATE_DURANGO = {
@@ -1758,6 +1807,10 @@ STATE_DURANGO = {
     }
     min_cold_effect = 0.00
     max_cold_effect = 0.04
+    resource = {
+        type = "building_saika_mine"
+        undiscovered_amount = 2
+    }
 }
 
 STATE_SINALOA = {
@@ -1984,6 +2037,10 @@ STATE_ZACATECAS = {
     }
     min_cold_effect = 0.00
     max_cold_effect = 0.03
+    resource = {
+        type = "building_saika_mine"
+        undiscovered_amount = 2
+    }
 }
 
 STATE_CHIAPAS = {
@@ -2033,4 +2090,8 @@ STATE_BAJA_CALIFORNIA = {
     naval_exit_id = 3153
     min_cold_effect = 0.00
     max_cold_effect = 0.06
+    resource = {
+        type = "building_saika_mine"
+        undiscovered_amount = 3
+    }
 }

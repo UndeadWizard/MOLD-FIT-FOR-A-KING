@@ -3191,6 +3191,17 @@
 				reserves=1
 				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated"  }
 			}
+			create_building={
+				building="building_saika_mine"
+				add_ownership={
+					country={
+						country="c:SC1"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_picks_and_shovels_building_saika_mine" }
+			}
 		}
 	}
 	s:STATE_RIO_GRANDE={

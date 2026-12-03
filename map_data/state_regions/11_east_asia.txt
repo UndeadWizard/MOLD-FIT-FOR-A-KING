@@ -34,6 +34,11 @@ STATE_TIANSHAN = {
     arable_resources = { "building_wheat_farm" "building_livestock_ranch" "building_cotton_plantation" }
     min_cold_effect = 0.20
     max_cold_effect = 0.78
+    resource = {
+        type = "building_saika_mine"
+        undiscovered_amount = 8
+        discovered_amount = 2
+    }
 }
 
 STATE_SICHUAN = {
@@ -139,6 +144,10 @@ STATE_ALXA = {
     }
     min_cold_effect = 0.05
     max_cold_effect = 0.40
+    resource = {
+        type = "building_saika_mine"
+        undiscovered_amount = 6
+    }
 }
 
 STATE_HINGGAN = {
@@ -367,6 +376,10 @@ STATE_NINGXIA = {
     }
     min_cold_effect = 0.02
     max_cold_effect = 0.24
+    resource = {
+        type = "building_saika_mine"
+        undiscovered_amount = 2
+    }
 }
 
 STATE_GANSU = {
@@ -384,6 +397,10 @@ STATE_GANSU = {
     }
     min_cold_effect = 0.02
     max_cold_effect = 0.31
+    resource = {
+        type = "building_saika_mine"
+        undiscovered_amount = 3
+    }
 }
 
 STATE_XIAN = {
@@ -427,6 +444,10 @@ STATE_QINGHAI = {
     }
     min_cold_effect = 0.25
     max_cold_effect = 0.80
+    resource = {
+        type = "building_saika_mine"
+        undiscovered_amount = 5
+    }
 }
 
 STATE_CHONGQING = {
@@ -804,6 +825,10 @@ STATE_ULIASTAI = {
     }
     min_cold_effect = 0.05
     max_cold_effect = 0.57
+    resource = {
+        type = "building_saika_mine"
+        undiscovered_amount = 4
+    }
 }
 
 STATE_URGA = {
@@ -824,6 +849,10 @@ STATE_URGA = {
     }
     min_cold_effect = 0.05
     max_cold_effect = 0.55
+    resource = {
+        type = "building_saika_mine"
+        undiscovered_amount = 5
+    }
 }
 
 STATE_CAMBODIA = {
