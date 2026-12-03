@@ -80,7 +80,7 @@ STATE_GREATER_POLAND = {
     resource = {
         type = "building_vatmoss_hotbed"
         undiscovered_amount = 2
-        discovered_amount = 3
+        discovered_amount = 4
     }
     min_cold_effect = 0.02
     max_cold_effect = 0.58
@@ -125,8 +125,8 @@ STATE_WEST_PRUSSIA = {
     }
     resource = {
         type = "building_vatmoss_hotbed"
-        undiscovered_amount = 2
-        discovered_amount = 4
+        undiscovered_amount = 3
+        discovered_amount = 5
     }
     naval_exit_id = 3074
     min_cold_effect = 0.02
@@ -150,8 +150,8 @@ STATE_EAST_PRUSSIA = {
     }
     resource = {
         type = "building_vatmoss_hotbed"
-        undiscovered_amount = 3
-        discovered_amount = 6
+        undiscovered_amount = 4
+        discovered_amount = 8
     }
     naval_exit_id = 3074
     min_cold_effect = 0.02
@@ -171,6 +171,11 @@ STATE_POSEN = {
     capped_resources = {
         building_iron_mine = 24
         building_logging_camp = 9
+    }
+    resource = {
+        type = "building_vatmoss_hotbed"
+        undiscovered_amount = 1
+        discovered_amount = 1
     }
     min_cold_effect = 0.02
     max_cold_effect = 0.61
@@ -193,6 +198,11 @@ STATE_WEST_GALICIA = {
         building_logging_camp = 17
     }
     resource = {
+        type = "building_vatmoss_hotbed"
+        undiscovered_amount = 1
+        discovered_amount = 2
+    }
+    resource = {
         type = "building_oil_rig"
         undiscovered_amount = 60
     }
@@ -213,6 +223,11 @@ STATE_EAST_GALICIA = {
     capped_resources = {
         building_coal_mine = 92
         building_logging_camp = 9
+    }
+    resource = {
+        type = "building_vatmoss_hotbed"
+        undiscovered_amount = 1
+        discovered_amount = 3
     }
     resource = {
         type = "building_oil_rig"
@@ -259,8 +274,8 @@ STATE_BEKES = {
     }
     resource = {
         type = "building_vatmoss_hotbed"
-        undiscovered_amount = 2
-        discovered_amount = 4
+        undiscovered_amount = 1
+        discovered_amount = 1
     }
     min_cold_effect = 0.00
     max_cold_effect = 0.44
@@ -323,8 +338,8 @@ STATE_BANAT = {
     }
     resource = {
         type = "building_vatmoss_hotbed"
-        undiscovered_amount = 2
-        discovered_amount = 4
+        undiscovered_amount = 1
+        discovered_amount = 1
     }
     min_cold_effect = 0.00
     max_cold_effect = 0.41
@@ -347,6 +362,11 @@ STATE_SLOVAKIA = {
         building_copper_mine = 6
         building_logging_camp = 8
     }
+    resource = {
+        type = "building_vatmoss_hotbed"
+        undiscovered_amount = 1
+        discovered_amount = 2
+    }
     min_cold_effect = 0.02
     max_cold_effect = 0.53
 }
@@ -365,6 +385,11 @@ STATE_RUTHENIA = {
         building_coal_mine = 92
         building_lead_mine = 33
         building_logging_camp = 15
+    }
+    resource = {
+        type = "building_vatmoss_hotbed"
+        undiscovered_amount = 1
+        discovered_amount = 3
     }
     min_cold_effect = 0.02
     max_cold_effect = 0.52
@@ -404,6 +429,11 @@ STATE_NORTHERN_TRANSYLVANIA = {
         building_coal_mine = 48
         building_iron_mine = 63
         building_logging_camp = 13
+    }
+    resource = {
+        type = "building_vatmoss_hotbed"
+        undiscovered_amount = 2
+        discovered_amount = 2
     }
     min_cold_effect = 0.02
     max_cold_effect = 0.49
@@ -445,6 +475,11 @@ STATE_BUKOVINA = {
         building_iron_mine = 4
         building_coal_mine = 3
         building_logging_camp = 7
+    }
+    resource = {
+        type = "building_vatmoss_hotbed"
+        undiscovered_amount = 1
+        discovered_amount = 3
     }
     min_cold_effect = 0.02
     max_cold_effect = 0.51

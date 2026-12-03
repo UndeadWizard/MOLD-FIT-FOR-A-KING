@@ -706,8 +706,8 @@ STATE_PROVENCE = {
     }
     resource = {
         type = "building_vatmoss_hotbed"
-        undiscovered_amount = 2
-        discovered_amount = 4
+        undiscovered_amount = 1
+        discovered_amount = 1
     }
     naval_exit_id = 3098
     min_cold_effect = 0.00
@@ -734,8 +734,8 @@ STATE_NORMANDY = {
     }
     resource = {
         type = "building_vatmoss_hotbed"
-        undiscovered_amount = 2
-        discovered_amount = 2
+        undiscovered_amount = 3
+        discovered_amount = 4
     }
     naval_exit_id = 3028
     min_cold_effect = 0.00
@@ -759,8 +759,8 @@ STATE_LANGUEDOC = {
     }
     resource = {
         type = "building_vatmoss_hotbed"
-        undiscovered_amount = 3
-        discovered_amount = 6
+        undiscovered_amount = 1
+        discovered_amount = 3
     }
     naval_exit_id = 3098
     min_cold_effect = 0.00
@@ -879,7 +879,7 @@ STATE_POITOU = {
     resource = {
         type = "building_vatmoss_hotbed"
         undiscovered_amount = 2
-        discovered_amount = 4
+        discovered_amount = 5
     }
     naval_exit_id = 3029
     blockade_locator = {
@@ -904,8 +904,8 @@ STATE_GUYENNE = {
     }
     resource = {
         type = "building_vatmoss_hotbed"
-        undiscovered_amount = 2
-        discovered_amount = 4
+        undiscovered_amount = 1
+        discovered_amount = 2
     }
     min_cold_effect = 0.00
     max_cold_effect = 0.39
@@ -925,6 +925,11 @@ STATE_AUVERGNE_LIMOUSIN = {
         building_coal_mine = 56
         building_iron_mine = 15
         building_logging_camp = 8
+    }
+    resource = {
+        type = "building_vatmoss_hotbed"
+        undiscovered_amount = 2
+        discovered_amount = 3
     }
     min_cold_effect = 0.00
     max_cold_effect = 0.41
@@ -949,7 +954,7 @@ STATE_BRITTANY = {
     resource = {
         type = "building_vatmoss_hotbed"
         undiscovered_amount = 2
-        discovered_amount = 3
+        discovered_amount = 4
     }
     naval_exit_id = 3029
     min_cold_effect = 0.00
@@ -1008,6 +1013,11 @@ STATE_FRANCHE_COMTE = {
         building_iron_mine = 20
         building_logging_camp = 9
     }
+    resource = {
+        type = "building_vatmoss_hotbed"
+        undiscovered_amount = 1
+        discovered_amount = 2
+    }
     min_cold_effect = 0.00
     max_cold_effect = 0.44
 }
@@ -1027,6 +1037,11 @@ STATE_LORRAINE = {
         building_sulfur_mine = 40
         building_iron_mine = 60
         building_logging_camp = 17
+    }
+    resource = {
+        type = "building_vatmoss_hotbed"
+        undiscovered_amount = 1
+        discovered_amount = 2
     }
     min_cold_effect = 0.00
     max_cold_effect = 0.47
@@ -1050,8 +1065,8 @@ STATE_AQUITAINE = {
     }
     resource = {
         type = "building_vatmoss_hotbed"
-        undiscovered_amount = 3
-        discovered_amount = 6
+        undiscovered_amount = 2
+        discovered_amount = 3
     }
     naval_exit_id = 3029
     min_cold_effect = 0.00

@@ -118,7 +118,7 @@ STATE_ALASKA = {
     }
     resource = {
         type = "building_vatmoss_hotbed"
-        undiscovered_amount = 4
+        undiscovered_amount = 12
     }
     naval_exit_id = 3119
     min_cold_effect = 0.14
@@ -142,7 +142,11 @@ STATE_COLUMBIA = {
         building_logging_camp = 70
         building_fishing_wharf = 6
         building_whaling_station = 3
-        building_vatmoss_hotbed = 14
+    }
+    resource = {
+        type = "building_vatmoss_hotbed"
+        undiscovered_amount = 3
+        discovered_amount = 14
     }
     resource = {
         type = "building_gold_field"
@@ -169,7 +173,11 @@ STATE_OREGON = {
         building_logging_camp = 60
         building_fishing_wharf = 5
         building_whaling_station = 5
-        building_vatmoss_hotbed = 10
+    }
+    resource = {
+        type = "building_vatmoss_hotbed"
+        undiscovered_amount = 2
+        discovered_amount = 10
     }
     resource = {
         type = "building_oil_rig"
@@ -488,6 +496,10 @@ STATE_SUPERIOR = {
         building_logging_camp = 20
     }
     resource = {
+        type = "building_vatmoss_hotbed"
+        undiscovered_amount = 8
+    }
+    resource = {
         type = "building_oil_rig"
         undiscovered_amount = 50
     }
@@ -516,7 +528,7 @@ STATE_WISCONSIN = {
     }
     resource = {
         type = "building_vatmoss_hotbed"
-        undiscovered_amount = 8
+        undiscovered_amount = 10
     }
     naval_exit_id = 3149
     min_cold_effect = 0.02
@@ -562,7 +574,11 @@ STATE_MICHIGAN = {
         building_sulfur_mine = 32
         building_copper_mine = 36
         building_logging_camp = 50
-        building_vatmoss_hotbed = 16
+    }
+    resource = {
+        type = "building_vatmoss_hotbed"
+        undiscovered_amount = 3
+        discovered_amount = 16
     }
     naval_exit_id = 3149
     min_cold_effect = 0.02
@@ -995,7 +1011,11 @@ STATE_MAINE = {
         building_logging_camp = 35
         building_whaling_station = 4
         building_fishing_wharf = 8
-        building_vatmoss_hotbed = 6
+    }
+    resource = {
+        type = "building_vatmoss_hotbed"
+        undiscovered_amount = 2
+        discovered_amount = 8
     }
     naval_exit_id = 3017
     min_cold_effect = 0.02
@@ -1125,7 +1145,11 @@ STATE_ONTARIO = {
         building_sulfur_mine = 40
         building_copper_mine = 9
         building_logging_camp = 90
-        building_vatmoss_hotbed = 16
+    }
+    resource = {
+        type = "building_vatmoss_hotbed"
+        undiscovered_amount = 8
+        discovered_amount = 16
     }
     resource = {
         type = "building_oil_rig"
@@ -1153,8 +1177,12 @@ STATE_NEW_BRUNSWICK = {
         building_lead_mine = 54
         building_logging_camp = 30
         building_fishing_wharf = 8
-        building_vatmoss_hotbed = 6
         building_copper_mine = 6
+    }
+    resource = {
+        type = "building_vatmoss_hotbed"
+        undiscovered_amount = 3
+        discovered_amount = 9
     }
     naval_exit_id = 3017
     min_cold_effect = 0.02
@@ -1180,7 +1208,11 @@ STATE_QUEBEC = {
         building_logging_camp = 100
         building_whaling_station = 4
         building_fishing_wharf = 8
-        building_vatmoss_hotbed = 10
+    }
+    resource = {
+        type = "building_vatmoss_hotbed"
+        undiscovered_amount = 6
+        discovered_amount = 13
     }
     naval_exit_id = 3045
     min_cold_effect = 0.02
@@ -1206,7 +1238,11 @@ STATE_NEWFOUNDLAND = {
         building_logging_camp = 24
         building_whaling_station = 6
         building_fishing_wharf = 10
-        building_vatmoss_hotbed = 8
+    }
+    resource = {
+        type = "building_vatmoss_hotbed"
+        undiscovered_amount = 4
+        discovered_amount = 10
     }
     naval_exit_id = 3045
     min_cold_effect = 0.02
@@ -1260,7 +1296,11 @@ STATE_BRITISH_COLUMBIA = {
         building_logging_camp = 90
         building_whaling_station = 6
         building_fishing_wharf = 9
-        building_vatmoss_hotbed = 14
+    }
+    resource = {
+        type = "building_vatmoss_hotbed"
+        undiscovered_amount = 6
+        discovered_amount = 16
     }
     resource = {
         type = "building_gold_field"
@@ -1293,7 +1333,7 @@ STATE_SASKATCHEWAN = {
     }
     resource = {
         type = "building_vatmoss_hotbed"
-        undiscovered_amount = 4
+        undiscovered_amount = 6
     }
     min_cold_effect = 0.05
     max_cold_effect = 0.71
@@ -1321,7 +1361,7 @@ STATE_MANITOBA = {
     }
     resource = {
         type = "building_vatmoss_hotbed"
-        undiscovered_amount = 12
+        undiscovered_amount = 16
     }
     naval_exit_id = 3044
     min_cold_effect = 0.05
@@ -1351,7 +1391,7 @@ STATE_YUKON_TERRITORY = {
     }
     resource = {
         type = "building_vatmoss_hotbed"
-        undiscovered_amount = 4
+        undiscovered_amount = 8
     }
     min_cold_effect = 0.13
     max_cold_effect = 0.92
@@ -1375,7 +1415,7 @@ STATE_NORTHWEST_TERRITORIES = {
     }
     resource = {
         type = "building_vatmoss_hotbed"
-        undiscovered_amount = 4
+        undiscovered_amount = 10
     }
     min_cold_effect = 0.14
     max_cold_effect = 0.93

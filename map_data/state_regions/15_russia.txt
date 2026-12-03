@@ -36,7 +36,7 @@ STATE_TARTU = {
     resource = {
         type = "building_vatmoss_hotbed"
         undiscovered_amount = 3
-        discovered_amount = 6
+        discovered_amount = 7
     }
     naval_exit_id = 3000
     blockade_locator = {
@@ -66,7 +66,7 @@ STATE_RIGA = {
     resource = {
         type = "building_vatmoss_hotbed"
         undiscovered_amount = 3
-        discovered_amount = 6
+        discovered_amount = 7
     }
     naval_exit_id = 3000
     min_cold_effect = 0.01
@@ -268,8 +268,8 @@ STATE_OSTROBOTHNIA = {
     }
     resource = {
         type = "building_vatmoss_hotbed"
-        undiscovered_amount = 3
-        discovered_amount = 6
+        undiscovered_amount = 4
+        discovered_amount = 8
     }
     naval_exit_id = 3000
     min_cold_effect = 0.09
@@ -323,8 +323,8 @@ STATE_EAST_KARELIA = {
     }
     resource = {
         type = "building_vatmoss_hotbed"
-        undiscovered_amount = 4
-        discovered_amount = 8
+        undiscovered_amount = 5
+        discovered_amount = 10
     }
     naval_exit_id = 3039
     min_cold_effect = 0.09
@@ -426,8 +426,8 @@ STATE_BREST = {
     }
     resource = {
         type = "building_vatmoss_hotbed"
-        undiscovered_amount = 6
-        discovered_amount = 12
+        undiscovered_amount = 7
+        discovered_amount = 14
     }
     min_cold_effect = 0.00
     max_cold_effect = 0.57
@@ -450,8 +450,8 @@ STATE_VOLHYNIA = {
     }
     resource = {
         type = "building_vatmoss_hotbed"
-        undiscovered_amount = 3
-        discovered_amount = 6
+        undiscovered_amount = 4
+        discovered_amount = 8
     }
     min_cold_effect = 0.00
     max_cold_effect = 0.52
@@ -554,8 +554,8 @@ STATE_MOGILEV = {
     }
     resource = {
         type = "building_vatmoss_hotbed"
-        undiscovered_amount = 2
-        discovered_amount = 4
+        undiscovered_amount = 3
+        discovered_amount = 6
     }
     min_cold_effect = 0.00
     max_cold_effect = 0.58
@@ -581,7 +581,7 @@ STATE_ARKHANGELSK = {
     resource = {
         type = "building_vatmoss_hotbed"
         undiscovered_amount = 3
-        discovered_amount = 6
+        discovered_amount = 7
     }
     resource = {
         type = "building_gold_field"
@@ -610,8 +610,8 @@ STATE_NOVGOROD = {
     }
     resource = {
         type = "building_vatmoss_hotbed"
-        undiscovered_amount = 4
-        discovered_amount = 8
+        undiscovered_amount = 5
+        discovered_amount = 10
     }
     min_cold_effect = 0.05
     max_cold_effect = 0.76
@@ -782,8 +782,8 @@ STATE_MINSK = {
     }
     resource = {
         type = "building_vatmoss_hotbed"
-        undiscovered_amount = 5
-        discovered_amount = 10
+        undiscovered_amount = 6
+        discovered_amount = 12
     }
     min_cold_effect = 0.00
     max_cold_effect = 0.56
@@ -1218,7 +1218,7 @@ STATE_PSKOV = {
     resource = {
         type = "building_vatmoss_hotbed"
         undiscovered_amount = 3
-        discovered_amount = 6
+        discovered_amount = 8
     }
     min_cold_effect = 0.01
     max_cold_effect = 0.65

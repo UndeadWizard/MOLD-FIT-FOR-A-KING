@@ -266,8 +266,8 @@ STATE_EMILIA = {
     }
     resource = {
         type = "building_vatmoss_hotbed"
-        undiscovered_amount = 2
-        discovered_amount = 4
+        undiscovered_amount = 1
+        discovered_amount = 2
     }
     naval_exit_id = 3098
     min_cold_effect = 0.00
@@ -893,8 +893,8 @@ STATE_ALBANIA = {
     }
     resource = {
         type = "building_vatmoss_hotbed"
-        undiscovered_amount = 3
-        discovered_amount = 6
+        undiscovered_amount = 1
+        discovered_amount = 2
     }
     resource = {
         type = "building_oil_rig"
@@ -948,8 +948,8 @@ STATE_NORTHERN_THRACE = {
     }
     resource = {
         type = "building_vatmoss_hotbed"
-        undiscovered_amount = 5
-        discovered_amount = 10
+        undiscovered_amount = 2
+        discovered_amount = 3
     }
     naval_exit_id = 3036
     min_cold_effect = 0.00
@@ -975,8 +975,8 @@ STATE_BULGARIA = {
     }
     resource = {
         type = "building_vatmoss_hotbed"
-        undiscovered_amount = 8
-        discovered_amount = 16
+        undiscovered_amount = 4
+        discovered_amount = 8
     }
     naval_exit_id = 3036
     min_cold_effect = 0.00
@@ -997,6 +997,11 @@ STATE_SLOVENIA = {
     capped_resources = {
         building_coal_mine = 60
         building_logging_camp = 11
+    }
+    resource = {
+        type = "building_vatmoss_hotbed"
+        undiscovered_amount = 2
+        discovered_amount = 3
     }
     min_cold_effect = 0.00
     max_cold_effect = 0.42
@@ -1043,6 +1048,11 @@ STATE_CROATIA = {
         building_coal_mine = 60
         building_logging_camp = 11
         building_fishing_wharf = 5
+    }
+    resource = {
+        type = "building_vatmoss_hotbed"
+        undiscovered_amount = 3
+        discovered_amount = 4
     }
     naval_exit_id = 3093
     blockade_locator = {
@@ -1165,8 +1175,8 @@ STATE_EASTERN_SERBIA = {
     }
     resource = {
         type = "building_vatmoss_hotbed"
-        undiscovered_amount = 5
-        discovered_amount = 10
+        undiscovered_amount = 3
+        discovered_amount = 6
     }
     min_cold_effect = 0.00
     max_cold_effect = 0.36
@@ -1346,8 +1356,8 @@ STATE_MACEDONIA = {
     }
     resource = {
         type = "building_vatmoss_hotbed"
-        undiscovered_amount = 6
-        discovered_amount = 12
+        undiscovered_amount = 3
+        discovered_amount = 4
     }
     naval_exit_id = 3117
     min_cold_effect = 0.00
