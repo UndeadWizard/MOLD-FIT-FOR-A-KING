@@ -262,7 +262,7 @@
 			}
 			create_pop = { # Black.
 				culture = afro_caribeno
-				size = 14896
+				size = 5896
 			}
 			create_pop = { # Black.
 				culture = afro_caribeno
@@ -301,6 +301,11 @@
 				culture = criollo
 				size = 32809
 			}
+			create_pop = {
+				culture = afro_caribeno
+				pop_type = slaves
+				size = 9000
+			}
 		}
 	}
 	s:STATE_PUERTO_RICO = {
@@ -311,7 +316,7 @@
 			}
 			create_pop = {
 				culture = afro_caribeno
-				size = 120109
+				size = 110111
 			}
 			create_pop = {
 				culture = spanish
@@ -320,7 +325,7 @@
 			create_pop = {
 				pop_type = slaves
 				culture = afro_caribeno
-				size = 32002
+				size = 42000
 			}
 			create_pop = {
 				culture = criollo

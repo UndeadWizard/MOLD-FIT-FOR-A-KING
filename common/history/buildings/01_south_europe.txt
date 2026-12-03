@@ -2872,13 +2872,13 @@
 					building={
 						type="building_textile_mill"
 						country="c:SPA"
-						levels=1
+						levels=2
 						region="STATE_CATALONIA"
 					}
 					building={
 						type="building_financial_district"
 						country="c:SPA"
-						levels=2
+						levels=4
 						region="STATE_CATALONIA"
 					}
 				}

@@ -1,7 +1,5 @@
 ﻿COUNTRIES = {
 	c:SPA ?= {
-		set_next_election_date = 1836.2.26
-
 		effect_starting_technology_tier_3_tech = yes
 		effect_starting_politics_conservative = yes
 
@@ -25,7 +23,7 @@
 			level = high_subventions
 		}
 
-		# Estatuto Real de 1834 was in effect; the Constitution of 1812 was not restored until August of 1836
+		# Absolutist rule under Carlos V; there was never a Cádiz constitution or a liberal Cortes
 		activate_law = law_type:law_monarchy
 		activate_law = law_type:law_autocracy
 		activate_law = law_type:law_state_religion
@@ -40,7 +38,7 @@
 		activate_law = law_type:law_diplomatic_navy
 		activate_law = law_type:law_national_guard # Urban Guard
 		activate_law = law_type:law_colonial_exploitation # spain has nothing to colonize in 1836
-		activate_law = law_type:law_colonial_slavery # Slavery in Spanish colonies was only abolished in 1848
+		activate_law = law_type:law_colonial_slavery # Slavery and the slave trade remain legal throughout the Spanish colonies
 
 		set_institution_investment_level = {
 			institution = institution_health_system
@@ -48,7 +46,7 @@
 		}
 
 		ig:ig_landowners ?= {
-			add_ruling_interest_group = yes # Juan Mendizabal was Prime Minister, but he needs to be in opposition for the election to work properly
+			add_ruling_interest_group = yes # The Carlist court rests on the landowners, the Church and the army
 		}
 
 		ig:ig_devout ?= {

@@ -3824,12 +3824,50 @@
 
 			ship = {
 				type = ship_type:ship_type_ship_of_the_line
+				count = 6
+			}
+
+			ship = {
+				type = ship_type:ship_type_frigate
+				count = 8
+			}
+		}
+
+		# Spain never fought at Trafalgar, so its navy is intact
+		create_military_formation = {
+			type = fleet
+			hq_region = sr:region_southern_europe
+			name = Escuadra_del_Mediterraneo
+
+			ship = {
+				type = ship_type:ship_type_ship_of_the_line
+				count = 2
+			}
+
+			ship = {
+				type = ship_type:ship_type_frigate
+				count = 4
+			}
+		}
+
+		create_military_formation = {
+			type = fleet
+			hq_region = sr:region_southern_europe
+			name = Escuadra_de_Indias
+
+			ship = {
+				type = ship_type:ship_type_ship_of_the_line
 				count = 3
 			}
 
 			ship = {
 				type = ship_type:ship_type_frigate
-				count = 3
+				count = 4
+			}
+
+			ship = {
+				type = ship_type:ship_type_early_troop_ship
+				count = 2
 			}
 		}
 	}

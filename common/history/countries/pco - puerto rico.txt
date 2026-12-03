@@ -7,6 +7,7 @@
 		effect_starting_politics_conservative = yes
 
 		activate_law = law_type:law_colonial_administration
+		activate_law = law_type:law_latifundias
 		activate_law = law_type:law_landed_voting
 		activate_law = law_type:law_state_religion
 		activate_law = law_type:law_slave_trade

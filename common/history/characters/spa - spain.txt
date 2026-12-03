@@ -15,10 +15,9 @@
 		create_character = {
 			template = SPA_juan_medizabal
 			on_created = {
-				add_modifier = {
-					name = modifier_reckless_promises
-					days = 365
-					is_decaying = yes
+				if = {
+					limit = { is_in_exile_pool = no }
+					exile_character = yes # A liberal financier living in London
 				}
 			}
 		}

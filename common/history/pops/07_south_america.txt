@@ -9,7 +9,7 @@ POPS = {
 			}
 			create_pop = {
 				culture = afro_caribeno
-				size = 75504
+				size = 155310
 			}
 			create_pop = {
 				culture = quechua
@@ -22,7 +22,7 @@ POPS = {
 			create_pop = {
 				pop_type = slaves
 				culture = afro_caribeno
-				size = 87806
+				size = 8000
 			}
 			create_pop = {
 				culture = spanish
@@ -199,12 +199,12 @@ POPS = {
 			}
 			create_pop = {
 				culture = afro_caribeno
-				size = 168484
+				size = 202964
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = afro_caribeno
-				size = 64480
+				size = 30000
 			}
 			create_pop = {
 				culture = muisca
@@ -262,12 +262,12 @@ POPS = {
 			}
 			create_pop = {
 				culture = afro_caribeno
-				size = 17680
+				size = 14800
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = afro_caribeno
-				size = 3120
+				size = 6000
 			}
 			create_pop = {
 				culture = muisca
@@ -308,12 +308,12 @@ POPS = {
 			}
 			create_pop = {
 				culture = afro_caribeno
-				size = 33280
+				size = 11600
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = afro_caribeno
-				size = 8320
+				size = 30000
 			}
 			create_pop = {
 				culture = spanish
@@ -375,12 +375,12 @@ POPS = {
 			}
 			create_pop = {
 				culture = afro_caribeno
-				size = 1248
+				size = 1060
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = afro_caribeno
-				size = 312
+				size = 500
 			}
 			create_pop = {
 				culture = spanish
@@ -520,12 +520,12 @@ POPS = {
 			}
 			create_pop = {
 				culture = afro_caribeno
-				size = 24480
+				size = 20640
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = afro_caribeno
-				size = 4160
+				size = 8000
 			}
 			create_pop = {
 				culture = amazonian
@@ -557,12 +557,12 @@ POPS = {
 			}
 			create_pop = {
 				culture = afro_caribeno
-				size = 62776
+				size = 44224
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = afro_caribeno
-				size = 6448
+				size = 25000
 			}
 			create_pop = {
 				culture = amazonian
@@ -598,12 +598,12 @@ POPS = {
 			}
 			create_pop = {
 				culture = afro_caribeno
-				size = 18484
+				size = 9160
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = afro_caribeno
-				size = 676
+				size = 10000
 			}
 			create_pop = {
 				culture = quechua
@@ -645,12 +645,12 @@ POPS = {
 			}
 			create_pop = {
 				culture = afro_caribeno
-				size = 5080
+				size = 4100
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = afro_caribeno
-				size = 520
+				size = 1500
 			}
 			create_pop = {
 				culture = spanish
@@ -1050,7 +1050,7 @@ POPS = {
 			}
 			create_pop = {
 				culture = afro_caribeno	# Afro Chileans
-				size = 1248
+				size = 248
 			}
 			create_pop = {
 				culture = spanish
@@ -1071,6 +1071,11 @@ POPS = {
 			create_pop = {
 				culture = criollo
 				size = 277818
+			}
+			create_pop = {
+				culture = afro_caribeno
+				pop_type = slaves
+				size = 1000
 			}
 		}
 	}

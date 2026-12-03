@@ -2369,7 +2369,12 @@
 			}
 			create_pop = {
 				culture = afro_caribeno
-				size = 35000
+				size = 29000
+			}
+			create_pop = {
+				culture = afro_caribeno
+				pop_type = slaves
+				size = 6000
 			}
 		}
 	}
@@ -2563,7 +2568,7 @@
 			}
 			create_pop = {
 				culture = afro_caribeno
-				size = 54000
+				size = 52000
 			}
 			create_pop = {
 				culture = filipino
@@ -2573,6 +2578,11 @@
 				culture = yue
 				religion = catholic
 				size = 1000
+			}
+			create_pop = {
+				culture = afro_caribeno
+				pop_type = slaves
+				size = 2000
 			}
 		}
 	}
@@ -2612,7 +2622,7 @@
 			}
 			create_pop = {
 				culture = afro_caribeno
-				size = 30000
+				size = 28000
 			}
 			create_pop = {
 				culture = filipino
@@ -2622,6 +2632,11 @@
 				culture = yue
 				religion = catholic
 				size = 5000
+			}
+			create_pop = {
+				culture = afro_caribeno
+				pop_type = slaves
+				size = 2000
 			}
 		}
 	}

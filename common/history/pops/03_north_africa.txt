@@ -436,23 +436,23 @@
 		region_state:SPA = {
 			create_pop = {
 				culture = sephardic
-				size = 751
+				size = 789
 			}
 			create_pop = {
 				culture = spanish
-				size = 9123
+				size = 9579
 			}
 			create_pop = {
 				culture = portuguese
-				size = 341
+				size = 358
 			}
 			create_pop = {
 				culture = north_italian
-				size = 576
+				size = 605
 			}
 			create_pop = {
 				culture = berber
-				size = 5612
+				size = 5893
 			}
 		}
 	}

@@ -206,7 +206,7 @@
 		region_state:SPA = {
 			create_pop = {
 				culture = spanish
-				size = 1578858
+				size = 1657801
 			}
 		}
 	}
@@ -214,15 +214,15 @@
 		region_state:SPA = {
 			create_pop = {
 				culture = galician
-				size = 1331476
+				size = 1398050
 			}
 			create_pop = {
 				culture = spanish
-				size = 133677
+				size = 140361
 			}
 			create_pop = {
 				culture = asturleonese
-				size = 20102
+				size = 21107
 			}
 		}
 	}
@@ -230,16 +230,16 @@
 		region_state:SPA = {
 			create_pop = {
 				culture = asturleonese
-				size = 364438
+				size = 382660
 			}
 			create_pop = {
 				culture = spanish
-				size = 36123
+				size = 37929
 			}
 			# Galician-Asturian (Eonavia)
 			create_pop = {
 				culture = galician
-				size = 38002
+				size = 39902
 			}
 		}
 	}
@@ -247,12 +247,12 @@
 		region_state:SPA = {
 			create_pop = {
 				culture = spanish
-				size = 1254058
+				size = 1316761
 			}
 			# Montañés
 			create_pop = {
 				culture = asturleonese
-				size = 20040
+				size = 21042
 			}
 		}
 	}
@@ -262,11 +262,11 @@
 		region_state:SPA = {
 			create_pop = {
 				culture = spanish
-				size = 229003
+				size = 240453
 			}
 			create_pop = {
 				culture = basque
-				size = 294137
+				size = 308844
 			}
 		}
 	}
@@ -274,16 +274,16 @@
 		region_state:SPA = {
 			create_pop = {
 				culture = spanish
-				size = 429486
+				size = 450960
 			}
 			create_pop = {
 				culture = catalan
-				size = 30202
+				size = 31712
 			}
 			# Population of most of Huseca subregion
 			create_pop = {
 				culture = aragonese
-				size = 214874
+				size = 225618
 			}
 		}
 	}
@@ -291,11 +291,11 @@
 		region_state:SPA = {
 			create_pop = {
 				culture = catalan
-				size = 956100
+				size = 1003905
 			}
 			create_pop = {
 				culture = spanish
-				size = 50010
+				size = 52510
 			}
 		}
 	}
@@ -303,11 +303,11 @@
 		region_state:SPA = {
 			create_pop = {
 				culture = catalan
-				size = 211167
+				size = 221725
 			}
 			create_pop = {
 				culture = spanish
-				size = 20101
+				size = 21106
 			}
 		}
 	}
@@ -315,7 +315,7 @@
 		region_state:SPA = {
 			create_pop = {
 				culture = spanish
-				size = 1215991
+				size = 1276791
 			}
 		}
 	}
@@ -323,7 +323,7 @@
 		region_state:SPA = {
 			create_pop = {
 				culture = spanish
-				size = 1188141
+				size = 1247548
 			}
 		}
 		region_state:GBR = {
@@ -357,11 +357,11 @@
 		region_state:SPA = {
 			create_pop = {
 				culture = spanish
-				size = 508179
+				size = 533588
 			}
 			create_pop = {
 				culture = asturleonese
-				size = 44189
+				size = 46398
 			}
 		}
 	}
@@ -369,11 +369,11 @@
 		region_state:SPA = {
 			create_pop = {
 				culture = catalan
-				size = 764685
+				size = 802919
 			}
 			create_pop = {
 				culture = spanish
-				size = 201104
+				size = 211159
 			}
 		}
 	}
@@ -381,11 +381,11 @@
 		region_state:SPA = {
 			create_pop = {
 				culture = spanish
-				size = 464203
+				size = 487413
 			}
 			create_pop = {
 				culture = catalan
-				size = 10103
+				size = 10608
 			}
 		}
 	}
@@ -393,15 +393,15 @@
 		region_state:SPA = {
 			create_pop = {
 				culture = spanish
-				size = 260024
+				size = 273025
 			}
 			create_pop = {
 				culture = asturleonese
-				size = 372894
+				size = 391539
 			}
 			create_pop = {
 				culture = galician
-				size = 10003
+				size = 10503
 			}
 		}
 	}
@@ -409,7 +409,7 @@
 		region_state:SPA = {
 			create_pop = {
 				culture = spanish
-				size = 231268
+				size = 242831
 			}
 		}
 	}
