@@ -1,0 +1,65 @@
+﻿# Winter harbour methods for ports. Cold seas cut the world market access of the states trading through them in winter
+# (COLD_WORLD_MARKET_ACCESS_MODERATE_MULT / _SEVERE_MULT); these methods win part or all of it back for the port's
+# state. They only appear in the icebound harbours geographic region, which tools/geography/ice_harbours.js builds from
+# the seas' cold values. The bonuses are unscaled: the loss is a share of the whole state's trade, not of the port's.
+
+pm_mfk_no_winter_measures = {
+	texture = "gfx/interface/icons/production_method_icons/no_specialists.dds"
+}
+
+# Labourers saw and pole channels through the harbour ice. Cheap, but they keep only part of the harbour open.
+pm_mfk_ice_cutting_crews = {
+	texture = "gfx/interface/icons/production_method_icons/standard_labor.dds"
+	is_hidden_when_unavailable = yes
+
+	unlocking_geographic_regions = {
+		geographic_region_mfk_icebound_harbours
+	}
+
+	building_modifiers = {
+		level_scaled = {
+			building_employment_laborers_add = 500
+		}
+	}
+
+	state_modifiers = {
+		unscaled = {
+			state_trade_capacity_mult = 0.05
+			state_trade_advantage_mult = 0.05
+		}
+	}
+}
+
+# A plasm strain that keeps ice from forming is pumped through the berths, so the harbour stays open all winter.
+# +20% roughly cancels the moderate-cold loss (1 / 0.85); under severe cold it covers about half.
+pm_mfk_rime_plasm_basins = {
+	texture = "gfx/interface/icons/production_method_icons/pumps.dds"
+	is_hidden_when_unavailable = yes
+
+	unlocking_geographic_regions = {
+		geographic_region_mfk_icebound_harbours
+	}
+
+	unlocking_technologies = {
+		vatmoss_grafting
+	}
+
+	required_input_goods = plasm
+
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_plasm_add = 1
+		}
+
+		level_scaled = {
+			building_employment_vatwrights_add = 100
+		}
+	}
+
+	state_modifiers = {
+		unscaled = {
+			state_trade_capacity_mult = 0.2
+			state_trade_advantage_mult = 0.2
+		}
+	}
+}

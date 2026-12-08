@@ -126,3 +126,10 @@
  pm_chimeric_draught_building_cotton_plantation:0 "Chimeric Draught Teams"
  pm_tilsim_ploughs_building_cotton_plantation:0 "Tılsım Ploughs"
  pm_moss_fed_herds:0 "Moss-Fed Herds"
+
+ pmg_mfk_winter_harbour_building_port:0 "Winter Harbour"
+ pm_mfk_no_winter_measures:0 "No Winter Measures"
+ pm_mfk_ice_cutting_crews:0 "Ice-Cutting Crews"
+ pm_mfk_rime_plasm_basins:0 "Rime-Plasm Basins"
+ geographic_region_mfk_icebound_harbours:0 "Icebound Harbours"
+ geographic_region_mfk_icebound_harbours_desc:0 "Placeholder - coastal states whose sea freezes in winter."

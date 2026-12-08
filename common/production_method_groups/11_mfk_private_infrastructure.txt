@@ -1,0 +1,8 @@
+﻿pmg_mfk_winter_harbour_building_port = {
+	texture = "gfx/interface/icons/generic_icons/mixed_icon_base.dds"
+	production_methods = {
+		pm_mfk_no_winter_measures
+		pm_mfk_ice_cutting_crews
+		pm_mfk_rime_plasm_basins
+	}
+}
