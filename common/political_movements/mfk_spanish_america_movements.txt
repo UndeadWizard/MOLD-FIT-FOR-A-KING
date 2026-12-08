@@ -1,0 +1,740 @@
+﻿# Autonomy movements of the Spanish American colonies' outlying regions. They form only once the colony is
+# independent (a variable set in on_become_independent) and while it is governed from outside the region. Each
+# secedes only its own region's states, as the historical republic. The regions are scripted triggers in
+# common/scripted_triggers, and the pop support weighting is a script value in common/script_values.
+
+# Quito breaks from New Granada as Ecuador
+movement_mfk_quito_autonomy = {
+	category = movement_category_mfk_regional
+
+	ideology = ideology_national_liberal_movement
+	character_ideologies = {
+		ideology_market_liberal
+		ideology_liberal_leader
+		ideology_republican_leader
+		ideology_radical
+		ideology_reformer
+	}
+
+	can_cause_obstinance = yes
+
+	creation_trigger = {
+		mfk_can_have_autonomy_movement = { REGION = quito }
+	}
+	creation_weight = {
+		value = 100
+	}
+	on_created = {
+		add_movement_enthusiasm_modifier = yes
+	}
+
+	disband_trigger = {
+		NOT = { mfk_can_have_autonomy_movement = { REGION = quito } }
+	}
+
+	character_support_trigger = {
+		culture = {
+			has_discrimination_trait = language_hispanophone
+		}
+	}
+	character_support_weight = {
+		value = 100
+	}
+
+	pop_support_trigger = {
+		state = {
+			mfk_state_in_quito = yes
+		}
+	}
+	pop_support_factors = {
+		movement_support_national_awakening
+		movement_support_cultural_fervor
+		movement_support_high_urbanization
+		movement_support_high_literacy
+		movement_support_academics
+		movement_support_clerks
+		movement_support_shopkeepers
+		movement_support_officers
+		movement_support_soldiers
+		movement_support_nationalism_tech
+		movement_support_pan_nationalism_tech
+	}
+	pop_support_weight = {
+		value = mfk_autonomy_movement_pop_support
+	}
+
+	secession = {
+		possible = {
+			political_movement_support >= 0.03
+		}
+		weight = {
+			value = 1000
+		}
+		state_weight = {
+			value = 1
+			if = {
+				limit = {
+					NOT = { mfk_state_in_quito = yes }
+				}
+				multiply = 0
+			}
+		}
+		forced_tags = {
+			ECU = {
+				trigger = {
+					NOT = { exists = c:ECU }
+				}
+				weight = 1000
+			}
+		}
+	}
+
+	additional_radicalism_factors = {
+		add = movement_radicalism_lack_of_suffrage
+		add = movement_radicalism_suppressed_after_civil_war
+	}
+}
+
+# Charcas (Upper Peru) breaks from Río de la Plata as Bolivia
+movement_mfk_charcas_autonomy = {
+	category = movement_category_mfk_regional
+
+	ideology = ideology_national_liberal_movement
+	character_ideologies = {
+		ideology_market_liberal
+		ideology_liberal_leader
+		ideology_republican_leader
+		ideology_radical
+		ideology_reformer
+	}
+
+	can_cause_obstinance = yes
+
+	creation_trigger = {
+		mfk_can_have_autonomy_movement = { REGION = charcas }
+	}
+	creation_weight = {
+		value = 100
+	}
+	on_created = {
+		add_movement_enthusiasm_modifier = yes
+	}
+
+	disband_trigger = {
+		NOT = { mfk_can_have_autonomy_movement = { REGION = charcas } }
+	}
+
+	character_support_trigger = {
+		culture = {
+			has_discrimination_trait = language_hispanophone
+		}
+	}
+	character_support_weight = {
+		value = 100
+	}
+
+	pop_support_trigger = {
+		state = {
+			mfk_state_in_charcas = yes
+		}
+	}
+	pop_support_factors = {
+		movement_support_national_awakening
+		movement_support_cultural_fervor
+		movement_support_high_urbanization
+		movement_support_high_literacy
+		movement_support_academics
+		movement_support_clerks
+		movement_support_shopkeepers
+		movement_support_officers
+		movement_support_soldiers
+		movement_support_nationalism_tech
+		movement_support_pan_nationalism_tech
+	}
+	pop_support_weight = {
+		value = mfk_autonomy_movement_pop_support
+	}
+
+	secession = {
+		possible = {
+			political_movement_support >= 0.03
+		}
+		weight = {
+			value = 1000
+		}
+		state_weight = {
+			value = 1
+			if = {
+				limit = {
+					NOT = { mfk_state_in_charcas = yes }
+				}
+				multiply = 0
+			}
+		}
+		forced_tags = {
+			BOL = {
+				trigger = {
+					NOT = { exists = c:BOL }
+				}
+				weight = 1000
+			}
+		}
+	}
+
+	additional_radicalism_factors = {
+		add = movement_radicalism_lack_of_suffrage
+		add = movement_radicalism_suppressed_after_civil_war
+	}
+}
+
+# Paraguay breaks from Río de la Plata
+movement_mfk_paraguay_autonomy = {
+	category = movement_category_mfk_regional
+
+	ideology = ideology_national_liberal_movement
+	character_ideologies = {
+		ideology_market_liberal
+		ideology_liberal_leader
+		ideology_republican_leader
+		ideology_radical
+		ideology_reformer
+	}
+
+	can_cause_obstinance = yes
+
+	creation_trigger = {
+		mfk_can_have_autonomy_movement = { REGION = paraguay }
+	}
+	creation_weight = {
+		value = 100
+	}
+	on_created = {
+		add_movement_enthusiasm_modifier = yes
+	}
+
+	disband_trigger = {
+		NOT = { mfk_can_have_autonomy_movement = { REGION = paraguay } }
+	}
+
+	character_support_trigger = {
+		culture = {
+			has_discrimination_trait = language_hispanophone
+		}
+	}
+	character_support_weight = {
+		value = 100
+	}
+
+	pop_support_trigger = {
+		state = {
+			mfk_state_in_paraguay = yes
+		}
+	}
+	pop_support_factors = {
+		movement_support_national_awakening
+		movement_support_cultural_fervor
+		movement_support_high_urbanization
+		movement_support_high_literacy
+		movement_support_academics
+		movement_support_clerks
+		movement_support_shopkeepers
+		movement_support_officers
+		movement_support_soldiers
+		movement_support_nationalism_tech
+		movement_support_pan_nationalism_tech
+	}
+	pop_support_weight = {
+		value = mfk_autonomy_movement_pop_support
+	}
+
+	secession = {
+		possible = {
+			political_movement_support >= 0.03
+		}
+		weight = {
+			value = 1000
+		}
+		state_weight = {
+			value = 1
+			if = {
+				limit = {
+					NOT = { mfk_state_in_paraguay = yes }
+				}
+				multiply = 0
+			}
+		}
+		forced_tags = {
+			PRG = {
+				trigger = {
+					NOT = { exists = c:PRG }
+				}
+				weight = 1000
+			}
+		}
+	}
+
+	additional_radicalism_factors = {
+		add = movement_radicalism_lack_of_suffrage
+		add = movement_radicalism_suppressed_after_civil_war
+	}
+}
+
+# The Banda Oriental breaks from Río de la Plata as Uruguay
+movement_mfk_banda_oriental_autonomy = {
+	category = movement_category_mfk_regional
+
+	ideology = ideology_national_liberal_movement
+	character_ideologies = {
+		ideology_market_liberal
+		ideology_liberal_leader
+		ideology_republican_leader
+		ideology_radical
+		ideology_reformer
+	}
+
+	can_cause_obstinance = yes
+
+	creation_trigger = {
+		mfk_can_have_autonomy_movement = { REGION = banda_oriental }
+	}
+	creation_weight = {
+		value = 100
+	}
+	on_created = {
+		add_movement_enthusiasm_modifier = yes
+	}
+
+	disband_trigger = {
+		NOT = { mfk_can_have_autonomy_movement = { REGION = banda_oriental } }
+	}
+
+	character_support_trigger = {
+		culture = {
+			has_discrimination_trait = language_hispanophone
+		}
+	}
+	character_support_weight = {
+		value = 100
+	}
+
+	pop_support_trigger = {
+		state = {
+			mfk_state_in_banda_oriental = yes
+		}
+	}
+	pop_support_factors = {
+		movement_support_national_awakening
+		movement_support_cultural_fervor
+		movement_support_high_urbanization
+		movement_support_high_literacy
+		movement_support_academics
+		movement_support_clerks
+		movement_support_shopkeepers
+		movement_support_officers
+		movement_support_soldiers
+		movement_support_nationalism_tech
+		movement_support_pan_nationalism_tech
+	}
+	pop_support_weight = {
+		value = mfk_autonomy_movement_pop_support
+	}
+
+	secession = {
+		possible = {
+			political_movement_support >= 0.03
+		}
+		weight = {
+			value = 1000
+		}
+		state_weight = {
+			value = 1
+			if = {
+				limit = {
+					NOT = { mfk_state_in_banda_oriental = yes }
+				}
+				multiply = 0
+			}
+		}
+		forced_tags = {
+			URU = {
+				trigger = {
+					NOT = { exists = c:URU }
+				}
+				weight = 1000
+			}
+		}
+	}
+
+	additional_radicalism_factors = {
+		add = movement_radicalism_lack_of_suffrage
+		add = movement_radicalism_suppressed_after_civil_war
+	}
+}
+
+# San Salvador breaks from Central America as El Salvador
+movement_mfk_san_salvador_autonomy = {
+	category = movement_category_mfk_regional
+
+	ideology = ideology_national_liberal_movement
+	character_ideologies = {
+		ideology_market_liberal
+		ideology_liberal_leader
+		ideology_republican_leader
+		ideology_radical
+		ideology_reformer
+	}
+
+	can_cause_obstinance = yes
+
+	creation_trigger = {
+		mfk_can_have_autonomy_movement = { REGION = san_salvador }
+	}
+	creation_weight = {
+		value = 100
+	}
+	on_created = {
+		add_movement_enthusiasm_modifier = yes
+	}
+
+	disband_trigger = {
+		NOT = { mfk_can_have_autonomy_movement = { REGION = san_salvador } }
+	}
+
+	character_support_trigger = {
+		culture = {
+			has_discrimination_trait = language_hispanophone
+		}
+	}
+	character_support_weight = {
+		value = 100
+	}
+
+	pop_support_trigger = {
+		state = {
+			mfk_state_in_san_salvador = yes
+		}
+	}
+	pop_support_factors = {
+		movement_support_national_awakening
+		movement_support_cultural_fervor
+		movement_support_high_urbanization
+		movement_support_high_literacy
+		movement_support_academics
+		movement_support_clerks
+		movement_support_shopkeepers
+		movement_support_officers
+		movement_support_soldiers
+		movement_support_nationalism_tech
+		movement_support_pan_nationalism_tech
+	}
+	pop_support_weight = {
+		value = mfk_autonomy_movement_pop_support
+	}
+
+	secession = {
+		possible = {
+			political_movement_support >= 0.03
+		}
+		weight = {
+			value = 1000
+		}
+		state_weight = {
+			value = 1
+			if = {
+				limit = {
+					NOT = { mfk_state_in_san_salvador = yes }
+				}
+				multiply = 0
+			}
+		}
+		forced_tags = {
+			ELS = {
+				trigger = {
+					NOT = { exists = c:ELS }
+				}
+				weight = 1000
+			}
+		}
+	}
+
+	additional_radicalism_factors = {
+		add = movement_radicalism_lack_of_suffrage
+		add = movement_radicalism_suppressed_after_civil_war
+	}
+}
+
+# Honduras breaks from Central America
+movement_mfk_honduras_autonomy = {
+	category = movement_category_mfk_regional
+
+	ideology = ideology_national_liberal_movement
+	character_ideologies = {
+		ideology_market_liberal
+		ideology_liberal_leader
+		ideology_republican_leader
+		ideology_radical
+		ideology_reformer
+	}
+
+	can_cause_obstinance = yes
+
+	creation_trigger = {
+		mfk_can_have_autonomy_movement = { REGION = honduras }
+	}
+	creation_weight = {
+		value = 100
+	}
+	on_created = {
+		add_movement_enthusiasm_modifier = yes
+	}
+
+	disband_trigger = {
+		NOT = { mfk_can_have_autonomy_movement = { REGION = honduras } }
+	}
+
+	character_support_trigger = {
+		culture = {
+			has_discrimination_trait = language_hispanophone
+		}
+	}
+	character_support_weight = {
+		value = 100
+	}
+
+	pop_support_trigger = {
+		state = {
+			mfk_state_in_honduras = yes
+		}
+	}
+	pop_support_factors = {
+		movement_support_national_awakening
+		movement_support_cultural_fervor
+		movement_support_high_urbanization
+		movement_support_high_literacy
+		movement_support_academics
+		movement_support_clerks
+		movement_support_shopkeepers
+		movement_support_officers
+		movement_support_soldiers
+		movement_support_nationalism_tech
+		movement_support_pan_nationalism_tech
+	}
+	pop_support_weight = {
+		value = mfk_autonomy_movement_pop_support
+	}
+
+	secession = {
+		possible = {
+			political_movement_support >= 0.03
+		}
+		weight = {
+			value = 1000
+		}
+		state_weight = {
+			value = 1
+			if = {
+				limit = {
+					NOT = { mfk_state_in_honduras = yes }
+				}
+				multiply = 0
+			}
+		}
+		forced_tags = {
+			HON = {
+				trigger = {
+					NOT = { exists = c:HON }
+				}
+				weight = 1000
+			}
+		}
+	}
+
+	additional_radicalism_factors = {
+		add = movement_radicalism_lack_of_suffrage
+		add = movement_radicalism_suppressed_after_civil_war
+	}
+}
+
+# Nicaragua breaks from Central America
+movement_mfk_nicaragua_autonomy = {
+	category = movement_category_mfk_regional
+
+	ideology = ideology_national_liberal_movement
+	character_ideologies = {
+		ideology_market_liberal
+		ideology_liberal_leader
+		ideology_republican_leader
+		ideology_radical
+		ideology_reformer
+	}
+
+	can_cause_obstinance = yes
+
+	creation_trigger = {
+		mfk_can_have_autonomy_movement = { REGION = nicaragua }
+	}
+	creation_weight = {
+		value = 100
+	}
+	on_created = {
+		add_movement_enthusiasm_modifier = yes
+	}
+
+	disband_trigger = {
+		NOT = { mfk_can_have_autonomy_movement = { REGION = nicaragua } }
+	}
+
+	character_support_trigger = {
+		culture = {
+			has_discrimination_trait = language_hispanophone
+		}
+	}
+	character_support_weight = {
+		value = 100
+	}
+
+	pop_support_trigger = {
+		state = {
+			mfk_state_in_nicaragua = yes
+		}
+	}
+	pop_support_factors = {
+		movement_support_national_awakening
+		movement_support_cultural_fervor
+		movement_support_high_urbanization
+		movement_support_high_literacy
+		movement_support_academics
+		movement_support_clerks
+		movement_support_shopkeepers
+		movement_support_officers
+		movement_support_soldiers
+		movement_support_nationalism_tech
+		movement_support_pan_nationalism_tech
+	}
+	pop_support_weight = {
+		value = mfk_autonomy_movement_pop_support
+	}
+
+	secession = {
+		possible = {
+			political_movement_support >= 0.03
+		}
+		weight = {
+			value = 1000
+		}
+		state_weight = {
+			value = 1
+			if = {
+				limit = {
+					NOT = { mfk_state_in_nicaragua = yes }
+				}
+				multiply = 0
+			}
+		}
+		forced_tags = {
+			NIC = {
+				trigger = {
+					NOT = { exists = c:NIC }
+				}
+				weight = 1000
+			}
+		}
+	}
+
+	additional_radicalism_factors = {
+		add = movement_radicalism_lack_of_suffrage
+		add = movement_radicalism_suppressed_after_civil_war
+	}
+}
+
+# Costa Rica breaks from Central America
+movement_mfk_costa_rica_autonomy = {
+	category = movement_category_mfk_regional
+
+	ideology = ideology_national_liberal_movement
+	character_ideologies = {
+		ideology_market_liberal
+		ideology_liberal_leader
+		ideology_republican_leader
+		ideology_radical
+		ideology_reformer
+	}
+
+	can_cause_obstinance = yes
+
+	creation_trigger = {
+		mfk_can_have_autonomy_movement = { REGION = costa_rica }
+	}
+	creation_weight = {
+		value = 100
+	}
+	on_created = {
+		add_movement_enthusiasm_modifier = yes
+	}
+
+	disband_trigger = {
+		NOT = { mfk_can_have_autonomy_movement = { REGION = costa_rica } }
+	}
+
+	character_support_trigger = {
+		culture = {
+			has_discrimination_trait = language_hispanophone
+		}
+	}
+	character_support_weight = {
+		value = 100
+	}
+
+	pop_support_trigger = {
+		state = {
+			mfk_state_in_costa_rica = yes
+		}
+	}
+	pop_support_factors = {
+		movement_support_national_awakening
+		movement_support_cultural_fervor
+		movement_support_high_urbanization
+		movement_support_high_literacy
+		movement_support_academics
+		movement_support_clerks
+		movement_support_shopkeepers
+		movement_support_officers
+		movement_support_soldiers
+		movement_support_nationalism_tech
+		movement_support_pan_nationalism_tech
+	}
+	pop_support_weight = {
+		value = mfk_autonomy_movement_pop_support
+	}
+
+	secession = {
+		possible = {
+			political_movement_support >= 0.03
+		}
+		weight = {
+			value = 1000
+		}
+		state_weight = {
+			value = 1
+			if = {
+				limit = {
+					NOT = { mfk_state_in_costa_rica = yes }
+				}
+				multiply = 0
+			}
+		}
+		forced_tags = {
+			COS = {
+				trigger = {
+					NOT = { exists = c:COS }
+				}
+				weight = 1000
+			}
+		}
+	}
+
+	additional_radicalism_factors = {
+		add = movement_radicalism_lack_of_suffrage
+		add = movement_radicalism_suppressed_after_civil_war
+	}
+}

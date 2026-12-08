@@ -711,33 +711,19 @@ POPS = {
 			}
 			create_pop = {
 				culture = quechua
-				size = 53040
+				size = 54184
 			}
 			create_pop = {
 				culture = platinean
-				size = 2288
+				size = 9051
 			}
 			create_pop = {
 				culture = criollo
-				size = 2496
-			}
-		}
-		region_state:SC4 = {
-			create_pop = {
-				culture = platinean
-				size = 6763
-			}
-			create_pop = {
-				culture = quechua
-				size = 1144
+				size = 8029
 			}
 			create_pop = {
 				culture = spanish
 				size = 500
-			}
-			create_pop = {
-				culture = criollo
-				size = 5533
 			}
 		}
 

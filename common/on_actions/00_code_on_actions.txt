@@ -226,9 +226,6 @@ on_monthly_pulse_country = {
 		# Philippines Events
 		philippines.7
 
-		# Spanish New World Content
-		spanish_new_world_events.1 # The Wayward Colonies
-
 		# Portuguese monarchy events
 		# portuguese_monarchs.3 is fired by on_enact of various republican laws
 
@@ -4763,6 +4760,8 @@ on_become_independent = {
 					c:DOM ?= this
 				}
 			}
+			# lets its outlying regions raise the Spanish American autonomy movements
+			set_variable = mfk_former_spanish_colony
 			add_primary_culture = cu:criollo
 			if = {
 				limit = { c:SC1 ?= this }

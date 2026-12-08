@@ -1,0 +1,10 @@
+﻿# Regional movements draw their support from one region of a country, so they form and hold on at a smaller share of
+# the whole country than the national movements do.
+movement_category_mfk_regional = {
+	icon = "gfx/interface/icons/political_movement_icons/movement_pan_national.dds"
+
+	minimum_support_to_create = 0.02
+	minimum_support_to_maintain = 0.01
+
+	sorting_order = 2
+}

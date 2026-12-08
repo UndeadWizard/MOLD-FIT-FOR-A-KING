@@ -2246,7 +2246,7 @@ COS = {
 
 	tier = principality
 
-	cultures = { central_american }
+	cultures = { central_american criollo }
 	capital = STATE_COSTA_RICA
 	is_named_from_capital = yes
 }
@@ -2269,7 +2269,7 @@ ELS = {
 
 	tier = principality
 
-	cultures = { central_american }
+	cultures = { central_american criollo }
 	capital = STATE_SAN_SALVADOR
 	is_named_from_capital = yes
 }
@@ -2340,7 +2340,7 @@ HON = {
 
 	tier = principality
 
-	cultures = { central_american }
+	cultures = { central_american criollo }
 	capital = STATE_HONDURAS
 	is_named_from_capital = yes
 }
@@ -2364,7 +2364,7 @@ NIC = {
 
 	tier = principality
 
-	cultures = { central_american }
+	cultures = { central_american criollo }
 	capital = STATE_NICARAGUA
 	is_named_from_capital = yes
 }
@@ -2469,7 +2469,7 @@ BOL = {
 
 	tier = kingdom
 
-	cultures = { south_andean }
+	cultures = { south_andean criollo }
 	capital = STATE_LA_PAZ
 }
 
@@ -2491,7 +2491,7 @@ ECU = {
 
 	tier = principality
 
-	cultures = { north_andean }
+	cultures = { north_andean criollo }
 	capital = STATE_ECUADOR
 	is_named_from_capital = yes
 }
@@ -2514,7 +2514,7 @@ PRG = {
 
 	tier = principality
 
-	cultures = { platinean guarani }
+	cultures = { platinean guarani criollo }
 	capital = STATE_BAJO_PARAGUAY
 }
 
@@ -2525,7 +2525,7 @@ URU = {
 
 	tier = principality
 
-	cultures = { platinean }
+	cultures = { platinean criollo }
 	capital = STATE_URUGUAY
 	is_named_from_capital = yes
 }

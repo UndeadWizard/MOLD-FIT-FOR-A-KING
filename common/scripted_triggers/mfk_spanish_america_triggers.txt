@@ -1,0 +1,62 @@
+﻿# The outlying regions of the Spanish American colonies. A colony becomes independent whole; afterwards each of these
+# regions can raise its own autonomy movement and secede as the historical republic.
+# Root = state.
+
+# Quito, from New Granada
+mfk_state_in_quito = {
+	OR = {
+		state_region = s:STATE_ECUADOR
+		state_region = s:STATE_PASTAZA
+	}
+}
+
+# Charcas (Upper Peru), from Río de la Plata
+mfk_state_in_charcas = {
+	OR = {
+		state_region = s:STATE_LA_PAZ
+		state_region = s:STATE_POTOSI
+		state_region = s:STATE_SANTA_CRUZ
+		state_region = s:STATE_MATO_GROSSO # the Chiquitos missions
+	}
+}
+
+# Paraguay, from Río de la Plata
+mfk_state_in_paraguay = {
+	OR = {
+		state_region = s:STATE_BAJO_PARAGUAY
+		state_region = s:STATE_ALTO_PARAGUAY
+	}
+}
+
+# The Banda Oriental, from Río de la Plata
+mfk_state_in_banda_oriental = {
+	state_region = s:STATE_URUGUAY
+}
+
+# The provinces of Central America, from Guatemala
+mfk_state_in_san_salvador = {
+	state_region = s:STATE_SAN_SALVADOR
+}
+
+mfk_state_in_honduras = {
+	state_region = s:STATE_HONDURAS
+}
+
+mfk_state_in_nicaragua = {
+	state_region = s:STATE_NICARAGUA
+}
+
+mfk_state_in_costa_rica = {
+	state_region = s:STATE_COSTA_RICA
+}
+
+# Root = country. An independent former Spanish colony that holds part of REGION and is governed from outside it.
+mfk_can_have_autonomy_movement = {
+	has_variable = mfk_former_spanish_colony
+	any_scope_state = {
+		mfk_state_in_$REGION$ = yes
+	}
+	capital = {
+		NOT = { mfk_state_in_$REGION$ = yes }
+	}
+}

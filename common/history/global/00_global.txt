@@ -702,6 +702,10 @@ GLOBAL = {
 	set_global_variable = { name = failed_coups value = 0 }
 	set_global_variable = { name = successful_coups value = 0 }
 
+	# Spain still holds its American colonies, so the Wayward Colonies event is not in the monthly pulse. Marking it as
+	# done also hides the placeholder journal entry that waits for it.
+	set_global_variable = je_spanish_new_world_dummy_happened_var
+
 ###ACHIEVEMENT VARIABLES###
 
 	#Serf's Up

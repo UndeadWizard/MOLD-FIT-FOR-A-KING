@@ -30,3 +30,6 @@
  STATE_DINE:0 "Diné Bikéyah"
  STATE_APACHERIA:0 "Gran Apachería"
  STATE_ARIZONA:0 "Pimería Alta"
+ STATE_BOLIVAR:0 "Angostura"
+ STATE_MIRANDA:0 "Caracas"
+ STATE_URUGUAY:0 "Banda Oriental"

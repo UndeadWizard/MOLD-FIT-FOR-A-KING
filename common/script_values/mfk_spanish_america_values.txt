@@ -1,0 +1,196 @@
+﻿# Root = pop in one of the outlying regions (see the region triggers in common/scripted_triggers). How strongly it
+# supports its region's autonomy movement: the middle and upper strata, towns, nationalism and cultural fervour count
+# most. Follows the vanilla Dominican national movement.
+mfk_autonomy_movement_pop_support = {
+	if = {
+		limit = {
+			exists = scope:political_movement
+			scope:political_movement ?= {
+				OR = {
+					is_being_suppressed = yes
+					is_being_bolstered = yes
+				}
+			}
+		}
+		if = {
+			limit = {
+				scope:political_movement = {
+					is_being_suppressed = yes
+				}
+			}
+			add = {
+				value = suppression_base_value
+				multiply = {
+					value = -0.5
+					add = owner.modifier:country_suppression_attraction_factor
+				}
+				desc = "concept_suppressed"
+			}
+		}
+		else = {
+			add = {
+				value = bolstering_base_value
+				multiply = {
+					value = 0.5
+					add = owner.modifier:country_bolster_attraction_factor
+				}
+				desc = "concept_bolstered"
+			}
+		}
+	}
+
+	if = {
+		limit = {
+			strata = upper
+		}
+		if = {
+			limit = {
+				is_pop_type = capitalists
+			}
+			add = {
+				value = 35
+				desc = "POP_CAPITALISTS"
+			}
+		}
+		else = {
+			add = {
+				value = 30
+				desc = "UPPER_NO_ICON"
+			}
+		}
+	}
+	else_if = {
+		limit = {
+			strata = middle
+		}
+		if = {
+			limit = {
+				is_pop_type = academics
+			}
+			add = {
+				value = 35
+				desc = "POP_ACADEMICS"
+			}
+		}
+		else_if = {
+			limit = {
+				is_pop_type = shopkeepers
+			}
+			add = {
+				value = 30
+				desc = "POP_SHOPKEEPERS"
+			}
+		}
+		else_if = {
+			limit = {
+				is_pop_type = officers
+			}
+			add = {
+				value = 30
+				desc = "POP_OFFICERS"
+			}
+		}
+		else = {
+			add = {
+				value = 20
+				desc = "MIDDLE_NO_ICON"
+			}
+		}
+	}
+	else_if = {
+		limit = {
+			strata = lower
+		}
+		if = {
+			limit = {
+				is_pop_type = clerks
+			}
+			add = {
+				value = 25
+				desc = "POP_CLERKS"
+			}
+		}
+		else_if = {
+			limit = {
+				is_pop_type = soldiers
+			}
+			add = {
+				value = 25
+				desc = "POP_SOLDIERS"
+			}
+		}
+		else = {
+			add = {
+				value = 15
+				desc = "LOWER_NO_ICON"
+			}
+		}
+	}
+
+	add = {
+		desc = "URBAN_STATE"
+		value = 10
+		multiply = state.state_urbanization_rate
+	}
+
+	if = {
+		limit = {
+			owner ?= {
+				has_technology_researched = pan-nationalism
+			}
+		}
+		multiply = {
+			value = 1.5
+			desc = "PAN_NATIONALISM_TECH"
+		}
+	}
+	else_if = {
+		limit = {
+			owner ?= {
+				has_technology_researched = nationalism
+			}
+		}
+		multiply = {
+			value = 1.25
+			desc = "NATIONALISM_TECH"
+		}
+	}
+
+	multiply = { # from x0.775 to x2.275
+		desc = "POP_CULTURE_FERVOR"
+		value = culture.culture_current_fervor
+		subtract = 15
+		multiply = 0.015
+		add = 1
+	}
+
+	if = {
+		limit = {
+			culture ?= {
+				culture_has_national_awakening = yes
+			}
+		}
+		multiply = {
+			value = 1.5
+			desc = "POP_ACTIVE_NATIONAL_AWAKENING"
+		}
+	}
+
+	if = { # a more radical movement poaches its radicals
+		limit = {
+			owner ?= {
+				any_political_movement = {
+					OR = {
+						is_political_movement_type = movement_radical
+						is_political_movement_type = movement_fascist
+					}
+				}
+			}
+		}
+		multiply = {
+			desc = "POP_RADICAL_MOVEMENT_LOSSES"
+			value = 1
+			subtract = pop_radical_fraction
+		}
+	}
+}

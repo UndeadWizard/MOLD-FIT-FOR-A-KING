@@ -156,3 +156,6 @@ HUB_NAME_STATE_UTAH_mine: "Bingham Canyon"
 
 ## Sonora
 HUB_NAME_STATE_SONORA_mine: "La Colorada"
+
+## Bolivar
+ HUB_NAME_STATE_BOLIVAR_city: "Angostura"
