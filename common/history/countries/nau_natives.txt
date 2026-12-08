@@ -11,6 +11,10 @@
 		mfk_native_startup = yes
 	}
 
+	c:KST ?= {
+		mfk_native_startup = yes
+	}
+
 	c:IOW ?= {
 		mfk_native_startup = yes
 	}

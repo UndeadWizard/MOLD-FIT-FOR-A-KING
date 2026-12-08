@@ -120,6 +120,13 @@ HUB_NAME_STATE_NEVADA_farm: "Lovelock"
 HUB_NAME_STATE_NEVADA_mine: "Virginia City"
 HUB_NAME_STATE_NEVADA_wood: "Elko"
 
+## Juan de Fuca Islands
+HUB_NAME_STATE_JUAN_DE_FUCA_ISLANDS_city: "Port Gray"
+HUB_NAME_STATE_JUAN_DE_FUCA_ISLANDS_port: "Campbell Harbour"
+HUB_NAME_STATE_JUAN_DE_FUCA_ISLANDS_farm: "Oak Point"
+HUB_NAME_STATE_JUAN_DE_FUCA_ISLANDS_mine: "Port Rupert"
+HUB_NAME_STATE_JUAN_DE_FUCA_ISLANDS_wood: "Yucoole"
+
 ## Río Colorado
 HUB_NAME_STATE_RIO_COLORADO_city: "Fort Mojave"
 HUB_NAME_STATE_RIO_COLORADO_farm: "Mohave Valley"
@@ -144,6 +151,7 @@ HUB_NAME_STATE_NEW_MEXICO_farm: "Albuquerque"
 HUB_NAME_STATE_NEW_MEXICO_mine: "Los Cerrillos"
 
 ## Utah
+HUB_NAME_STATE_UTAH_city: "Bonneville City"
 HUB_NAME_STATE_UTAH_mine: "Bingham Canyon"
 
 ## Sonora

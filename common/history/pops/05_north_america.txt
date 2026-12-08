@@ -268,6 +268,14 @@
 		}
 		
 	}
+	s:STATE_JUAN_DE_FUCA_ISLANDS = {
+		region_state:KST = {
+			create_pop = {
+				culture = salish
+				size = 8000
+			}
+		}
+	}
 	s:STATE_MONTANA = {
 		region_state:SLS = {
 			create_pop = {

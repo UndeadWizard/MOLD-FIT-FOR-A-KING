@@ -316,6 +316,17 @@ NPI = { #North Paiute
 	cultures = { paiute }
 }
 
+KST = { #Kasset
+	color = { 46 139 87 }
+	
+	country_type = decentralized
+	
+	tier = principality
+	
+	capital = STATE_JUAN_DE_FUCA_ISLANDS
+	cultures = { salish }
+}
+
 SPI = { #South Paiute
 	color = { 139 69 19 }
 	

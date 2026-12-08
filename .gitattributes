@@ -1,2 +1,8 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Large map textures and heightmaps are stored with Git LFS.
+gfx/map/terrain/*.tga filter=lfs diff=lfs merge=lfs -text
+gfx/map/**/*.dds filter=lfs diff=lfs merge=lfs -text
+map_data/heightmap.png filter=lfs diff=lfs merge=lfs -text
+map_data/packed_heightmap.png filter=lfs diff=lfs merge=lfs -text
