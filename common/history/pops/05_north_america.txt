@@ -2242,7 +2242,13 @@
 		region_state:SHO = {
 			create_pop = {
 				culture = paiute
-				size = 22171
+				size = 13171
+			}
+		}
+		region_state:GSH = {
+			create_pop = {
+				culture = paiute
+				size = 9000
 			}
 		}
 	}

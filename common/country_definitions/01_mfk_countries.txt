@@ -345,7 +345,18 @@ SHO = {
 	
 	tier = principality
 	
-	capital = STATE_NEVADA	
+	capital = STATE_NEVADA
+	cultures = { paiute }
+}
+
+GSH = { #Goshute
+	color = { 110 150 90 }
+
+	country_type = decentralized
+
+	tier = principality
+
+	capital = STATE_NEVADA
 	cultures = { paiute }
 }
 

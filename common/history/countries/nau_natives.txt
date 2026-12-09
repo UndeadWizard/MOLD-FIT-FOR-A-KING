@@ -187,6 +187,10 @@
 		mfk_native_startup = yes
 	}
 
+	c:GSH ?= {
+		mfk_native_startup = yes
+	}
+
 	c:BNN ?= {
 		mfk_native_startup = yes
 	}

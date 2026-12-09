@@ -1967,8 +1967,14 @@ STATES = {
 		create_state = {
 			country = c:SHO
 			owned_provinces = {
-				xF3223E x2736CD x9FF17F x84491D xCF2942 x47F30A x00D336 xAEE5AB xBB2109 xD66C7A
-				x227FEB x163861 x4736B3 x1B4789 x68B95E xAEE311 xEC5DC5 x2D6DBC x25439E x7F60DB xB2CC01 x7E6D79
+				x2736CD x84491D xCF2942 x47F30A x00D336
+				x163861 x1B4789 x68B95E xAEE311 xEC5DC5 x25439E x7F60DB xB2CC01 x7E6D79
+			}
+		}
+		create_state = {
+			country = c:GSH
+			owned_provinces = {
+				xF3223E x9FF17F xAEE5AB x4736B3 xBB2109 xD66C7A x2D6DBC x227FEB
 			}
 		}
 		add_homeland = cu:paiute
