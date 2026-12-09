@@ -1,0 +1,30 @@
+﻿# Who the Saints can take land from when they found Deseret: a Native nation, the Union or one of its subjects
+mfk_deseret_land_open = {
+	OR = {
+		is_country_type = decentralized
+		c:USA ?= this
+		AND = {
+			exists = c:USA
+			is_subject_of = c:USA
+		}
+	}
+}
+
+# When the Exodus sets out, by what became of Joseph Smith at Carthage. Scope is the Union.
+mfk_saints_exodus_due = {
+	OR = {
+		AND = {
+			has_variable = mfk_saints_prophet_fled
+			game_date >= 1845.4.1
+		}
+		AND = {
+			has_variable = mfk_saints_prophet_guarded
+			game_date >= 1847.4.5
+		}
+		AND = {
+			NOT = { has_variable = mfk_saints_prophet_fled }
+			NOT = { has_variable = mfk_saints_prophet_guarded }
+			game_date >= 1846.2.4
+		}
+	}
+}

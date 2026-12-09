@@ -90,6 +90,11 @@
  HUB_NAME_STATE_NEVADA_wood_spa: "Elko"
  HUB_NAME_STATE_NEVADA_mine_spa: "Minas de Cortés"
 
+ ## Utah (Deseret)
+ HUB_NAME_STATE_UTAH_city_lds: "Zarahemla"
+ HUB_NAME_STATE_UTAH_wood_lds: "Port Hagoth"
+ HUB_NAME_STATE_UTAH_farm_lds: "Bountiful"
+
  ## Rio Colorado
  HUB_NAME_STATE_RIO_COLORADO_city_spa: "Paso de los Mojaves"
  HUB_NAME_STATE_RIO_COLORADO_farm_spa: "Llano de los Hualapais"

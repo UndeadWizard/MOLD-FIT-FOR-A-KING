@@ -315,6 +315,14 @@ REPLACE:assign_state_name_region_pacific_coast = { # region_pacific_coast
         }
         STATE_JUAN_DE_FUCA_ISLANDS_state_name_assign = yes
     }
+    else_if = {
+        limit = {
+            state_region = {
+                s:STATE_UTAH ?= this
+            }
+        }
+        STATE_UTAH_state_name_assign = yes
+    }
 }
 
 STATE_CALIFORNIA_state_name_assign = {
@@ -619,6 +627,34 @@ STATE_JUAN_DE_FUCA_ISLANDS_state_name_assign = {
             name = HUB_NAME_STATE_JUAN_DE_FUCA_ISLANDS_mine_spa
         }
         set_state_name = STATE_JUAN_DE_FUCA_ISLANDS_spa
+    }
+    else = { # switch back to defaults
+        reset_state_name = yes
+        reset_hub_names = yes
+    }
+}
+
+# The Saints rename the eastern shore of Irreantum; the mine keeps Bingham Canyon
+STATE_UTAH_state_name_assign = {
+    if = {
+        limit = {
+            owner = {
+                country_has_state_religion = rel:mormon
+            }
+        }
+        reset_hub_names = yes
+        set_hub_name = {
+            type = city
+            name = HUB_NAME_STATE_UTAH_city_lds
+        }
+        set_hub_name = {
+            type = wood
+            name = HUB_NAME_STATE_UTAH_wood_lds
+        }
+        set_hub_name = {
+            type = farm
+            name = HUB_NAME_STATE_UTAH_farm_lds
+        }
     }
     else = { # switch back to defaults
         reset_state_name = yes

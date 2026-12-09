@@ -1,0 +1,56 @@
+﻿# Called from on_monthly_pulse_country. The Latter Day Saints in the Union, from Kirtland to the Exodus.
+mfk_nau_saints_monthly = {
+	trigger = {
+		c:USA ?= this
+		NOT = { has_variable = mfk_saints_exodus_fired }
+	}
+	effect = {
+		# The Kirtland Safety Society fails, six months into the crash
+		if = {
+			limit = {
+				NOT = { has_variable = mfk_saints_kirtland_fired }
+				has_variable = mfk_panic_1837_fired
+				game_date >= 1837.11.2
+			}
+			set_variable = mfk_saints_kirtland_fired
+			trigger_event = { id = mfk_deseret.2 popup = yes }
+		}
+		# Nauvoo's charter
+		else_if = {
+			limit = {
+				has_variable = mfk_saints_kirtland_fired
+				NOT = { has_variable = mfk_saints_nauvoo_fired }
+				game_date >= 1840.12.16
+			}
+			set_variable = mfk_saints_nauvoo_fired
+			trigger_event = { id = mfk_deseret.3 popup = yes }
+		}
+		# Carthage
+		else_if = {
+			limit = {
+				has_variable = mfk_saints_nauvoo_fired
+				NOT = { has_variable = mfk_saints_carthage_fired }
+				game_date >= 1844.6.10
+			}
+			set_variable = mfk_saints_carthage_fired
+			trigger_event = { id = mfk_deseret.4 popup = yes }
+		}
+		# The Exodus
+		else_if = {
+			limit = {
+				mfk_saints_exodus_due = yes
+				NOT = { exists = c:DES }
+				p:xF3B4BA.state.owner ?= {
+					mfk_deseret_land_open = yes
+				}
+				any_scope_state = {
+					any_scope_pop = {
+						religion = rel:mormon
+					}
+				}
+			}
+			set_variable = mfk_saints_exodus_fired
+			trigger_event = { id = mfk_deseret.1 popup = yes }
+		}
+	}
+}

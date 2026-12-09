@@ -2258,7 +2258,8 @@ DES = {
 
 	tier = principality
 
-	cultures = { yankee dixie }
+	cultures = { yankee }
+	religion = mormon
 	capital = STATE_UTAH
 }
 

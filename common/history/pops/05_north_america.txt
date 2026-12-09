@@ -76,7 +76,12 @@
 		region_state:USA = {
 			create_pop = {
 				culture = yankee
-				size = 2135000
+				size = 2132000
+			}
+			create_pop = {
+				culture = yankee
+				religion = mormon
+				size = 3000
 			}
 			create_pop = {
 				culture = yankee
@@ -728,7 +733,12 @@
 		region_state:USA = {
 			create_pop = {
 				culture = yankee
-				size = 297531
+				size = 290531
+			}
+			create_pop = {
+				culture = yankee
+				religion = mormon
+				size = 7000
 			}
 			create_pop = {
 				culture = afro_american

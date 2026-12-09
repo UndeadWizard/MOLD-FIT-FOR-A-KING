@@ -1,0 +1,210 @@
+﻿namespace = mfk_deseret
+
+# The Exodus: the Saints leave the Union for the shores of Irreantum (NAU, from 4 February 1846)
+mfk_deseret.1 = {
+	type = country_event
+	placement = root
+
+	title = mfk_deseret.1.t
+	desc = mfk_deseret.1.d
+	flavor = mfk_deseret.1.f
+
+	event_image = {
+		video = "europenorthamerica_gold_prospectors"
+	}
+
+	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+	icon = "gfx/interface/icons/event_icons/event_map.dds"
+
+	duration = 3
+
+	fire_only_once = yes
+
+	immediate = {
+		mfk_deseret_found = yes
+		c:DES ?= {
+			save_scope_as = deseret_scope
+		}
+	}
+
+	option = {
+		name = mfk_deseret.1.a
+		default_option = yes
+		custom_tooltip = mfk_deseret.1.a_tt
+	}
+
+	option = { # Play on as Deseret
+		name = mfk_deseret.1.b
+		trigger = {
+			is_player = yes
+			exists = c:DES
+		}
+		custom_tooltip = mfk_deseret.1.a_tt
+		play_as = c:DES
+	}
+}
+
+# The Kirtland Safety Society fails (NAU, November 1837)
+mfk_deseret.2 = {
+	type = country_event
+	placement = root
+
+	title = mfk_deseret.2.t
+	desc = mfk_deseret.2.d
+	flavor = mfk_deseret.2.f
+
+	event_image = {
+		video = "europenorthamerica_capitalists_meeting"
+	}
+
+	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+	icon = "gfx/interface/icons/event_icons/event_newspaper.dds"
+
+	duration = 3
+
+	fire_only_once = yes
+
+	option = { # A matter for Ohio's courts
+		name = mfk_deseret.2.a
+		default_option = yes
+		custom_tooltip = {
+			text = mfk_deseret.2.gather_tt
+			mfk_saints_gather_in_illinois = yes
+			mfk_saints_convert = { STATE = s:STATE_NEW_YORK RATIO = 0.001 }
+			mfk_saints_convert = { STATE = s:STATE_OHIO RATIO = 0.003 }
+		}
+		ai_chance = {
+			base = 75
+		}
+	}
+
+	option = { # Philadelphia redeems the Society's notes
+		name = mfk_deseret.2.b
+		add_modifier = {
+			name = mfk_kirtland_notes
+			years = 2
+			multiplier = money_amount_multiplier_medium
+		}
+		set_variable = mfk_saints_notes_redeemed
+		custom_tooltip = {
+			text = mfk_deseret.2.gather_more_tt
+			mfk_saints_gather_in_illinois = yes
+			mfk_saints_convert = { STATE = s:STATE_NEW_YORK RATIO = 0.002 }
+			mfk_saints_convert = { STATE = s:STATE_OHIO RATIO = 0.005 }
+		}
+		custom_tooltip = mfk_deseret.2.b_tt
+		ai_chance = {
+			base = 25
+		}
+	}
+}
+
+# Nauvoo's charter and the Nauvoo Legion (NAU, December 1840)
+mfk_deseret.3 = {
+	type = country_event
+	placement = root
+
+	title = mfk_deseret.3.t
+	desc = mfk_deseret.3.d
+	flavor = mfk_deseret.3.f
+
+	event_image = {
+		video = "unspecific_ruler_speaking_to_people"
+	}
+
+	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+	icon = "gfx/interface/icons/event_icons/event_newspaper.dds"
+
+	duration = 3
+
+	fire_only_once = yes
+
+	option = { # Let the charter stand
+		name = mfk_deseret.3.a
+		default_option = yes
+		set_variable = mfk_saints_legion
+		custom_tooltip = {
+			text = mfk_deseret.3.converts_tt
+			mfk_saints_convert = { STATE = s:STATE_ILLINOIS RATIO = 0.15 }
+			mfk_saints_convert = { STATE = s:STATE_NEW_YORK RATIO = 0.0015 }
+			mfk_saints_british_converts = { SIZE = 3000 }
+		}
+		ig:ig_rural_folk ?= {
+			add_modifier = {
+				name = mfk_anti_mormon_feeling
+				years = 5
+			}
+		}
+		custom_tooltip = mfk_deseret.3.a_tt
+		ai_chance = {
+			base = 60
+		}
+	}
+
+	option = { # Strike down the Legion
+		name = mfk_deseret.3.b
+		custom_tooltip = {
+			text = mfk_deseret.3.fewer_converts_tt
+			mfk_saints_convert = { STATE = s:STATE_ILLINOIS RATIO = 0.1 }
+			mfk_saints_british_converts = { SIZE = 1500 }
+		}
+		ai_chance = {
+			base = 40
+		}
+	}
+}
+
+# Carthage: Joseph Smith is jailed after the Nauvoo Expositor is destroyed (NAU, June 1844)
+mfk_deseret.4 = {
+	type = country_event
+	placement = root
+
+	title = mfk_deseret.4.t
+	desc = mfk_deseret.4.d
+	flavor = mfk_deseret.4.f
+
+	event_image = {
+		video = "votp_prison"
+	}
+
+	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+	icon = "gfx/interface/icons/event_icons/event_protest.dds"
+
+	duration = 3
+
+	fire_only_once = yes
+
+	option = { # A matter for Illinois
+		name = mfk_deseret.4.a
+		default_option = yes
+		set_variable = mfk_saints_prophet_martyred
+		custom_tooltip = mfk_deseret.4.a_tt
+		ai_chance = {
+			base = 50
+		}
+	}
+
+	option = { # Send the Union's troops to Carthage
+		name = mfk_deseret.4.b
+		set_variable = mfk_saints_prophet_guarded
+		ig:ig_rural_folk ?= {
+			add_modifier = {
+				name = mfk_anti_mormon_feeling
+				years = 3
+			}
+		}
+		custom_tooltip = mfk_deseret.4.b_tt
+		ai_chance = {
+			base = 25
+		}
+	}
+
+	option = { # Let him cross the river
+		name = mfk_deseret.4.c
+		set_variable = mfk_saints_prophet_fled
+		custom_tooltip = mfk_deseret.4.c_tt
+		ai_chance = {
+			base = 25
+		}
+	}
+}

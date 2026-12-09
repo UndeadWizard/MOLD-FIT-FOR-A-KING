@@ -424,6 +424,7 @@ on_monthly_pulse_country = {
 		mfk_chimeric_question_monthly
 		mfk_nau_panic_monthly
 		mfk_nau_florida_bonds_monthly
+		mfk_nau_saints_monthly
 		on_monthly_pulse_country_portugal
 		on_monthly_pulse_country_spain
 		on_monthly_pulse_country_morocco

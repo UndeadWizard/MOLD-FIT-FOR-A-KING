@@ -608,3 +608,15 @@ mfk_gg_reserved_against_countrymen = {
 	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds
 	interest_group_approval_add = -3
 }
+
+# The Kirtland Safety Society: the Union redeems the Saints' notes (cost only)
+mfk_kirtland_notes = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_coins_negative.dds
+	country_expenses_add = 1
+}
+
+# The Saints' neighbours resent Nauvoo and anyone who protects it
+mfk_anti_mormon_feeling = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_documents_negative.dds
+	interest_group_approval_add = -2
+}

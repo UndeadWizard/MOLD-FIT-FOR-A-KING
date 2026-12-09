@@ -1,0 +1,43 @@
+﻿# Deseret - DES
+
+### Rulers
+
+DES_joseph_smith = {
+	# The Prophet, who leads the Saints west himself if he survives 1844
+	first_name = Joseph
+	last_name = Smith
+	birth_date = 1805.12.23
+	ruler = yes
+	culture = cu:yankee
+	religion = rel:mormon
+	interest_group = ig_devout
+	ideology = ideology_theocrat
+	home_region = STATE_NEW_YORK
+	traits = {
+		charismatic
+		ambitious
+	}
+	on_created = {
+		change_character_religion = rel:mormon
+	}
+}
+
+DES_brigham_young = {
+	# President of the Twelve, who leads the Exodus if the Prophet dies at Carthage
+	first_name = Brigham
+	last_name = Young
+	birth_date = 1801.6.1
+	ruler = yes
+	culture = cu:yankee
+	religion = rel:mormon
+	interest_group = ig_devout
+	ideology = ideology_theocrat
+	home_region = STATE_NEW_YORK
+	traits = {
+		persistent
+		imposing
+	}
+	on_created = {
+		change_character_religion = rel:mormon
+	}
+}

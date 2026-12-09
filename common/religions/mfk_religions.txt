@@ -1,0 +1,11 @@
+﻿# The Latter Day Saints: the church Joseph Smith founded in western New York in 1830
+mormon = {
+	icon = "gfx/interface/icons/religion_icons/mormon.dds"
+	heritage = heritage_christian
+	color = { 0.9 0.8 0.4 }
+
+	# The Word of Wisdom (1833): no wine, strong drink or tobacco
+	taboos = {
+		liquor wine tobacco
+	}
+}

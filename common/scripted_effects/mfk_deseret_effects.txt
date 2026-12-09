@@ -1,0 +1,201 @@
+﻿# Converts a share of the Union's Protestant Yankees in a state to the Saints' faith
+mfk_saints_convert = {
+	$STATE$.region_state:USA ?= {
+		every_scope_pop = {
+			limit = {
+				culture = cu:yankee
+				religion = rel:protestant
+			}
+			change_pop_religion = {
+				target = rel:mormon
+				value = $RATIO$
+			}
+		}
+	}
+}
+
+# The Saints leave Kirtland and gather in the Union's Illinois
+mfk_saints_gather_in_illinois = {
+	if = {
+		limit = {
+			exists = s:STATE_ILLINOIS.region_state:USA
+		}
+		s:STATE_OHIO.region_state:USA ?= {
+			every_scope_pop = {
+				limit = {
+					religion = rel:mormon
+				}
+				move_partial_pop = {
+					state = s:STATE_ILLINOIS.region_state:USA
+					population_ratio = 0.8
+				}
+			}
+		}
+	}
+}
+
+# Converts from the British mission arrive at Nauvoo
+mfk_saints_british_converts = {
+	s:STATE_ILLINOIS.region_state:USA ?= {
+		create_pop = {
+			culture = british
+			religion = mormon
+			size = $SIZE$
+		}
+	}
+}
+
+# Deseret takes one province of the Saints' strip on the eastern shore of Irreantum, if its owner allows it
+mfk_deseret_take_province = {
+	if = {
+		limit = {
+			p:$PROVINCE$.state.owner ?= {
+				mfk_deseret_land_open = yes
+			}
+		}
+		s:STATE_UTAH = {
+			set_owner_of_provinces = {
+				country = c:DES
+				provinces = { $PROVINCE$ }
+			}
+		}
+	}
+}
+
+# A share of the Union's Saints follow the trek west. Root is the Union.
+mfk_deseret_follow = {
+	every_scope_state = {
+		every_scope_pop = {
+			limit = {
+				religion = rel:mormon
+			}
+			move_partial_pop = {
+				state = s:STATE_UTAH.region_state:DES
+				population_ratio = $RATIO$
+			}
+		}
+	}
+}
+
+# The Exodus: the Saints leave the Union and found Deseret on the eastern shore of Irreantum. Root is the Union.
+mfk_deseret_found = {
+	create_country = {
+		tag = DES
+		origin = root
+		province = p:xF3B4BA # Zarahemla
+		on_created = {
+			mfk_deseret_take_province = { PROVINCE = x3FB458 } # Port Hagoth
+			mfk_deseret_take_province = { PROVINCE = xD4D9A8 }
+			mfk_deseret_take_province = { PROVINCE = x8F9823 }
+			mfk_deseret_take_province = { PROVINCE = xA7E6DC } # Bountiful
+			mfk_deseret_take_province = { PROVINCE = x1AFAE8 }
+			mfk_deseret_take_province = { PROVINCE = x9FC5C3 } # Bingham Canyon
+
+			set_state_religion = rel:mormon
+			if = {
+				limit = {
+					NOT = { has_law = law_type:law_state_religion }
+				}
+				activate_law = law_type:law_state_religion
+			}
+			if = {
+				limit = {
+					NOT = { has_law = law_type:law_theocracy }
+				}
+				activate_law = law_type:law_theocracy
+			}
+			if = {
+				limit = {
+					NOT = { has_law = law_type:law_homesteading }
+				}
+				activate_law = law_type:law_homesteading
+			}
+			# The Chimeric Question is the Union's own law
+			if = {
+				limit = {
+					has_law = law_type:law_chimeric_question
+				}
+				activate_law = law_type:law_slavery_banned
+			}
+			set_ruling_interest_groups = { ig_devout ig_rural_folk }
+
+			# Brigham Young leads if the Prophet died at Carthage
+			if = {
+				limit = {
+					c:USA ?= { has_variable = mfk_saints_prophet_martyred }
+				}
+				create_character = { template = DES_brigham_young }
+			}
+			else = {
+				create_character = { template = DES_joseph_smith }
+			}
+
+			# The Nauvoo Legion marches west with them
+			if = {
+				limit = {
+					c:USA ?= { has_variable = mfk_saints_legion }
+				}
+				create_military_formation = {
+					type = army
+					hq_region = sr:region_pacific_coast
+					combat_unit = {
+						type = unit_type:combat_unit_type_irregular_infantry
+						state_region = s:STATE_UTAH
+						count = 4
+					}
+				}
+			}
+
+			change_relations = {
+				country = c:USA
+				value = -30
+			}
+			if = {
+				limit = {
+					c:USA ?= { has_variable = mfk_saints_notes_redeemed }
+				}
+				change_relations = {
+					country = c:USA
+					value = 40
+				}
+			}
+			if = {
+				limit = {
+					c:USA ?= { has_variable = mfk_saints_prophet_martyred }
+				}
+				change_relations = {
+					country = c:USA
+					value = -20
+				}
+			}
+		}
+	}
+
+	# How many follow depends on what became of the Prophet
+	if = {
+		limit = {
+			exists = c:DES
+		}
+		if = {
+			limit = {
+				has_variable = mfk_saints_prophet_martyred # The succession crisis splits the Saints
+			}
+			mfk_deseret_follow = { RATIO = 0.75 }
+		}
+		else_if = {
+			limit = {
+				has_variable = mfk_saints_prophet_guarded
+			}
+			mfk_deseret_follow = { RATIO = 0.9 }
+		}
+		else_if = {
+			limit = {
+				has_variable = mfk_saints_prophet_fled
+			}
+			mfk_deseret_follow = { RATIO = 0.85 }
+		}
+		else = {
+			mfk_deseret_follow = { RATIO = 0.8 }
+		}
+	}
+}
