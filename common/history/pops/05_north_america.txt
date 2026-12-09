@@ -2231,7 +2231,12 @@
 		region_state:NPI = {
 			create_pop = {
 				culture = paiute
-				size = 38328
+				size = 35328
+			}
+			
+			create_pop = {
+				culture = hokan
+				size = 3000
 			}
 		}
 		region_state:SHO = {

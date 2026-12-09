@@ -1972,6 +1972,7 @@ STATES = {
 			}
 		}
 		add_homeland = cu:paiute
+		add_homeland = cu:hokan
 		add_claim = c:SC1
 	}
 	s:STATE_SONORA = {
