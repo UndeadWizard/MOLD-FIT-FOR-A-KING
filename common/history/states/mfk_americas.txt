@@ -1962,19 +1962,25 @@ STATES = {
 				x8A5945 x8F30EA xA72957 xB2D968 xE3A018
 				xEAB9B1 xF0C923 xF13FC2 xBB8631 x0D95C2 x992C09 xF1B928 xC351DC x780763 x012DC1 x0DF43E
 				x2A9CAC x3F791B x4C4586 x7D25E6 xB6ED0A xE15291 xEDCBF4
+				xCF2942 x84491D x47F30A xAEE311 x1B4789 x68B95E x25439E
 			}
 		}
 		create_state = {
 			country = c:SHO
 			owned_provinces = {
-				x2736CD x84491D xCF2942 x47F30A x00D336
-				x163861 x1B4789 x68B95E xAEE311 xEC5DC5 x25439E x7F60DB xB2CC01 x7E6D79
+				x7E6D79
 			}
 		}
 		create_state = {
 			country = c:GSH
 			owned_provinces = {
-				xF3223E x9FF17F xAEE5AB x4736B3 xBB2109 xD66C7A x2D6DBC x227FEB
+				xF3223E x2736CD x9FF17F x00D336 xAEE5AB xBB2109 xD66C7A x227FEB x163861 x4736B3 xEC5DC5 x2D6DBC
+			}
+		}
+		create_state = {
+			country = c:SPI
+			owned_provinces = {
+				x7F60DB xB2CC01
 			}
 		}
 		add_homeland = cu:paiute

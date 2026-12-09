@@ -2231,7 +2231,7 @@
 		region_state:NPI = {
 			create_pop = {
 				culture = paiute
-				size = 35328
+				size = 41328
 			}
 			
 			create_pop = {
@@ -2242,13 +2242,19 @@
 		region_state:SHO = {
 			create_pop = {
 				culture = paiute
-				size = 13171
+				size = 1000
 			}
 		}
 		region_state:GSH = {
 			create_pop = {
 				culture = paiute
-				size = 9000
+				size = 13171
+			}
+		}
+		region_state:SPI = {
+			create_pop = {
+				culture = paiute
+				size = 2000
 			}
 		}
 	}

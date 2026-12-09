@@ -345,7 +345,7 @@ SHO = {
 	
 	tier = principality
 	
-	capital = STATE_NEVADA
+	capital = STATE_UTAH
 	cultures = { paiute }
 }
 
