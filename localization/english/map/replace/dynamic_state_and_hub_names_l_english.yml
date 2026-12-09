@@ -88,7 +88,46 @@
  HUB_NAME_STATE_NEVADA_city_spa: "Ciudad Carson"
  HUB_NAME_STATE_NEVADA_farm_spa: "Río Humboldt"
  HUB_NAME_STATE_NEVADA_wood_spa: "Elko"
- HUB_NAME_STATE_NEVADA_mine_spa: "Ciudad Virginia"
+ HUB_NAME_STATE_NEVADA_mine_spa: "Minas de Cortés"
+
+ ## Rio Colorado
+ HUB_NAME_STATE_RIO_COLORADO_city_spa: "Paso de los Mojaves"
+ HUB_NAME_STATE_RIO_COLORADO_farm_spa: "Llano de los Hualapais"
+ HUB_NAME_STATE_RIO_COLORADO_mine_spa: "Vado de los Padres"
+ HUB_NAME_STATE_RIO_COLORADO_wood_spa: "Valle de las Praderas"
+ STATE_RIO_COLORADO_eng: "Colorado River"
+
+ ## Dine Bikeyah
+ STATE_DINE_spa: "Provincia de Navajó"
+ HUB_NAME_STATE_DINE_city_spa: "Cañón de Chelly"
+ HUB_NAME_STATE_DINE_farm_spa: "Valle de Chinle"
+ HUB_NAME_STATE_DINE_mine_spa: "Mesa Prieta"
+ HUB_NAME_STATE_DINE_wood_spa: "Meseta del Kaibab"
+ STATE_DINE_eng: "Navajo Country"
+
+ ## Gran Apacheria
+ HUB_NAME_STATE_APACHERIA_wood_spa: "Sierra Blanca"
+ STATE_APACHERIA_eng: "Apache Country"
+ HUB_NAME_STATE_APACHERIA_city_eng: "Warm Springs"
+ HUB_NAME_STATE_APACHERIA_mine_eng: "Santa Rita Mines"
+
+ ## Juan de Fuca Islands
+ STATE_JUAN_DE_FUCA_ISLANDS_spa: "Islas de Juan de Fuca"
+ HUB_NAME_STATE_JUAN_DE_FUCA_ISLANDS_city_spa: "Puerto Gray"
+ HUB_NAME_STATE_JUAN_DE_FUCA_ISLANDS_port_spa: "Puerto Campbell"
+ HUB_NAME_STATE_JUAN_DE_FUCA_ISLANDS_farm_spa: "Punta del Roble"
+ HUB_NAME_STATE_JUAN_DE_FUCA_ISLANDS_mine_spa: "Puerto Rupert"
+
+ ## Comanche
+ STATE_COMANCHE_spa: "Comanchería"
+ HUB_NAME_STATE_COMANCHE_city_spa: "Llano Estacado"
+ HUB_NAME_STATE_COMANCHE_farm_spa: "Río de los Brazos"
+ HUB_NAME_STATE_COMANCHE_mine_spa: "Cerro Doble"
+ HUB_NAME_STATE_COMANCHE_wood_spa: "Casas Amarillas"
+ HUB_NAME_STATE_COMANCHE_city_eng: "Staked Plains"
+ HUB_NAME_STATE_COMANCHE_farm_eng: "Clear Fork"
+ HUB_NAME_STATE_COMANCHE_mine_eng: "Double Mountain"
+ HUB_NAME_STATE_COMANCHE_wood_eng: "Yellow House"
 
  ### Canada ###
  ## British Columbia

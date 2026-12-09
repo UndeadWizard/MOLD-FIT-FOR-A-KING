@@ -390,7 +390,7 @@
 		region_state:SHO = {
 			create_pop = {
 				culture = paiute
-				size = 16476
+				size = 10120
 			}
 		}
 		region_state:SLS = {
@@ -1365,7 +1365,7 @@
 		region_state:SHO = {
 			create_pop = {
 				culture = paiute
-				size = 20244
+				size = 26600
 			}
 		}
 	}
@@ -1373,13 +1373,13 @@
 		region_state:YUM = {
 			create_pop = {
 				culture = hokan
-				size = 12197
+				size = 15856
 			}
 		}
 		region_state:SPI = {
 			create_pop = {
 				culture = paiute
-				size = 24382
+				size = 29946
 			}
 		}
 	}
@@ -1387,25 +1387,25 @@
 		region_state:NVJ = {
 			create_pop = {
 				culture = navajo
-				size = 43648
+				size = 56742
 			}
 			create_pop = {
 				culture = paiute
-				size = 6531
+				size = 8490
 			}
 		}
 		region_state:SC1 = {
 			create_pop = {
 				culture = pueblo
-				size = 1900
+				size = 2500
 			}
 			create_pop = {
 				culture = mexican
-				size = 2400
+				size = 3100
 			}
 			create_pop = {
 				culture = criollo
-				size = 500
+				size = 700
 			}
 		}
 	}
@@ -1413,25 +1413,25 @@
 		region_state:APC = {
 			create_pop = {
 				culture = apache
-				size = 21064
+				size = 27383
 			}
 			create_pop = {
 				culture = pueblo
-				size = 1733
+				size = 2253
 			}
 		}
 		region_state:SC1 = {
 			create_pop = {
 				culture = pueblo
-				size = 2800
-			}
-			create_pop = {
-				culture = mexican
 				size = 3600
 			}
 			create_pop = {
+				culture = mexican
+				size = 4700
+			}
+			create_pop = {
 				culture = criollo
-				size = 900
+				size = 1200
 			}
 		}
 	}
@@ -2071,33 +2071,33 @@
 		region_state:SC1 = {
 			create_pop = {
 				culture = oodham
-				size = 9000
+				size = 11700
 			}
 			create_pop = {
 				culture = pueblo
-				size = 3000
+				size = 3900
 			}
 			create_pop = {
 				culture = criollo
-				size = 3000
+				size = 3900
 			}
 			create_pop = {
 				culture = mexican
-				size = 7000
+				size = 9100
 			}
 			create_pop = {
 				culture = spanish
-				size = 300
+				size = 400
 			}
 		}
 		region_state:APC = {
 			create_pop = {
 				culture = apache
-				size = 1467
+				size = 1907
 			}
 			create_pop = {
 				culture = pueblo
-				size = 267
+				size = 347
 			}
 		}
 	}
@@ -2105,25 +2105,25 @@
 		region_state:SC1 = {
 			create_pop = {
 				culture = pueblo
-				size = 15000
+				size = 19500
 			}
 			create_pop = {
 				culture = criollo
-				size = 6000
+				size = 7800
 			}
 			create_pop = {
 				culture = mexican
-				size = 25000
+				size = 32500
 			}
 			create_pop = {
 				culture = spanish
-				size = 500
+				size = 700
 			}
 		}
 		region_state:COM = {
 			create_pop = {
 				culture = siouan
-				size = 3000
+				size = 3900
 			}
 		}
 	}
@@ -2209,17 +2209,21 @@
 		region_state:SC1 = {
 			create_pop = {
 				culture = hokan
-				size = 8341
+				size = 10843
 			}
 			create_pop = {
 				culture = californio
-				size = 13126
+				size = 17064
 			}
 		}
 		region_state:SRO = {
 			create_pop = {
 				culture = hokan
-				size = 25105
+				size = 32637
+			}
+			create_pop = {
+				culture = paiute
+				size = 1751
 			}
 		}
 	}

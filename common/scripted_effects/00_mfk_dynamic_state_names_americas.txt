@@ -35,6 +35,14 @@ REPLACE:assign_state_name_region_dixie = { # region_dixie
         }
         STATE_LOUISIANA_state_name_assign = yes
     }
+    else_if = {
+        limit = {
+            state_region = {
+                s:STATE_COMANCHE ?= this
+            }
+        }
+        STATE_COMANCHE_state_name_assign = yes
+    }
 }
 
 STATE_TEXAS_state_name_assign = {
@@ -275,6 +283,38 @@ REPLACE:assign_state_name_region_pacific_coast = { # region_pacific_coast
         }
         STATE_NEVADA_state_name_assign = yes
     }
+    else_if = {
+        limit = {
+            state_region = {
+                s:STATE_RIO_COLORADO ?= this
+            }
+        }
+        STATE_RIO_COLORADO_state_name_assign = yes
+    }
+    else_if = {
+        limit = {
+            state_region = {
+                s:STATE_DINE ?= this
+            }
+        }
+        STATE_DINE_state_name_assign = yes
+    }
+    else_if = {
+        limit = {
+            state_region = {
+                s:STATE_APACHERIA ?= this
+            }
+        }
+        STATE_APACHERIA_state_name_assign = yes
+    }
+    else_if = {
+        limit = {
+            state_region = {
+                s:STATE_JUAN_DE_FUCA_ISLANDS ?= this
+            }
+        }
+        STATE_JUAN_DE_FUCA_ISLANDS_state_name_assign = yes
+    }
 }
 
 STATE_CALIFORNIA_state_name_assign = {
@@ -414,6 +454,232 @@ STATE_NEVADA_state_name_assign = {
             name = HUB_NAME_STATE_NEVADA_mine_spa
         }
         set_state_name = STATE_NEVADA_spa
+    }
+    else = { # switch back to defaults
+        reset_state_name = yes
+        reset_hub_names = yes
+    }
+}
+
+STATE_RIO_COLORADO_state_name_assign = {
+    if = {
+        limit = {
+            owner = {
+                any_primary_culture = {
+                    has_discrimination_trait = language_hispanophone
+                }
+            }
+        }
+        reset_state_name = yes
+        reset_hub_names = yes
+        set_hub_name = {
+            type = city
+            name = HUB_NAME_STATE_RIO_COLORADO_city_spa
+        }
+        set_hub_name = {
+            type = farm
+            name = HUB_NAME_STATE_RIO_COLORADO_farm_spa
+        }
+        set_hub_name = {
+            type = mine
+            name = HUB_NAME_STATE_RIO_COLORADO_mine_spa
+        }
+        set_hub_name = {
+            type = wood
+            name = HUB_NAME_STATE_RIO_COLORADO_wood_spa
+        }
+    }
+    else_if = {
+        limit = {
+            owner = {
+                any_primary_culture = {
+                    has_discrimination_trait = language_anglophone
+                }
+            }
+        }
+        reset_hub_names = yes
+        set_state_name = STATE_RIO_COLORADO_eng
+    }
+    else = { # switch back to defaults
+        reset_state_name = yes
+        reset_hub_names = yes
+    }
+}
+
+STATE_DINE_state_name_assign = {
+    if = {
+        limit = {
+            owner = {
+                any_primary_culture = {
+                    has_discrimination_trait = language_hispanophone
+                }
+            }
+        }
+        reset_hub_names = yes
+        set_hub_name = {
+            type = city
+            name = HUB_NAME_STATE_DINE_city_spa
+        }
+        set_hub_name = {
+            type = farm
+            name = HUB_NAME_STATE_DINE_farm_spa
+        }
+        set_hub_name = {
+            type = mine
+            name = HUB_NAME_STATE_DINE_mine_spa
+        }
+        set_hub_name = {
+            type = wood
+            name = HUB_NAME_STATE_DINE_wood_spa
+        }
+        set_state_name = STATE_DINE_spa
+    }
+    else_if = {
+        limit = {
+            owner = {
+                any_primary_culture = {
+                    has_discrimination_trait = language_anglophone
+                }
+            }
+        }
+        reset_hub_names = yes
+        set_state_name = STATE_DINE_eng
+    }
+    else = { # switch back to defaults
+        reset_state_name = yes
+        reset_hub_names = yes
+    }
+}
+
+STATE_APACHERIA_state_name_assign = {
+    if = {
+        limit = {
+            owner = {
+                any_primary_culture = {
+                    has_discrimination_trait = language_hispanophone
+                }
+            }
+        }
+        reset_state_name = yes
+        reset_hub_names = yes
+        set_hub_name = {
+            type = wood
+            name = HUB_NAME_STATE_APACHERIA_wood_spa
+        }
+    }
+    else_if = {
+        limit = {
+            owner = {
+                any_primary_culture = {
+                    has_discrimination_trait = language_anglophone
+                }
+            }
+        }
+        reset_hub_names = yes
+        set_hub_name = {
+            type = city
+            name = HUB_NAME_STATE_APACHERIA_city_eng
+        }
+        set_hub_name = {
+            type = mine
+            name = HUB_NAME_STATE_APACHERIA_mine_eng
+        }
+        set_state_name = STATE_APACHERIA_eng
+    }
+    else = { # switch back to defaults
+        reset_state_name = yes
+        reset_hub_names = yes
+    }
+}
+
+STATE_JUAN_DE_FUCA_ISLANDS_state_name_assign = {
+    if = {
+        limit = {
+            owner = {
+                any_primary_culture = {
+                    has_discrimination_trait = language_hispanophone
+                }
+            }
+        }
+        reset_hub_names = yes
+        set_hub_name = {
+            type = city
+            name = HUB_NAME_STATE_JUAN_DE_FUCA_ISLANDS_city_spa
+        }
+        set_hub_name = {
+            type = port
+            name = HUB_NAME_STATE_JUAN_DE_FUCA_ISLANDS_port_spa
+        }
+        set_hub_name = {
+            type = farm
+            name = HUB_NAME_STATE_JUAN_DE_FUCA_ISLANDS_farm_spa
+        }
+        set_hub_name = {
+            type = mine
+            name = HUB_NAME_STATE_JUAN_DE_FUCA_ISLANDS_mine_spa
+        }
+        set_state_name = STATE_JUAN_DE_FUCA_ISLANDS_spa
+    }
+    else = { # switch back to defaults
+        reset_state_name = yes
+        reset_hub_names = yes
+    }
+}
+
+STATE_COMANCHE_state_name_assign = {
+    if = {
+        limit = {
+            owner = {
+                any_primary_culture = {
+                    has_discrimination_trait = language_hispanophone
+                }
+            }
+        }
+        reset_hub_names = yes
+        set_hub_name = {
+            type = city
+            name = HUB_NAME_STATE_COMANCHE_city_spa
+        }
+        set_hub_name = {
+            type = farm
+            name = HUB_NAME_STATE_COMANCHE_farm_spa
+        }
+        set_hub_name = {
+            type = mine
+            name = HUB_NAME_STATE_COMANCHE_mine_spa
+        }
+        set_hub_name = {
+            type = wood
+            name = HUB_NAME_STATE_COMANCHE_wood_spa
+        }
+        set_state_name = STATE_COMANCHE_spa
+    }
+    else_if = {
+        limit = {
+            owner = {
+                any_primary_culture = {
+                    has_discrimination_trait = language_anglophone
+                }
+            }
+        }
+        reset_state_name = yes
+        reset_hub_names = yes
+        set_hub_name = {
+            type = city
+            name = HUB_NAME_STATE_COMANCHE_city_eng
+        }
+        set_hub_name = {
+            type = farm
+            name = HUB_NAME_STATE_COMANCHE_farm_eng
+        }
+        set_hub_name = {
+            type = mine
+            name = HUB_NAME_STATE_COMANCHE_mine_eng
+        }
+        set_hub_name = {
+            type = wood
+            name = HUB_NAME_STATE_COMANCHE_wood_eng
+        }
     }
     else = { # switch back to defaults
         reset_state_name = yes
