@@ -91,6 +91,12 @@ mfk_deseret_found = {
 			mfk_deseret_take_province = { PROVINCE = x1AFAE8 }
 			mfk_deseret_take_province = { PROVINCE = x9FC5C3 } # Bingham Canyon
 
+			# The Saints claim the whole valley, so Nueva Espana's paper claim cannot bar them from settling it
+			save_scope_as = mfk_deseret_scope
+			s:STATE_UTAH = {
+				add_claim = scope:mfk_deseret_scope
+			}
+
 			set_state_religion = rel:mormon
 			if = {
 				limit = {

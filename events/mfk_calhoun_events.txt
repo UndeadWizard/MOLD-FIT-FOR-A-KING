@@ -113,6 +113,24 @@ mfk_calhoun.1 = {
 					}
 				}
 			}
+
+			# The revolt is against the Crown's own Abolition Act, so Britain never backs the Cavaliers. An AI Crown
+			# stands by the Union at once; a player Crown decides.
+			if = {
+				limit = {
+					exists = c:GBR
+					is_subject_of = c:GBR
+				}
+				if = {
+					limit = { c:GBR = { is_player = no } }
+					scope:mfk_revolt_play = {
+						add_target_backers = { c:GBR }
+					}
+				}
+				else = {
+					c:GBR = { trigger_event = { id = mfk_calhoun.20 popup = yes } }
+				}
+			}
 		}
 	}
 
@@ -833,5 +851,53 @@ mfk_calhoun.5 = {
 		name = mfk_calhoun.5.a
 		default_option = yes
 		custom_tooltip = mfk_calhoun.3.tt
+	}
+}
+
+# The Crown and the Cavaliers (Britain, when a player, as the revolt begins)
+mfk_calhoun.20 = {
+	type = country_event
+	placement = root
+
+	title = mfk_calhoun.20.t
+	desc = mfk_calhoun.20.d
+	flavor = mfk_calhoun.20.f
+
+	event_image = {
+		video = "europenorthamerica_political_extremism"
+	}
+
+	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+	icon = "gfx/interface/icons/event_icons/event_military.dds"
+
+	duration = 3
+
+	fire_only_once = yes
+
+	immediate = {
+		random_diplomatic_play = {
+			limit = {
+				any_scope_play_involved = { c:CAV ?= THIS }
+				any_scope_play_involved = { c:USA ?= THIS }
+			}
+			save_scope_as = mfk_revolt_play
+		}
+	}
+
+	# Stand by the Union
+	option = {
+		name = mfk_calhoun.20.a
+		default_option = yes
+		scope:mfk_revolt_play ?= {
+			add_target_backers = { ROOT }
+		}
+	}
+
+	# Leave the Americans to settle it
+	option = {
+		name = mfk_calhoun.20.b
+		c:USA ?= {
+			change_relations = { country = ROOT value = -30 }
+		}
 	}
 }

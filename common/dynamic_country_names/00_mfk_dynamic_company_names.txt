@@ -6,15 +6,10 @@
 		is_main_tag_only = yes
 		priority = 1
 
+		# Any tie to the Crown keeps the name: a dominion, a colony or any other subject of Britain
 		trigger = {
 			exists = c:GBR
-			c:GBR = {
-				has_diplomatic_pact = {
-					who = c:USA
-					type = dominion
-					is_initiator = yes
-				}
-			}
+			c:USA ?= { is_subject_of = c:GBR }
 		}
 	}
 	dynamic_country_name = {
@@ -37,15 +32,7 @@
 
 		trigger = {
 			coa_def_monarchy_flag_trigger = no
-			NOT = {
-				any_country = {
-					has_diplomatic_pact = {
-						who = c:USA
-						type = dominion
-						is_initiator = yes
-					}
-				}
-			}
+			NOT = { c:USA ?= { is_subject_of = c:GBR } }
 		}
 	}
 }
