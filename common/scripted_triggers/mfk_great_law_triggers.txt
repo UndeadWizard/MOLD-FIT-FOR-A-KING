@@ -22,6 +22,19 @@ mfk_chief_supports_enacting_law = {
 	}
 }
 
+# The Clan Mothers and the chiefs of the five founding nations must all agree before a new Tadodaho is raised up:
+# no founding chief is disloyal, and the Clan Mothers are not angry. Scope = Iroquois
+mfk_council_agrees_on_tadodaho = {
+	NOT = {
+		any_in_list = {
+			variable = mfk_great_law_list
+			NOT = { var:mfk_nation ?= flag:tuscarora }
+			loyalty < 25
+		}
+	}
+	ig:ig_devout ?= { ig_approval > define:NPolitics|APPROVAL_THRESHOLD_ANGRY }
+}
+
 mfk_chief_opposes_enacting_law = {
 	OR = {
 		law_enactment_stance = {

@@ -1191,7 +1191,7 @@ on_character_death = {
 			limit = { has_role = character_role_nation_chief }
 			mfk_replace_nation_chief = yes
 		}
-		# when the Tadodaho dies, the Onondaga raise up a successor
+		# when the Tadodaho dies, the seat stands empty until the Clan Mothers and the chiefs agree on a successor
 		if = {
 			limit = {
 				has_role = character_role_tadodaho
@@ -1199,7 +1199,7 @@ on_character_death = {
 			}
 			owner = {
 				remove_variable = tadodaho_var
-				mfk_tadodaho_create = yes
+				mfk_tadodaho_vacancy_begins = yes
 				trigger_event = { id = mfk_tadodaho.1 popup = yes }
 			}
 		}

@@ -77,6 +77,13 @@ mfk_antlers_balance_bar = {
 				}
 			}
 			progress_condition = {
+				limit = { root = { has_variable = mfk_tadodaho_vacant } }
+				add = {
+					desc = "mfk_antlers_dehorners_vacancy"
+					value = 1
+				}
+			}
+			progress_condition = {
 				limit = { root = { is_at_war = yes } }
 				add = {
 					desc = "mfk_antlers_dehorners_war"

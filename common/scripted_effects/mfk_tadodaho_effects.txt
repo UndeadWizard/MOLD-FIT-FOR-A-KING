@@ -26,12 +26,45 @@
 	}
 }
 
-# Make sure the Iroquois have a Tadodaho (game start, or if the office has emptied)
+# The Tadodaho has died. The seat stands empty through at least three months of mourning, then until the Clan Mothers
+# and the chiefs of the five founding nations agree on a successor, or four years have passed. Scope = Iroquois
+mfk_tadodaho_vacancy_begins = {
+	set_variable = mfk_tadodaho_vacant
+	set_variable = { name = mfk_tadodaho_mourning months = 3 }
+	set_variable = { name = mfk_tadodaho_vacancy_limit years = 4 }
+}
+
+mfk_tadodaho_vacancy_clear = {
+	remove_variable = mfk_tadodaho_vacant
+	remove_variable = mfk_tadodaho_mourning
+	remove_variable = mfk_tadodaho_vacancy_limit
+}
+
+# Once the mourning is over, raise up a new Tadodaho when the Council agrees, or when it has run out of time. Scope = Iroquois
+mfk_tadodaho_vacancy_check = {
+	if = {
+		limit = {
+			has_variable = mfk_tadodaho_vacant
+			NOT = { has_variable = mfk_tadodaho_mourning }
+			OR = {
+				mfk_council_agrees_on_tadodaho = yes
+				NOT = { has_variable = mfk_tadodaho_vacancy_limit }
+			}
+		}
+		mfk_tadodaho_vacancy_clear = yes
+		mfk_tadodaho_create = yes
+		trigger_event = { id = mfk_tadodaho.14 popup = yes }
+	}
+}
+
+# Make sure the Iroquois have a Tadodaho (game start, or when an empty seat is filled)
 mfk_tadodaho_ensure = {
 	c:IRO ?= {
+		mfk_tadodaho_vacancy_check = yes
 		if = {
 			limit = {
 				NOT = { has_variable = mfk_council_fire_extinguished }
+				NOT = { has_variable = mfk_tadodaho_vacant }
 				NOT = { any_scope_character = { has_role = character_role_tadodaho } }
 			}
 			if = { # 1836: Samuel George is the Tadodaho
@@ -196,10 +229,11 @@ mfk_council_harmony_update = {
 			# John Brant's journal entry ends with him deposed
 			set_variable = mfk_brant_deposed
 		}
-		else_if = {
+		else_if = { # with the seat empty there is no Tadodaho to call the Grand Hoyaneh to answer
 			limit = {
 				NOT = { has_journal_entry = je_john_brant_rule }
 				NOT = { has_journal_entry = je_dehorning_crisis }
+				NOT = { has_variable = mfk_tadodaho_vacant }
 			}
 			set_variable = {
 				name = mfk_dehorning_target
@@ -246,6 +280,7 @@ mfk_council_fire_extinguished_effect = {
 		}
 		remove_variable = tadodaho_var
 		remove_variable = mfk_tadodaho_rules
+		mfk_tadodaho_vacancy_clear = yes
 		if = {
 			limit = { has_modifier = mfk_onondaga_council_fire }
 			remove_modifier = mfk_onondaga_council_fire

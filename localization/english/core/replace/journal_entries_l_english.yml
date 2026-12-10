@@ -49,6 +49,7 @@
  mfk_antlers_dehorners_harmony: "#v Council Harmony#! is #v 40#! or below"
  mfk_antlers_dehorners_warriors: "[GetPlayer.GetNameNoFlag] has [GetLawType('law_hoyaneh_ascendancy').GetName] or a [GetLawType('law_professional_army').GetName]"
  mfk_antlers_dehorners_movement: "The #b Dehorners#! have at least #v 5%#! support"
+ mfk_antlers_dehorners_vacancy: "Placeholder - The seat of the [concept_tadodaho] stands empty"
  mfk_antlers_dehorners_war: "[GetPlayer.GetNameNoFlag] is at [concept_war]"
  mfk_antlers_fire_council_fires: "[GetPlayer.GetNameNoFlag] has the [GetLawType('law_council_fires').GetName] [concept_law]"
  mfk_press_the_council_button: "Press the Council"

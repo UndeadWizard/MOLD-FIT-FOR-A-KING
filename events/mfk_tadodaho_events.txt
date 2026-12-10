@@ -1,6 +1,6 @@
 ﻿namespace = mfk_tadodaho
 
-# A new Tadodaho is raised up at Onondaga
+# The Tadodaho dies, and the seat stands empty until the Council agrees on a successor
 mfk_tadodaho.1 = {
 	type = country_event
 	placement = root
@@ -19,11 +19,40 @@ mfk_tadodaho.1 = {
 	duration = 3
 
 	trigger = {
-		exists = scope:new_tadodaho
+		has_variable = mfk_tadodaho_vacant
 	}
 
 	option = {
 		name = mfk_tadodaho.1.a
+		default_option = yes
+		custom_tooltip = mfk_tadodaho_vacancy_tt
+	}
+}
+
+# The Clan Mothers and the chiefs have agreed: a new Tadodaho is raised up at Onondaga
+mfk_tadodaho.14 = {
+	type = country_event
+	placement = root
+
+	title = mfk_tadodaho.14.t
+	desc = mfk_tadodaho.14.d
+	flavor = mfk_tadodaho.14.f
+
+	event_image = {
+		video = "europenorthamerica_native_american"
+	}
+
+	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+	icon = "gfx/interface/icons/faction_icons/faction_grand_hoyaneh.dds"
+
+	duration = 3
+
+	trigger = {
+		exists = scope:new_tadodaho
+	}
+
+	option = {
+		name = mfk_tadodaho.14.a
 		default_option = yes
 	}
 }
@@ -67,7 +96,17 @@ mfk_tadodaho.4 = {
 	placement = root
 
 	title = mfk_tadodaho.4.t
-	desc = mfk_tadodaho.4.d
+	desc = {
+		first_valid = {
+			triggered_desc = { # the Tadodaho died during the crisis and the seat is still empty
+				trigger = { NOT = { exists = scope:tadodaho_scope } }
+				desc = mfk_tadodaho.4.d_vacant
+			}
+			triggered_desc = {
+				desc = mfk_tadodaho.4.d
+			}
+		}
+	}
 	flavor = mfk_tadodaho.4.f
 
 	event_image = {
@@ -174,8 +213,13 @@ mfk_tadodaho.7 = {
 	title = mfk_tadodaho.7.t
 	desc = {
 		first_valid = {
-			triggered_desc = {
-				trigger = { var:mfk_antlers_winner ?= flag:dehorners }
+			triggered_desc = { # with the seat of the Tadodaho empty, there is no one to hold the Antlers for the Council
+				trigger = {
+					OR = {
+						var:mfk_antlers_winner ?= flag:dehorners
+						NOT = { exists = scope:tadodaho_scope }
+					}
+				}
 				desc = mfk_tadodaho.7.d_dehorners
 			}
 			triggered_desc = {
