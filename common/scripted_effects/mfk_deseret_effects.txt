@@ -116,6 +116,19 @@ mfk_deseret_found = {
 				}
 				activate_law = law_type:law_homesteading
 			}
+			# The Saints settle the Great Basin themselves
+			if = {
+				limit = {
+					NOT = { has_technology_researched = colonization }
+				}
+				add_technology_researched = colonization
+			}
+			if = {
+				limit = {
+					NOT = { has_law = law_type:law_frontier_colonization }
+				}
+				activate_law = law_type:law_frontier_colonization
+			}
 			# The Chimeric Question is the Union's own law
 			if = {
 				limit = {
@@ -124,17 +137,6 @@ mfk_deseret_found = {
 				activate_law = law_type:law_slavery_banned
 			}
 			set_ruling_interest_groups = { ig_devout ig_rural_folk }
-
-			# Brigham Young leads if the Prophet died at Carthage
-			if = {
-				limit = {
-					c:USA ?= { has_variable = mfk_saints_prophet_martyred }
-				}
-				create_character = { template = DES_brigham_young }
-			}
-			else = {
-				create_character = { template = DES_joseph_smith }
-			}
 
 			# The Nauvoo Legion marches west with them
 			if = {
@@ -174,6 +176,23 @@ mfk_deseret_found = {
 					value = -20
 				}
 			}
+		}
+	}
+
+	# The game rolls a ruler from the valley's Ute pops when Deseret is created. Set the Saints' own leader once the
+	# country exists, and send the rolled one away. Brigham Young leads if the Prophet died at Carthage.
+	c:DES ?= {
+		ruler ?= {
+			kill_character = { hidden = yes }
+		}
+		if = {
+			limit = {
+				ROOT = { has_variable = mfk_saints_prophet_martyred }
+			}
+			create_character = { template = DES_brigham_young }
+		}
+		else = {
+			create_character = { template = DES_joseph_smith }
 		}
 	}
 
