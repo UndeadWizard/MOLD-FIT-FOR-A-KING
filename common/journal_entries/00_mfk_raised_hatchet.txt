@@ -1,0 +1,130 @@
+﻿je_raised_hatchet = {
+	group = je_group_great_law
+
+	icon = "gfx/interface/icons/faction_icons/faction_grand_hoyaneh.dds"
+
+	activation_description = {
+		always = yes
+	}
+
+	scripted_button = mfk_hunt_the_hatchet_button
+	scripted_button = mfk_hatchet_to_crown_button
+	scripted_button = mfk_hatchet_amnesty_button
+
+	on_monthly_pulse = {
+		effect = {
+			mfk_hatchet_monthly = yes
+		}
+	}
+
+	outcome = { # The Hatchet killed the Tadodaho, and the people turned on the Dehorners
+		header = je_standard_completion_header
+		effect_header = je_standard_on_completion_header
+		color = "gold_positive"
+		conclusion_desc = je_standard_completion_conclusion_desc
+		trigger = {
+			custom_tooltip = {
+				text = mfk_hatchet_overreach_tt
+				has_variable = mfk_hatchet_overreach
+			}
+		}
+		effect = {
+			mfk_hatchet_cleanup = yes
+		}
+	}
+
+	outcome = { # The Grand Hoyaneh brought the Hatchet back in, at the price of the antlers
+		header = je_standard_failure_header
+		effect_header = je_standard_on_failure_header
+		color = "blue_negative"
+		conclusion_desc = je_standard_failure_conclusion_desc
+		trigger = {
+			custom_tooltip = {
+				text = mfk_hatchet_amnesty_outcome_tt
+				has_variable = mfk_hatchet_amnesty
+			}
+		}
+		effect = {
+			mfk_hatchet_cleanup = yes
+		}
+	}
+
+	outcome = { # The Hatchet has been broken
+		header = je_standard_completion_header
+		effect_header = je_standard_on_completion_header
+		color = "gold_positive"
+		conclusion_desc = je_standard_completion_conclusion_desc
+		trigger = {
+			custom_tooltip = {
+				text = mfk_hatchet_broken_tt
+				var:mfk_hatchet_strength ?= 0
+			}
+		}
+		effect = {
+			custom_tooltip = {
+				text = mfk_antlers_fire_small_tt
+				je:je_john_brant_rule ?= {
+					add_progress = { value = -12 name = mfk_antlers_balance_bar }
+				}
+			}
+			set_variable = { name = mfk_hatchet_end value = flag:broken }
+			trigger_event = { id = mfk_hatchet.7 popup = yes }
+			mfk_hatchet_cleanup = yes
+		}
+	}
+
+	outcome = { # The antlers have been decided, and the Dehorners hold them
+		header = je_standard_failure_header
+		effect_header = je_standard_on_failure_header
+		color = "blue_negative"
+		conclusion_desc = je_standard_failure_conclusion_desc
+		trigger = {
+			custom_tooltip = {
+				text = mfk_hatchet_antlers_taken_tt
+				NOT = { has_journal_entry = je_john_brant_rule }
+				var:mfk_antlers_winner ?= flag:dehorners
+			}
+		}
+		effect = {
+			set_variable = { name = mfk_hatchet_end value = flag:antlers_taken }
+			trigger_event = { id = mfk_hatchet.7 popup = yes }
+			mfk_hatchet_cleanup = yes
+		}
+	}
+
+	outcome = { # The antlers have been decided, and the Council Fire held them
+		header = je_standard_completion_header
+		effect_header = je_standard_on_completion_header
+		color = "gold_positive"
+		conclusion_desc = je_standard_completion_conclusion_desc
+		trigger = {
+			custom_tooltip = {
+				text = mfk_hatchet_outlived_tt
+				NOT = { has_journal_entry = je_john_brant_rule }
+				NOT = { var:mfk_antlers_winner ?= flag:dehorners }
+			}
+		}
+		effect = {
+			set_variable = { name = mfk_hatchet_end value = flag:outlived }
+			trigger_event = { id = mfk_hatchet.7 popup = yes }
+			mfk_hatchet_cleanup = yes
+		}
+	}
+
+	outcome = {
+		flags = { hidden invalid_outcome }
+		conclusion_desc = je_standard_failure_conclusion_desc
+		trigger = {
+			NOT = { exists = c:IRO }
+		}
+		effect = {
+			mfk_hatchet_cleanup = yes
+		}
+	}
+
+	weight = 150
+
+	transferable = no
+
+	should_be_pinned_by_default_uninvolved_or_context = yes
+}

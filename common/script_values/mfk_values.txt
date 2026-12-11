@@ -200,6 +200,18 @@ mfk_dehorners_movement_pct = {
 	multiply = 100
 }
 
+# What a raid by the Raised Hatchet costs the treasury: 2% of GDP. Scope = Iroquois
+mfk_hatchet_raid_loss = {
+	value = gdp
+	multiply = -0.02
+}
+
+# Blood money for the Crown's agents killed by the Raised Hatchet: 3% of GDP. Scope = Iroquois
+mfk_hatchet_blood_money = {
+	value = gdp
+	multiply = -0.03
+}
+
 # Clan Mother goals completed in the Horns of John Brant. Scope = Iroquois
 mfk_brant_clan_mother_goals = {
 	value = 0

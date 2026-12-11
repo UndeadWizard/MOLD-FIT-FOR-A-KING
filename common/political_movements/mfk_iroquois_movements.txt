@@ -317,6 +317,15 @@ movement_dehorners = {
 				}
 			}
 		}
+
+		# The Raised Hatchet killed the Tadodaho, and the people turned on the Dehorners
+		if = {
+			limit = { owner = { has_variable = mfk_hatchet_overreach } }
+			multiply = {
+				value = 0.5
+				desc = "MFK_POP_HATCHET_OVERREACH"
+			}
+		}
 	}
 
 	revolution = {

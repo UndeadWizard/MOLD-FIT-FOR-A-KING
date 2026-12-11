@@ -1,0 +1,422 @@
+﻿namespace = mfk_hatchet
+
+# The hardliners among the Dehorners raise the hatchet against the Council Fire
+mfk_hatchet.1 = {
+	type = country_event
+	placement = root
+
+	title = mfk_hatchet.1.t
+	desc = {
+		first_valid = {
+			triggered_desc = { # Norton took the Council's command, and the hardliners broke with him
+				trigger = { has_variable = mfk_norton_war_chief_button_done }
+				desc = mfk_hatchet.1.d_split
+			}
+			triggered_desc = {
+				desc = mfk_hatchet.1.d_norton
+			}
+		}
+	}
+	flavor = mfk_hatchet.1.f
+
+	event_image = {
+		video = "europenorthamerica_native_american"
+	}
+
+	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+	icon = "gfx/interface/icons/faction_icons/faction_grand_hoyaneh.dds"
+
+	duration = 3
+
+	trigger = {
+		has_journal_entry = je_john_brant_rule
+		NOT = { has_variable = mfk_hatchet_raised }
+	}
+
+	immediate = {
+		mfk_hatchet_begin = yes
+		var:mfk_hatchet_leader ?= { save_scope_as = hatchet_leader_scope }
+	}
+
+	option = {
+		name = mfk_hatchet.1.a
+		default_option = yes
+		add_journal_entry = { type = je_raised_hatchet }
+		custom_tooltip = mfk_hatchet_begins_tt
+	}
+}
+
+# The Hatchet strikes: choose where
+mfk_hatchet.2 = {
+	type = country_event
+	hidden = yes
+
+	trigger = {
+		has_journal_entry = je_raised_hatchet
+	}
+
+	immediate = {
+		random_list = {
+			40 = { # a chief loses his antlers
+				trigger = {
+					any_in_list = {
+						variable = mfk_great_law_list
+						mfk_hatchet_dehorning_target = yes
+					}
+				}
+				trigger_event = { id = mfk_hatchet.3 popup = yes }
+			}
+			30 = { # a raid for money
+				trigger_event = { id = mfk_hatchet.4 popup = yes }
+			}
+			20 = { # the Crown's agents are attacked
+				trigger = {
+					exists = c:GBR
+					NOT = { has_war_with = c:GBR }
+				}
+				trigger_event = { id = mfk_hatchet.5 popup = yes }
+			}
+			10 = { # an attempt on the Tadodaho
+				trigger = {
+					var:mfk_hatchet_strength >= 6
+					NOT = { has_variable = mfk_tadodaho_vacant }
+					any_scope_character = { has_role = character_role_tadodaho }
+				}
+				trigger_event = { id = mfk_hatchet.6 popup = yes }
+			}
+		}
+	}
+}
+
+# The Hatchet takes the antlers from a chief by force
+mfk_hatchet.3 = {
+	type = country_event
+	placement = root
+
+	title = mfk_hatchet.3.t
+	desc = mfk_hatchet.3.d
+	flavor = mfk_hatchet.3.f
+
+	event_image = {
+		video = "europenorthamerica_native_american"
+	}
+
+	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+	icon = "gfx/interface/icons/faction_icons/faction_grand_hoyaneh.dds"
+
+	duration = 3
+
+	trigger = {
+		any_in_list = {
+			variable = mfk_great_law_list
+			mfk_hatchet_dehorning_target = yes
+		}
+	}
+
+	immediate = {
+		random_in_list = {
+			variable = mfk_great_law_list
+			limit = { mfk_hatchet_dehorning_target = yes }
+			save_scope_as = dehorned_chief
+		}
+		var:mfk_hatchet_leader ?= { save_scope_as = hatchet_leader_scope }
+	}
+
+	option = {
+		name = mfk_hatchet.3.a
+		default_option = yes
+		scope:dehorned_chief = {
+			add_modifier = {
+				name = mfk_antlers_torn
+				years = 5
+			}
+		}
+		mfk_change_council_harmony = { VALUE = -5 }
+		custom_tooltip = {
+			text = mfk_antlers_dehorners_small_tt
+			je:je_john_brant_rule ?= {
+				add_progress = { value = 6 name = mfk_antlers_balance_bar }
+			}
+		}
+	}
+}
+
+# The Hatchet raids for money
+mfk_hatchet.4 = {
+	type = country_event
+	placement = root
+
+	title = mfk_hatchet.4.t
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = { any_scope_building = { is_building_type = building_plasm_industry } }
+				desc = mfk_hatchet.4.d_plasm
+			}
+			triggered_desc = {
+				desc = mfk_hatchet.4.d
+			}
+		}
+	}
+	flavor = mfk_hatchet.4.f
+
+	event_image = {
+		video = "europenorthamerica_native_american"
+	}
+
+	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+	icon = "gfx/interface/icons/faction_icons/faction_grand_hoyaneh.dds"
+
+	duration = 3
+
+	immediate = {
+		var:mfk_hatchet_leader ?= { save_scope_as = hatchet_leader_scope }
+	}
+
+	option = {
+		name = mfk_hatchet.4.a
+		default_option = yes
+		add_treasury = mfk_hatchet_raid_loss
+		custom_tooltip = mfk_hatchet_strength_plus_1_tt
+		hidden_effect = {
+			mfk_change_hatchet_strength = { VALUE = 1 }
+		}
+	}
+}
+
+# The Hatchet kills the Crown's Indian Department agents
+mfk_hatchet.5 = {
+	type = country_event
+	placement = root
+
+	title = mfk_hatchet.5.t
+	desc = mfk_hatchet.5.d
+	flavor = mfk_hatchet.5.f
+
+	event_image = {
+		video = "europenorthamerica_native_american"
+	}
+
+	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+	icon = "gfx/interface/icons/faction_icons/faction_grand_hoyaneh.dds"
+
+	duration = 3
+
+	trigger = {
+		exists = c:GBR
+	}
+
+	immediate = {
+		var:mfk_hatchet_leader ?= { save_scope_as = hatchet_leader_scope }
+	}
+
+	option = { # Pay the Crown for its dead
+		name = mfk_hatchet.5.a
+		default_option = yes
+		add_treasury = mfk_hatchet_blood_money
+		change_relations = {
+			country = c:GBR
+			value = -5
+		}
+		ai_chance = { base = 60 }
+	}
+
+	option = { # They were the Crown's men on Haudenosaunee land
+		name = mfk_hatchet.5.b
+		change_relations = {
+			country = c:GBR
+			value = -25
+		}
+		custom_tooltip = {
+			text = mfk_antlers_dehorners_small_tt
+			je:je_john_brant_rule ?= {
+				add_progress = { value = 6 name = mfk_antlers_balance_bar }
+			}
+		}
+		ai_chance = {
+			base = 40
+			modifier = {
+				trigger = { has_law = law_type:law_hoyaneh_ascendancy }
+				add = 30
+			}
+		}
+	}
+}
+
+# The Hatchet makes an attempt on the life of the Tadodaho
+mfk_hatchet.6 = {
+	type = country_event
+	placement = root
+
+	title = mfk_hatchet.6.t
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = { var:mfk_hatchet_attack_result ?= flag:success }
+				desc = mfk_hatchet.6.d_success
+			}
+			triggered_desc = {
+				desc = mfk_hatchet.6.d_failure
+			}
+		}
+	}
+	flavor = mfk_hatchet.6.f
+
+	event_image = {
+		video = "europenorthamerica_native_american"
+	}
+
+	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+	icon = "gfx/interface/icons/faction_icons/faction_grand_hoyaneh.dds"
+
+	duration = 3
+
+	trigger = {
+		any_scope_character = { has_role = character_role_tadodaho }
+	}
+
+	immediate = {
+		random_scope_character = {
+			limit = { has_role = character_role_tadodaho }
+			save_scope_as = tadodaho_scope
+		}
+		var:mfk_hatchet_leader ?= { save_scope_as = hatchet_leader_scope }
+		# The stronger the Hatchet, the likelier it gets through
+		if = {
+			limit = { var:mfk_hatchet_strength >= 8 }
+			random_list = {
+				60 = { set_variable = { name = mfk_hatchet_attack_result value = flag:success } }
+				40 = { set_variable = { name = mfk_hatchet_attack_result value = flag:failure } }
+			}
+		}
+		else = {
+			random_list = {
+				35 = { set_variable = { name = mfk_hatchet_attack_result value = flag:success } }
+				65 = { set_variable = { name = mfk_hatchet_attack_result value = flag:failure } }
+			}
+		}
+	}
+
+	# The Tadodaho is killed, and the people turn on the Dehorners
+	option = {
+		name = mfk_hatchet.6.a
+		default_option = yes
+		trigger = { var:mfk_hatchet_attack_result ?= flag:success }
+		scope:tadodaho_scope = {
+			kill_character = yes
+		}
+		mfk_change_council_harmony = { VALUE = 15 }
+		custom_tooltip = {
+			text = mfk_antlers_fire_large_tt
+			je:je_john_brant_rule ?= {
+				add_progress = { value = -24 name = mfk_antlers_balance_bar }
+			}
+		}
+		custom_tooltip = mfk_hatchet_overreach_effect_tt
+		hidden_effect = {
+			set_variable = {
+				name = mfk_hatchet_overreach
+				years = 10
+			}
+			remove_variable = mfk_hatchet_attack_result
+		}
+	}
+
+	# The Tadodaho survives, and the attackers are taken
+	option = {
+		name = mfk_hatchet.6.b
+		default_option = yes
+		trigger = { NOT = { var:mfk_hatchet_attack_result ?= flag:success } }
+		mfk_change_council_harmony = { VALUE = 5 }
+		custom_tooltip = mfk_hatchet_strength_minus_3_tt
+		hidden_effect = {
+			mfk_change_hatchet_strength = { VALUE = -3 }
+			remove_variable = mfk_hatchet_attack_result
+		}
+	}
+}
+
+# The Raised Hatchet's campaign ends
+mfk_hatchet.7 = {
+	type = country_event
+	placement = root
+
+	title = mfk_hatchet.7.t
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = { var:mfk_hatchet_end ?= flag:broken }
+				desc = mfk_hatchet.7.d_broken
+			}
+			triggered_desc = {
+				trigger = { var:mfk_hatchet_end ?= flag:antlers_taken }
+				desc = mfk_hatchet.7.d_antlers_taken
+			}
+			triggered_desc = {
+				desc = mfk_hatchet.7.d_outlived
+			}
+		}
+	}
+	flavor = mfk_hatchet.7.f
+
+	event_image = {
+		video = "europenorthamerica_native_american"
+	}
+
+	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+	icon = "gfx/interface/icons/faction_icons/faction_grand_hoyaneh.dds"
+
+	duration = 3
+
+	trigger = {
+		has_variable = mfk_hatchet_end
+	}
+
+	option = {
+		name = mfk_hatchet.7.a
+		default_option = yes
+		hidden_effect = {
+			remove_variable = mfk_hatchet_end
+		}
+	}
+}
+
+# The Hatchet's leader is taken by the warriors sent to hunt him
+mfk_hatchet.8 = {
+	type = country_event
+	placement = root
+
+	title = mfk_hatchet.8.t
+	desc = mfk_hatchet.8.d
+	flavor = mfk_hatchet.8.f
+
+	event_image = {
+		video = "europenorthamerica_native_american"
+	}
+
+	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+	icon = "gfx/interface/icons/faction_icons/faction_grand_hoyaneh.dds"
+
+	duration = 3
+
+	trigger = {
+		exists = var:mfk_hatchet_leader
+	}
+
+	immediate = {
+		var:mfk_hatchet_leader ?= { save_scope_as = hatchet_leader_scope }
+	}
+
+	option = {
+		name = mfk_hatchet.8.a
+		default_option = yes
+		scope:hatchet_leader_scope = {
+			kill_character = yes
+		}
+		custom_tooltip = mfk_hatchet_strength_minus_1_tt
+		hidden_effect = {
+			remove_variable = mfk_hatchet_leader
+			mfk_change_hatchet_strength = { VALUE = -1 }
+		}
+	}
+}

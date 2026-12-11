@@ -1,0 +1,13 @@
+﻿# A chief the Raised Hatchet would dehorn: one who is not of their mind, and has not already lost his antlers to them. Scope = character
+mfk_hatchet_dehorning_target = {
+	NOT = { has_ideology = ideology:ideology_hoyaneh_ascendant }
+	NOT = { has_modifier = mfk_antlers_torn }
+}
+
+# The Dehorners have a real following among the people. Scope = Iroquois
+mfk_dehorners_have_following = {
+	any_political_movement = {
+		is_political_movement_type = movement_dehorners
+		political_movement_support >= 0.10
+	}
+}

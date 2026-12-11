@@ -620,3 +620,27 @@ mfk_anti_mormon_feeling = {
 	icon = gfx/interface/icons/timed_modifier_icons/modifier_documents_negative.dds
 	interest_group_approval_add = -2
 }
+
+# A chief whose antlers the Raised Hatchet took by force, and who blames the Grand Hoyaneh for failing to protect him
+mfk_antlers_torn = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_negative.dds
+	character_loyalty_add = -15
+}
+
+# A Sheltering chief whose young men were hunted down with the Raised Hatchet
+mfk_kin_hunted = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds
+	character_loyalty_add = -10
+}
+
+# The Clan Mothers will not forgive the Longhouse giving its own people to the British
+mfk_clan_mothers_kin_surrendered = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds
+	interest_group_approval_add = -3
+}
+
+# The Crown's constables hunt the Raised Hatchet on Haudenosaunee land
+mfk_crown_constables = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_negative.dds
+	country_legitimacy_base_add = -10
+}

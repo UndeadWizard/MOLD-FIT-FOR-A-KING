@@ -299,6 +299,10 @@ mfk_norton_war_chief_button = {
 			years = 20
 		}
 		set_variable = mfk_norton_war_chief_button_done
+		custom_tooltip = mfk_hatchet_split_warning_tt
+		hidden_effect = {
+			trigger_event = { id = mfk_hatchet.1 days = 90 popup = yes }
+		}
 	}
 
 	selected = {

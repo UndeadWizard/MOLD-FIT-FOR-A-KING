@@ -1,0 +1,147 @@
+﻿# The Raised Hatchet: the hardliners among the Dehorners turn to violence against the Council Fire.
+# Its strength (0 to 10) is a hidden variable. It sets how often the Hatchet strikes and what it can attempt.
+
+# Change the Raised Hatchet's strength by $VALUE$, kept between 0 and 10. Scope = Iroquois
+mfk_change_hatchet_strength = {
+	change_variable = { name = mfk_hatchet_strength add = $VALUE$ }
+	clamp_variable = {
+		name = mfk_hatchet_strength
+		min = 0
+		max = 10
+	}
+}
+
+# A new war leader takes up the Hatchet. Scope = Iroquois
+mfk_hatchet_new_leader = {
+	create_character = {
+		is_agitator = yes
+		female = no
+		culture = cu:iroquoian
+		religion = rel:protestant
+		interest_group = ig_armed_forces
+		ideology = ideology_hoyaneh_ascendant
+		home_region = STATE_SIX_NATIONS
+		save_scope_as = new_hatchet_leader
+	}
+	scope:new_hatchet_leader ?= {
+		change_character_religion = rel:protestant
+	}
+	set_variable = {
+		name = mfk_hatchet_leader
+		value = scope:new_hatchet_leader
+	}
+}
+
+# The Hatchet is raised. If Norton has taken the Council's command, the hardliners break with him and follow a new leader.
+# Otherwise Norton leads them himself. Scope = Iroquois
+mfk_hatchet_begin = {
+	set_variable = mfk_hatchet_raised
+	set_variable = { name = mfk_hatchet_strength value = 5 }
+	set_variable = { name = mfk_hatchet_months value = 0 }
+	set_variable = { name = mfk_hatchet_lying_low months = 3 }
+	remove_variable = mfk_hatchet_frustration
+	if = {
+		limit = { has_variable = mfk_norton_war_chief_button_done }
+		mfk_hatchet_new_leader = yes
+	}
+	else = {
+		if = {
+			limit = { NOT = { any_scope_character = { has_template = IRO_alexander_norton } } }
+			create_character = { template = IRO_alexander_norton }
+		}
+		random_scope_character = {
+			limit = { has_template = IRO_alexander_norton }
+			save_scope_as = norton_hatchet_leader
+		}
+		set_variable = {
+			name = mfk_hatchet_leader
+			value = scope:norton_hatchet_leader
+		}
+	}
+}
+
+# How long the Hatchet lies low before its next strike: the stronger it is, the sooner it strikes. Scope = Iroquois
+mfk_hatchet_lie_low = {
+	if = {
+		limit = { var:mfk_hatchet_strength >= 7 }
+		set_variable = { name = mfk_hatchet_lying_low months = 4 }
+	}
+	else_if = {
+		limit = { var:mfk_hatchet_strength >= 4 }
+		set_variable = { name = mfk_hatchet_lying_low months = 6 }
+	}
+	else = {
+		set_variable = { name = mfk_hatchet_lying_low months = 9 }
+	}
+}
+
+# Monthly, while the Hatchet is raised. Scope = Iroquois
+mfk_hatchet_monthly = {
+	# Each year with a real following behind the Dehorners, the Hatchet finds new recruits
+	change_variable = { name = mfk_hatchet_months add = 1 }
+	if = {
+		limit = { var:mfk_hatchet_months >= 12 }
+		set_variable = { name = mfk_hatchet_months value = 0 }
+		if = {
+			limit = { mfk_dehorners_have_following = yes }
+			mfk_change_hatchet_strength = { VALUE = 1 }
+		}
+	}
+	# A leader lost to age or the gallows is replaced while the Hatchet is still strong
+	if = {
+		limit = {
+			NOT = { exists = var:mfk_hatchet_leader }
+			var:mfk_hatchet_strength >= 3
+		}
+		mfk_hatchet_new_leader = yes
+	}
+	if = {
+		limit = {
+			NOT = { has_variable = mfk_hatchet_lying_low }
+			var:mfk_hatchet_strength > 0
+			has_journal_entry = je_john_brant_rule
+		}
+		mfk_hatchet_lie_low = yes
+		trigger_event = { id = mfk_hatchet.2 }
+	}
+}
+
+# While the Dehorners have a following and the slow road to the antlers is failing, the hardliners grow restless.
+# After three years they raise the Hatchet with Norton at their head. Once Norton is War Chief, the split happens
+# through his appointment instead. Scope = Iroquois
+mfk_hatchet_frustration_check = {
+	if = {
+		limit = {
+			NOT = { has_variable = mfk_hatchet_raised }
+			NOT = { has_variable = mfk_norton_war_chief_button_done }
+			mfk_dehorners_have_following = yes
+			je:je_john_brant_rule ?= { "scripted_bar_progress(mfk_antlers_balance_bar)" <= 0 }
+		}
+		if = {
+			limit = { NOT = { has_variable = mfk_hatchet_frustration } }
+			set_variable = { name = mfk_hatchet_frustration value = 0 }
+		}
+		change_variable = { name = mfk_hatchet_frustration add = 1 }
+		if = {
+			limit = { var:mfk_hatchet_frustration >= 36 }
+			remove_variable = mfk_hatchet_frustration
+			trigger_event = { id = mfk_hatchet.1 popup = yes }
+		}
+	}
+	else_if = {
+		limit = { var:mfk_hatchet_frustration ?= 0 }
+		remove_variable = mfk_hatchet_frustration
+	}
+	else_if = {
+		limit = { has_variable = mfk_hatchet_frustration }
+		change_variable = { name = mfk_hatchet_frustration add = -1 }
+	}
+}
+
+mfk_hatchet_cleanup = {
+	remove_variable = mfk_hatchet_strength
+	remove_variable = mfk_hatchet_months
+	remove_variable = mfk_hatchet_lying_low
+	remove_variable = mfk_hatchet_leader
+	remove_variable = mfk_hatchet_attack_result
+}

@@ -20,6 +20,12 @@
 	scripted_button = mfk_return_clan_lands_button
 	scripted_button = mfk_norton_war_chief_button
 
+	on_monthly_pulse = {
+		effect = {
+			mfk_hatchet_frustration_check = yes
+		}
+	}
+
 	outcome = {
 		header = je_standard_completion_header
 		effect_header = je_standard_on_completion_header
