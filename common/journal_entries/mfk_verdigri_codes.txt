@@ -1,0 +1,85 @@
+﻿je_mfk_verdigri_codes = {
+	# After abolition: at once if the Act is enforced, or once Calhoun's cause is spent on the Compromise path.
+	# Has no timeout: it ends only when every state's Codes are abolished for good and the Verdigri are accepted.
+	icon = "gfx/interface/icons/event_icons/event_protest.dds"
+
+	group = je_group_calhoun_revolt
+
+	activation_description = {
+		always = yes
+	}
+
+	is_shown_when_inactive = {
+		c:USA ?= ROOT
+		OR = {
+			has_variable = mfk_act_enforced
+			has_variable = calhoun_revolt_resolved
+		}
+		NOT = { has_variable = mfk_verdigri_codes_ended }
+	}
+
+	possible = {
+		c:USA ?= ROOT
+		OR = {
+			has_variable = mfk_act_enforced
+			has_variable = calhoun_revolt_resolved
+		}
+		has_law_or_variant = law_type:law_slavery_banned
+		NOT = { has_variable = mfk_verdigri_codes_ended }
+	}
+
+	scripted_button = mfk_codes_federal_lease_button
+
+	immediate = {
+		if = {
+			limit = { NOT = { has_variable = mfk_codes_sentenced } }
+			set_variable = { name = mfk_codes_sentenced value = 0 }
+		}
+		trigger_event = { id = mfk_codes.1 popup = yes }
+	}
+
+	# Every state's Codes are ended for good, and the Verdigri are accepted as people
+	outcome = {
+		header = je_standard_completion_header
+		effect_header = je_standard_on_completion_header
+		color = "gold_positive"
+		conclusion_desc = je_standard_completion_conclusion_desc
+		trigger = {
+			has_variable = mfk_codes_passed
+			custom_tooltip = {
+				text = mfk_codes_all_ended_tt
+				var:mfk_codes_unresolved_count ?= 0
+			}
+			country_average_culture_pop_acceptance = {
+				culture = cu:verdigri
+				value >= 60
+			}
+		}
+		effect = {
+			set_variable = mfk_verdigri_codes_ended
+			trigger_event = { id = mfk_codes.4 popup = yes }
+		}
+	}
+
+	outcome = {
+		flags = { hidden invalid_outcome }
+		conclusion_desc = je_standard_failure_conclusion_desc
+		trigger = {
+			NOT = { c:USA ?= ROOT }
+		}
+	}
+
+	on_monthly_pulse = {
+		effect = {
+			mfk_codes_count_update = yes
+		}
+		random_events = {
+			120 = 0
+			10 = mfk_codes.2 # A death in the lease camps
+			10 = mfk_codes.3 # The Redeemers pass the Codes again
+		}
+	}
+
+	weight = 100
+	should_be_pinned_by_default_uninvolved_or_context = yes
+}

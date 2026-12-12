@@ -2,7 +2,7 @@
   combat_unit_group_armor: "Armatura"
   combat_unit_group_armor_desc: "The bulk of your army. These brave men fight for your country."
   combat_unit_group_galvanic_infantry: "Galvanic Infantry"
-  combat_unit_group_galvanic_infantry_desc: "Placeholder - Grafted soldiers raised from the vats. Recruited alongside conventional infantry."
+  combat_unit_group_galvanic_infantry_desc: "Placeholder - Soldiers fitted with vat-grown limbs and organs. Recruited alongside conventional infantry."
   combat_unit_group_voltaic_infantry: "Voltaic Infantry"
   combat_unit_group_voltaic_infantry_desc: "Placeholder - Voltaic-armed soldiers and inscribed constructs. Recruited alongside conventional infantry."
 

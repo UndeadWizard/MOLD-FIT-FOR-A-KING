@@ -644,3 +644,30 @@ mfk_crown_constables = {
 	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_negative.dds
 	country_legitimacy_base_add = -10
 }
+
+# A state under the Verdigri Codes: leased convicts work its plantations and mines, and many do not survive it
+mfk_verdigri_codes_state = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_negative.dds
+	building_group_bg_plantations_throughput_add = 0.10
+	building_group_bg_mining_throughput_add = 0.10
+	state_mortality_mult = 0.10
+	state_lower_strata_standard_of_living_add = -1
+}
+
+# The Union leases the Codes' convicts to its own railway companies
+mfk_federal_convict_lease = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_coins_negative.dds
+	building_railway_throughput_add = 0.15
+}
+
+# Philadelphia struck down the planters' Codes
+mfk_landowners_codes_struck = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds
+	interest_group_approval_add = -5
+}
+
+# A scandal has ended the planters' Codes in one of their states for good
+mfk_landowners_codes_abolished = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds
+	interest_group_approval_add = -3
+}

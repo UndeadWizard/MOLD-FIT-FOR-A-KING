@@ -233,6 +233,10 @@ mfk_cq_enforcement_bill_button = {
 			is_in_government = yes
 		}
 		custom_tooltip = {
+			text = mfk_cq_not_jackson_tt
+			NOT = { mfk_jackson_leads_union = yes }
+		}
+		custom_tooltip = {
 			text = mfk_cq_bill_cooldown_tt
 			NOT = { has_variable = mfk_cq_bill_cooldown }
 		}

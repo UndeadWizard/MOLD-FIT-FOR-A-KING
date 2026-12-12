@@ -1,0 +1,69 @@
+﻿# The state belongs to the Union or one of its governorships. Scope = state
+mfk_state_in_union = {
+	exists = c:USA
+	owner ?= {
+		OR = {
+			c:USA ?= this
+			is_subject_of = c:USA
+		}
+	}
+}
+
+# The Verdigri Codes can be passed in this state: it is in the Union, slavery is banned there, it has a history
+# of bondage, and the Codes are not already in force, struck down for now, or abolished for good. Scope = state
+mfk_codes_can_pass_in_state = {
+	mfk_state_in_union = yes
+	owner ?= {
+		has_law_or_variant = law_type:law_slavery_banned
+		NOT = { c:CAV ?= this }
+	}
+	NOT = { has_variable = mfk_verdigri_codes }
+	NOT = { has_variable = mfk_codes_struck_down }
+	NOT = { has_variable = mfk_codes_abolished }
+	OR = {
+		has_variable = former_slave_state
+		culture_percent_state = {
+			target = cu:afro_american
+			value >= 0.10
+		}
+		culture_percent_state = {
+			target = cu:verdigri
+			value >= 0.05
+		}
+	}
+}
+
+# Andrew Jackson leads the Union. He has never enforced the Act in the Governorships and never will. Scope = the NAU
+mfk_jackson_leads_union = {
+	ruler ?= { has_template = usa_andrew_jackson_template }
+}
+
+# A pop the Codes sentence each year. Freedmen and Verdigri are arrested for being poor as well as for being out
+# of work; anyone else only for being out of work. Verdigri are leased, not sent to the vats a second time. Scope = pop
+mfk_pop_sentenced_under_codes = {
+	strata = lower
+	NOT = { is_pop_type = slaves }
+	OR = {
+		is_employed = no
+		AND = {
+			OR = {
+				culture = cu:afro_american
+				culture = cu:verdigri
+			}
+			wealth <= 5
+		}
+	}
+}
+
+# Philadelphia can act against the Codes: the Landowners are out of government, and the Union is not itself
+# leasing the Codes' convicts. Scope = the NAU
+mfk_union_can_act_against_codes = {
+	custom_tooltip = {
+		text = mfk_codes_landowners_out_tt
+		NOT = { ig:ig_landowners ?= { is_in_government = yes } }
+	}
+	custom_tooltip = {
+		text = mfk_codes_no_federal_lease_tt
+		NOT = { has_modifier = mfk_federal_convict_lease }
+	}
+}

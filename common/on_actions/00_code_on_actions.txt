@@ -470,6 +470,8 @@ on_yearly_pulse_country = {
 		# Chimeric Slavery: binding, refinement and penal sentences
 		mfk_chimeric_slavery_yearly_effect = yes
 		mfk_chimeric_question_yearly_effect = yes
+		# The Verdigri Codes: sentences and leasing after abolition
+		mfk_verdigri_codes_yearly_effect = yes
 
 		if = {
 			limit = {

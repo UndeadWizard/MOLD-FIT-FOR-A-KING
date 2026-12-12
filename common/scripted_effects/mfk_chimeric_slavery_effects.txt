@@ -243,6 +243,7 @@ mfk_verdigri_compromise_effect = {
 }
 
 # Root = the NAU. Enforce the Act: abolition everywhere, and the governorships rise as the Cavalier Confederation.
+# The Slave States that stay in the Union answer the Act with the Verdigri Codes (je_mfk_verdigri_codes).
 mfk_enforce_abolition_effect = {
 	if = {
 		limit = {
@@ -253,6 +254,8 @@ mfk_enforce_abolition_effect = {
 			limit = { NOT = { has_law = law_type:law_slavery_banned } }
 			activate_law = law_type:law_slavery_banned
 		}
+		custom_tooltip = mfk_cq_outcome_codes_tt
+		set_variable = mfk_act_enforced
 		set_variable = mfk_calhoun_revolt_started
 		save_scope_as = mfk_union_scope
 		if = {

@@ -851,6 +851,7 @@ mfk_calhoun.5 = {
 		name = mfk_calhoun.5.a
 		default_option = yes
 		custom_tooltip = mfk_calhoun.3.tt
+		custom_tooltip = mfk_codes_coming_tt
 	}
 }
 

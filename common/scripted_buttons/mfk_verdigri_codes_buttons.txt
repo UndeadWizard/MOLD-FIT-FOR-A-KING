@@ -1,0 +1,39 @@
+﻿# Lease the Codes' convicts to the Union's own railway companies. The rails go down cheaply, the sentences multiply,
+# and while the contracts run Philadelphia cannot end the Codes in any state.
+mfk_codes_federal_lease_button = {
+	name = "mfk_codes_federal_lease_button"
+	desc = "mfk_codes_federal_lease_button_desc"
+	icon = "gfx/interface/icons/generic_icons/battalions.dds"
+
+	visible = {
+		has_journal_entry = je_mfk_verdigri_codes
+	}
+
+	possible = {
+		custom_tooltip = {
+			text = mfk_codes_states_exist_tt
+			has_variable = mfk_codes_state_count
+			var:mfk_codes_state_count > 0
+		}
+		custom_tooltip = {
+			text = mfk_codes_lease_running_tt
+			NOT = { has_modifier = mfk_federal_convict_lease }
+		}
+	}
+
+	effect = {
+		add_modifier = {
+			name = mfk_federal_convict_lease
+			years = 10
+		}
+		custom_tooltip = mfk_codes_federal_lease_effect_tt
+	}
+
+	ai_chance = {
+		value = 15
+		if = {
+			limit = { ig:ig_landowners ?= { is_in_government = yes } }
+			add = 25
+		}
+	}
+}
