@@ -384,4 +384,19 @@ c:FRA ?= {
 	c:SEQ ?= {
 		add_liberty_desire = 10
 	}
+	# Native republics of New Spain
+	c:SC1 ?= {
+		create_diplomatic_pact = {
+			country = c:YAQ
+			type = protectorate
+		}
+		create_diplomatic_pact = {
+			country = c:OOD
+			type = protectorate
+		}
+		create_diplomatic_pact = {
+			country = c:PUE
+			type = protectorate
+		}
+	}
 }

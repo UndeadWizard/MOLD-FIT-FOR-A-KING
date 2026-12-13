@@ -569,7 +569,7 @@
 		}
 	}
 	s:STATE_COLORADO={
-		region_state:SC1={
+		region_state:COM={
 		}
 		region_state:ARP={
 		}
@@ -2998,20 +2998,6 @@
 		}
 	}
 	s:STATE_ALBERTA={
-		region_state:HBC={
-			create_building={
-				building="building_logging_camp"
-				add_ownership={
-					company={
-						type=company_hbc
-						country="c:GBR"
-						levels=1
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_saw_mills" "pm_hardwood" "pm_no_equipment" "pm_road_carts"  }
-			}
-		}
 		region_state:IRC={
 		}
 		region_state:BLF={
@@ -3046,8 +3032,6 @@
 		}
 	}
 	s:STATE_SASKATCHEWAN={
-		region_state:HBC={
-		}
 		region_state:IRC={
 		}
 	}

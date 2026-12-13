@@ -3177,11 +3177,12 @@ TPI = { # Tupinamba
 PUE = { # Pueblo
 	color = { 162 128 8 }
 
-	country_type = unrecognized
+	country_type = recognized
 
 	tier = principality
 
 	cultures = { pueblo }
+	religion = catholic
 
 	capital = STATE_NEW_MEXICO
 }

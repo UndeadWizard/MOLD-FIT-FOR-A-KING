@@ -21,6 +21,14 @@ assign_state_name_region_the_midwest = { # region_atlantic_coast
     else_if = {
         limit = {
             state_region = {
+                s:STATE_ILLINOIS ?= this
+            }
+        }
+        STATE_ILLINOIS_state_name_assign = yes
+    }
+    else_if = {
+        limit = {
+            state_region = {
                 s:STATE_COLUMBIA ?= this
             }
         }
@@ -44,6 +52,14 @@ assign_state_name_region_canada = { # region_canada
             }
         }
         STATE_TORONTO_state_name_assign = yes
+    }
+    else_if = {
+        limit = {
+            state_region = {
+                s:STATE_SUPERIOR ?= this
+            }
+        }
+        STATE_SUPERIOR_state_name_assign = yes
     }
 }
 
@@ -549,6 +565,46 @@ STATE_MICHIGAN_state_name_assign = {
         }
 
         set_state_name = STATE_MICHIGAN_iro
+    }
+    else = { # switch back to defaults
+        reset_state_name = yes
+    }
+}
+
+STATE_ILLINOIS_state_name_assign = {
+    if = {
+        limit = {
+            state_region = {
+                any_scope_state = {
+                    owner = {
+                        OR = {
+                            is_country_type = decentralized
+                            country_has_primary_culture = cu:algonquian
+                        }
+                    }
+                }
+            }
+        }
+
+        set_hub_name = {
+            type = city
+            name = HUB_NAME_STATE_ILLINOIS_city_native
+        }
+    }
+    else = { # switch back to defaults
+        reset_hub_names = yes
+    }
+}
+
+STATE_SUPERIOR_state_name_assign = {
+    if = {
+        limit = {
+            owner = {
+                country_has_primary_culture = cu:iroquoian
+            }
+        }
+
+        set_state_name = STATE_SUPERIOR_iro
     }
     else = { # switch back to defaults
         reset_state_name = yes

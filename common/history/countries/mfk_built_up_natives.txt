@@ -1,0 +1,32 @@
+﻿COUNTRIES = {
+	# Beside the Métis
+	c:SLX ?= {
+		mfk_mission_nation_startup = yes
+	}
+	c:NHC ?= {
+		mfk_mission_nation_startup = yes
+	}
+	c:PMK ?= {
+		mfk_mission_nation_startup = yes
+	}
+	c:ASW ?= {
+		mfk_mission_nation_startup = yes
+	}
+	c:OBS ?= {
+		mfk_mission_nation_startup = yes
+	}
+	c:ILK ?= {
+		mfk_mission_nation_startup = yes
+	}
+
+	# Native republics of New Spain
+	c:YAQ ?= {
+		mfk_native_republic_startup = yes
+	}
+	c:OOD ?= {
+		mfk_native_republic_startup = yes
+	}
+	c:PUE ?= {
+		mfk_native_republic_startup = yes
+	}
+}

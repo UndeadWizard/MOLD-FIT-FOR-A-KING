@@ -7,6 +7,9 @@
  ## North Dakota
  HUB_NAME_STATE_NORTH_DAKOTA_city_bismarck: "Bismarck"
 
+ ## Illinois
+ HUB_NAME_STATE_ILLINOIS_city_native: "Shikaakwa"
+
  ## Washington
  STATE_WASHINGTON_usa: "Washington"
  HUB_NAME_STATE_WASHINGTON_city_usa: "Seattle"
@@ -163,3 +166,4 @@
  STATE_TORONTO_iro: "Tkaronto"
  STATE_OHIO_iro: "Ohiyo"
  STATE_MICHIGAN_iro: "Mishigami"
+ STATE_SUPERIOR_iro: "Gichigami"

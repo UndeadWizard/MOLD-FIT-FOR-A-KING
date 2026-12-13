@@ -206,7 +206,7 @@
 		region_state:IRC = {
 			create_pop = {
 				culture = cree
-				size = 16414
+				size = 32828
 			}
 		}
 		region_state:CPW = {
@@ -218,7 +218,7 @@
 		region_state:WCR = {
 			create_pop = {
 				culture = cree
-				size = 6315
+				size = 12630
 			}
 		}
 	}
@@ -309,7 +309,7 @@
 		region_state:IRC = {
 			create_pop = {
 				culture = cree
-				size = 4311
+				size = 8622
 			}
 		}
 		region_state:TAT = {
@@ -356,26 +356,30 @@
 		}
 	}
 	s:STATE_COLORADO = {
-		region_state:SC1 = {
-			create_pop = {
-				culture = siouan
-				size = 2000
-			}
-			create_pop = {
-				culture = mexican
-				size = 800
-			}
-		}
 		region_state:UTE = {
 			create_pop = {
 				culture = paiute
-				size = 7694
+				size = 8594
+			}
+			create_pop = {
+				culture = mexican
+				size = 400
 			}
 		}
 		region_state:ARP = {
 			create_pop = {
 				culture = siouan
-				size = 10543
+				size = 11643
+			}
+		}
+		region_state:COM = {
+			create_pop = {
+				culture = comanche
+				size = 900
+			}
+			create_pop = {
+				culture = mexican
+				size = 400
 			}
 		}
 	}
@@ -882,11 +886,11 @@
 		region_state:IRC = {
 			create_pop = {
 				culture = cree
-				size = 2820
+				size = 5640
 			}
 			create_pop = {
 				culture = cree
-				size = 1301
+				size = 2602
 			}
 		}
 		region_state:TAT = {
@@ -1404,18 +1408,18 @@
 				size = 8490
 			}
 		}
-		region_state:SC1 = {
+		region_state:PUE = {
 			create_pop = {
 				culture = pueblo
-				size = 2500
+				size = 4000
 			}
 			create_pop = {
 				culture = mexican
-				size = 3100
+				size = 2000
 			}
 			create_pop = {
 				culture = criollo
-				size = 700
+				size = 300
 			}
 		}
 	}
@@ -1524,45 +1528,127 @@
 		region_state:HCR = {
 			create_pop = {
 				culture = cree
-				size = 12612
+				size = 57224
 			}
 		}
 		region_state:OJI = {
 			create_pop = {
 				culture = cree
-				size = 6124
+				size = 12000
+			}
+			create_pop = {
+				culture = metis
+				size = 2200
 			}
 		}
 		region_state:HBC = {
 			create_pop = {
-				culture = metis
-				size = 3996
+				culture = cree
+				size = 3000
 			}
 			create_pop = {
-				culture = siouan
-				size = 4000
+				culture = metis
+				size = 996
 			}
 			create_pop = {
 				culture = anglo_canadian
-				size = 12000
+				size = 800
+			}
+		}
+		# The Ojibwe of Lac Seul
+		region_state:OBS = {
+			create_pop = {
+				culture = algonquian
+				size = 32000
 			}
 			create_pop = {
 				culture = cree
-				size = 28200
+				size = 16000
+			}
+			create_pop = {
+				culture = metis
+				size = 2400
+			}
+		}
+		# The Oji-Cree of Island Lake
+		region_state:ILK = {
+			create_pop = {
+				culture = cree
+				size = 14000
+			}
+			create_pop = {
+				culture = metis
+				size = 800
+			}
+		}
+	}
+	s:STATE_SUPERIOR = {
+		region_state:ONT = {
+			create_pop = {
+				culture = anglo_canadian
+				size = 1200
+			}
+			create_pop = {
+				culture = franco_canadian
+				size = 1000
+			}
+			create_pop = {
+				culture = metis
+				size = 800
+			}
+		}
+		# The Company keeps only its posts on James Bay
+		region_state:HBC = {
+			create_pop = {
+				culture = cree
+				size = 800
+			}
+			create_pop = {
+				culture = metis
+				size = 300
+			}
+			create_pop = {
+				culture = anglo_canadian
+				size = 150
 			}
 		}
 		region_state:CTF = {
 			create_pop = {
-				culture = cree
-				size = 18200
+				culture = algonquian
+				size = 16500
+			}
+			create_pop = {
+				culture = metis
+				size = 1900
+			}
+			create_pop = {
+				culture = franco_canadian
+				size = 300
 			}
 			create_pop = {
 				culture = siouan
-				size = 2000
+				size = 1000
+			}
+		}
+		region_state:SLX = {
+			create_pop = {
+				culture = algonquian
+				size = 12000
+			}
+			create_pop = {
+				culture = metis
+				religion = protestant
+				size = 1000
+			}
+		}
+		region_state:OJI = {
+			create_pop = {
+				culture = cree
+				size = 13400
 			}
 			create_pop = {
 				culture = algonquian
-				size = 13902
+				size = 3000
 			}
 		}
 	}
@@ -1673,28 +1759,18 @@
 		}
 	}
 	s:STATE_ALBERTA = {
-		region_state:HBC = {
-			create_pop = {
-				culture = anglo_canadian
-				size = 3999
-			}
-			create_pop = {
-				culture = siouan
-				size = 8200
-			}
-			create_pop = {
-				culture = metis
-				size = 11000
-			}
-		}
 		region_state:IRC = {
 			create_pop = {
 				culture = cree
-				size = 12000
+				size = 24000
 			}
 			create_pop = {
 				culture = siouan
-				size = 12004
+				size = 40408
+			}
+			create_pop = {
+				culture = metis
+				size = 16000
 			}
 		}
 		region_state:DNZ = {
@@ -1712,7 +1788,11 @@
 		region_state:CPW = {
 			create_pop = {
 				culture = athabaskan
-				size =3215
+				size = 3215
+			}
+			create_pop = {
+				culture = metis
+				size = 3000
 			}
 		}
 		region_state:GVT = {
@@ -1804,46 +1884,48 @@
 		}
 	}
 	s:STATE_MANITOBA = {
+		# York Factory and Churchill on the bay
 		region_state:HBC = {
 			create_pop = {
 				culture = anglo_canadian
-				size = 14848
-			}
-			create_pop = {
-				culture = siouan
-				size = 12000
+				size = 1500
 			}
 			create_pop = {
 				culture = metis
 				religion = protestant
-				size = 3996
+				size = 1500
 			}
 			create_pop = {
 				culture = athabaskan
-				size = 16000
-			}
-			create_pop = {
-				culture = metis
-				size = 1004
+				size = 2000
 			}
 		}
 		region_state:WCR = {
 			create_pop = {
 				culture = cree
-				size = 12649
+				size = 21298
+			}
+			create_pop = {
+				culture = athabaskan
+				size = 8000
 			}
 		}
 		region_state:CPW = {
 			create_pop = {
 				culture = athabaskan
-				size = 8515
+				size = 18515
 			}
 		}
 		region_state:MTC = {
 			create_pop = {
 				culture = metis
 				religion = catholic
-				size = 85924
+				size = 86928
+			}
+			create_pop = {
+				culture = metis
+				religion = protestant
+				size = 2496
 			}
 			create_pop = {
 				culture = franco_canadian
@@ -1867,13 +1949,77 @@
 			}
 			create_pop = {
 				culture = anglo_canadian
-				size = 512
+				size = 1512
 			}
 		}
 		region_state:IRC = {
 			create_pop = {
 				culture = cree
-				size = 12000
+				size = 24000
+			}
+			create_pop = {
+				culture = siouan
+				size = 24000
+			}
+		}
+		region_state:HCR = {
+			create_pop = {
+				culture = cree
+				size = 8600
+			}
+		}
+		# The Swampy Cree of Norway House, at the north end of Lake Winnipeg
+		region_state:NHC = {
+			create_pop = {
+				culture = cree
+				size = 23000
+			}
+			create_pop = {
+				culture = metis
+				religion = protestant
+				size = 2400
+			}
+		}
+		# The Saulteaux of the Winnipeg River
+		region_state:SLX = {
+			create_pop = {
+				culture = algonquian
+				size = 14000
+			}
+			create_pop = {
+				culture = metis
+				religion = protestant
+				size = 2000
+			}
+		}
+		# The Swampy Cree of Cross Lake, up the Nelson River
+		region_state:PMK = {
+			create_pop = {
+				culture = cree
+				size = 25350
+			}
+			create_pop = {
+				culture = metis
+				religion = protestant
+				size = 2600
+			}
+		}
+		region_state:ILK = {
+			create_pop = {
+				culture = cree
+				size = 1050
+			}
+		}
+		# The Ojibwe of Poplar River, on the east shore
+		region_state:ASW = {
+			create_pop = {
+				culture = algonquian
+				size = 14000
+			}
+			create_pop = {
+				culture = metis
+				religion = protestant
+				size = 2000
 			}
 		}
 	}
@@ -2081,7 +2227,7 @@
 		region_state:SC1 = {
 			create_pop = {
 				culture = oodham
-				size = 11700
+				size = 1700
 			}
 			create_pop = {
 				culture = pueblo
@@ -2100,6 +2246,18 @@
 				size = 400
 			}
 		}
+		# The Gila villages and the Papaguería
+		region_state:OOD = {
+			create_pop = {
+				culture = oodham
+				size = 7000
+			}
+			create_pop = {
+				culture = oodham
+				religion = catholic
+				size = 3000
+			}
+		}
 		region_state:APC = {
 			create_pop = {
 				culture = apache
@@ -2115,7 +2273,7 @@
 		region_state:SC1 = {
 			create_pop = {
 				culture = pueblo
-				size = 19500
+				size = 3500
 			}
 			create_pop = {
 				culture = criollo
@@ -2123,16 +2281,32 @@
 			}
 			create_pop = {
 				culture = mexican
-				size = 32500
+				size = 31000
 			}
 			create_pop = {
 				culture = spanish
 				size = 700
 			}
 		}
+		# The pueblos of the upper Rio Grande
+		region_state:PUE = {
+			create_pop = {
+				culture = pueblo
+				religion = catholic
+				size = 10000
+			}
+			create_pop = {
+				culture = pueblo
+				size = 6000
+			}
+			create_pop = {
+				culture = mexican
+				size = 1500
+			}
+		}
 		region_state:COM = {
 			create_pop = {
-				culture = siouan
+				culture = comanche
 				size = 3900
 			}
 		}
@@ -2274,7 +2448,7 @@
 		region_state:SC1 = {
 			create_pop = {
 				culture = oodham
-				size = 50000
+				size = 22000
 			}
 			create_pop = {
 				culture = criollo
@@ -2282,7 +2456,7 @@
 			}
 			create_pop = {
 				culture = mexican
-				size = 50000
+				size = 48500
 			}
 			create_pop = {
 				culture = spanish
@@ -2295,6 +2469,18 @@
 			create_pop = {
 				culture = afro_caribeno
 				size = 1000
+			}
+		}
+		# The Eight Towns of the Río Yaqui
+		region_state:YAQ = {
+			create_pop = {
+				culture = oodham
+				religion = catholic
+				size = 28000
+			}
+			create_pop = {
+				culture = mexican
+				size = 1500
 			}
 		}
 	}

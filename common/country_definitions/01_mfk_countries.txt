@@ -564,13 +564,85 @@ WCR = {
 
 HCR = {
 	color = { 73 146 169 }
-	
+
 	country_type = decentralized
 
 	tier = principality
-	
+
 	cultures = { cree }
-	
+
+	capital = STATE_ONTARIO
+}
+
+SLX = { # Saulteaux of the Winnipeg River and Lake of the Woods
+	color = { 168 92 52 }
+
+	country_type = recognized
+
+	tier = principality
+
+	cultures = { algonquian }
+
+	capital = STATE_MANITOBA
+}
+
+NHC = { # Swampy Cree of Norway House
+	color = { 62 118 148 }
+
+	country_type = recognized
+
+	tier = principality
+
+	cultures = { cree }
+
+	capital = STATE_MANITOBA
+}
+
+PMK = { # Swampy Cree of Cross Lake
+	color = { 98 142 88 }
+
+	country_type = recognized
+
+	tier = principality
+
+	cultures = { cree }
+
+	capital = STATE_MANITOBA
+}
+
+ASW = { # Ojibwe of Poplar River
+	color = { 196 160 72 }
+
+	country_type = recognized
+
+	tier = principality
+
+	cultures = { algonquian }
+
+	capital = STATE_MANITOBA
+}
+
+OBS = { # Ojibwe of Lac Seul
+	color = { 122 82 140 }
+
+	country_type = recognized
+
+	tier = principality
+
+	cultures = { algonquian }
+
+	capital = STATE_ONTARIO
+}
+
+ILK = { # Oji-Cree of Island Lake
+	color = { 70 150 140 }
+
+	country_type = recognized
+
+	tier = principality
+
+	cultures = { cree }
+
 	capital = STATE_ONTARIO
 }
 DGB = {
@@ -953,4 +1025,30 @@ CAV = { # The Cavalier governorships in revolt against the Union, formed from So
 
 	cultures = { dixie }
 	capital = STATE_SOUTH_CAROLINA
+}
+
+YAQ = { # Yaqui
+	color = { 176 112 48 }
+
+	country_type = recognized
+
+	tier = principality
+
+	cultures = { oodham }
+	religion = catholic
+
+	capital = STATE_SONORA
+}
+
+OOD = { # O'odham
+	color = { 148 72 92 }
+
+	country_type = recognized
+
+	tier = principality
+
+	cultures = { oodham }
+	religion = catholic
+
+	capital = STATE_ARIZONA
 }
